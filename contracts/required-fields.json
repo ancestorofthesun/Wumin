@@ -1,0 +1,177 @@
+{
+  "about": "Fields the desktop app relies on (mirrors contracts/engine-api.ts). Checked against real engine responses by tests/test_contracts.py.",
+  "Health": [
+    "ok",
+    "version",
+    "pid",
+    "uptime_s",
+    "queue_idle",
+    "instance_id",
+    "last_seq"
+  ],
+  "Status": [
+    "forge",
+    "lmstudio",
+    "gpu",
+    "arbiter_strategy",
+    "queue",
+    "instance_id",
+    "last_seq",
+    "cached",
+    "took_ms"
+  ],
+  "Job": [
+    "id",
+    "kind",
+    "state",
+    "stage",
+    "request",
+    "created_at",
+    "started_at",
+    "finished_at",
+    "progress",
+    "history_id",
+    "result",
+    "error",
+    "cancel_requested",
+    "position"
+  ],
+  "EngineEvent": [
+    "seq",
+    "type",
+    "job_id",
+    "job_kind",
+    "t",
+    "data"
+  ],
+  "EventsReplay": [
+    "instance_id",
+    "last_seq",
+    "events",
+    "complete"
+  ],
+  "AppSettings": [
+    "schema_version",
+    "forge",
+    "lmstudio",
+    "arbiter",
+    "outputs",
+    "ui",
+    "effective"
+  ],
+  "UiSettings": [
+    "mode",
+    "onboarding_completed",
+    "recommendations_enabled",
+    "theme",
+    "reduce_motion",
+    "reduce_transparency",
+    "exit_choice_made"
+  ],
+  "GenerateResult": [
+    "history_id",
+    "image",
+    "seed",
+    "positive",
+    "negative",
+    "timings",
+    "safety",
+    "warnings",
+    "recommendations"
+  ],
+  "HistoryItem": [
+    "id",
+    "created_at",
+    "status",
+    "description",
+    "preset",
+    "width",
+    "height",
+    "seed",
+    "image_path",
+    "checkpoint",
+    "sampler",
+    "scheduler",
+    "steps",
+    "cfg_scale",
+    "shift",
+    "loras",
+    "positive",
+    "negative"
+  ],
+  "PresetSummary": [
+    "id",
+    "source"
+  ],
+  "ErrorBody.error": [
+    "code",
+    "message",
+    "details"
+  ],
+  "HistoryPage": [
+    "items",
+    "offset",
+    "limit",
+    "total"
+  ],
+  "Catalog": [
+    "default_negative",
+    "architectures",
+    "checkpoints",
+    "unprofiled_checkpoints",
+    "presets",
+    "loras",
+    "forge_options",
+    "refine",
+    "user_defaults"
+  ],
+  "LoraInfo": [
+    "id",
+    "file",
+    "display_name",
+    "architecture",
+    "category",
+    "triggers",
+    "weight",
+    "training_tags",
+    "composition_hint",
+    "example_settings",
+    "notes",
+    "description",
+    "civitai",
+    "content_rating",
+    "evidence",
+    "installed",
+    "bytes",
+    "profiled"
+  ],
+  "ArchitectureInfo": [
+    "id",
+    "display_name",
+    "defaults",
+    "ranges",
+    "aspect_buckets",
+    "dimension_multiple",
+    "has_shift"
+  ],
+  "RefineCapability": [
+    "available",
+    "reason",
+    "faces",
+    "hands"
+  ],
+  "ForgeOptions": [
+    "samplers",
+    "schedulers",
+    "upscalers",
+    "source"
+  ],
+  "ResolvePreview": [
+    "settings",
+    "provenance",
+    "required_modules",
+    "architecture",
+    "warnings",
+    "checkpoint_profile"
+  ]
+}

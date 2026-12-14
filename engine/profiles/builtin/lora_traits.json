@@ -1,0 +1,6 @@
+{
+  "_about": "What each installed LoRA is for, written by hand from its name, trigger words, training tags and source page. Used to vet the prompt assistant's suggestions: a LoRA is only ever suggested when the description gives one of its 'suggest_when' cues and nothing contradicts its medium. LoRAs not listed here are never suggested (purpose unknown). medium: anime | anime_screencap | pixel | photo | painterly | mixed | any.",
+  "Anima_in_real_update_v2_epoch_20": {"medium": "photo", "purpose": "Turns anime-style subjects into a realistic, photographic look.", "suggest_when": ["photorealistic", "photo realistic", "realistic photo", "photograph", "live action", "real life", "cosplay photo"]},
+  "Dark_Slider_Anima": {"medium": "any", "purpose": "Slider: positive weights make the image darker, negative weights brighter.", "suggest_when": ["dark scene", "darkness", "pitch black", "low light", "low-key", "dimly lit", "shadowy", "very dark", "moonless"]},
+  "anima-highres-aesthetic-boost": {"medium": "any", "purpose": "General boost to detail and aesthetics at high resolution.", "suggest_when": ["highly detailed", "high detail", "intricate detail", "ultra detailed", "high resolution"]}
+}

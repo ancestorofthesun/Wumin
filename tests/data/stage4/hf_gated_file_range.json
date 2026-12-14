@@ -1,0 +1,33 @@
+{
+ "status": 401,
+ "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev/resolve/main/ae.safetensors",
+ "headers": {
+  "Content-Type": "text/plain; charset=utf-8",
+  "Content-Length": "136",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:37 GMT",
+  "ETag": "W/\"88-kWTOXwewPUEkWAoHqFLKjP6cvpE\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c745-3e3b9f7944d22bc07fb69f84",
+  "RateLimit": "\"resolvers\";r=2999;t=51",
+  "RateLimit-Policy": "\"fixed window\";\"resolvers\";q=3000;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "X-Error-Code": "GatedRepo",
+  "X-Error-Message": "Access to model black-forest-labs/FLUX.1-dev is restricted. You must have access to it and be authenticated to access it. Please log in.",
+  "WWW-Authenticate": "Bearer realm=\"Authentication required\", charset=\"UTF-8\"",
+  "X-Cache": "Error from cloudfront",
+  "Via": "1.1 217e7e1681602f97edd05a1be6d5e5bc.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "jUbz_WwtusQ2CIGBkmXqoDtablpR77QjUiT_bAhlctxy5rAg6bsFYA==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "got_bytes": 136,
+ "final_host": "huggingface.co",
+ "error_body": "Access to model black-forest-labs/FLUX.1-dev is restricted. You must have access to it and be authenticated to access it. Please log in."
+}

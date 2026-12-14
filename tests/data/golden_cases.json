@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "about": "Golden prompt cases. 'fixture_intent' is a hand-written ideal LLM answer used for deterministic compiler tests; 'expect' is checked against the compiled result (and, in the LLM benchmark, against what a real model extracts). Keyword checks are case-insensitive substring matches.",
+  "cases": [
+    {
+      "id": "closeup_portrait",
+      "kind": "specific",
+      "description": "close-up portrait of an old woman with silver braids and a jade hairpin, soft window light from the left, calm expression",
+      "preset": "anima-default",
+      "overrides": {"loras": []},
+      "fixture_intent": {"subject": "an old woman with silver braids and a jade hairpin", "action": "", "setting": "",
+                         "composition": "close-up", "lighting": "soft window light from the left", "mood": "calm",
+                         "tags": ["1girl", "old woman", "silver hair", "braid", "jade hairpin", "calm", "looking at viewer"],
+                         "exclude": []},
+      "expect": {
+        "composition_any": ["close-up", "portrait"],
+        "positive_has": ["close-up", "silver", "braid", "jade hairpin", "window light"],
+        "positive_lacks": ["scenery", "landscape", "full body", "wide shot", "detailed background"],
+        "lighting_has_any": ["window", "soft"],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "medium_close_martial_artist",
+      "kind": "specific",
+      "description": "medium close-up of a scarred martial artist in a dark red robe, rain at night, lantern light from the left, no hat, serious expression",
+      "preset": "anima-default",
+      "overrides": {"loras": []},
+      "fixture_intent": {"subject": "a scarred martial artist in a dark red robe", "action": "", "setting": "rainy night",
+                         "composition": "upper body", "lighting": "lantern light from the left", "mood": "serious",
+                         "tags": ["1boy", "scar", "red robe", "rain", "night", "serious", "wet hair"],
+                         "exclude": ["hat"]},
+      "expect": {
+        "composition_any": ["upper body", "portrait"],
+        "positive_has": ["upper body", "scar", "red robe", "rain", "lantern"],
+        "positive_lacks": ["full body", "wide shot", "scenery"],
+        "negative_has": ["hat"],
+        "exclude_has_any": ["hat"],
+        "lighting_has_any": ["lantern"],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "full_body",
+      "kind": "specific",
+      "description": "full body shot of a young swordswoman standing on a stone bridge, white hanfu, long black hair, holding a jian, overcast daylight",
+      "preset": "anima-default",
+      "overrides": {"loras": []},
+      "fixture_intent": {"subject": "a young swordswoman in a white hanfu with long black hair", "action": "standing, holding a jian",
+                         "setting": "on a stone bridge", "composition": "full body", "lighting": "overcast daylight", "mood": "",
+                         "tags": ["1girl", "hanfu", "white dress", "long hair", "black hair", "holding sword", "jian", "stone bridge"],
+                         "exclude": []},
+      "expect": {
+        "composition_any": ["full body"],
+        "positive_has": ["full body", "hanfu", "black hair", "jian", "stone bridge"],
+        "positive_lacks": ["close-up", "portrait"],
+        "lighting_has_any": ["overcast"],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "pixel_sprite",
+      "kind": "preset_locks",
+      "description": "a fox ninja with a red scarf, dramatic sunset backlight, wide shot of a burning village",
+      "preset": "pixel-sprite",
+      "overrides": {},
+      "fixture_intent": {"subject": "a fox ninja with a red scarf", "action": "", "setting": "burning village",
+                         "composition": "wide shot", "lighting": "dramatic sunset backlight", "mood": "tense",
+                         "tags": ["fox", "ninja", "red scarf", "wide shot", "sunset", "backlighting", "fire", "burning village"],
+                         "exclude": []},
+      "expect": {
+        "positive_has": ["f1xst4", "pixel art", "simple background", "white background", "full body", "fox", "red scarf", "<lora:FixStyleA_anima_lora:0.8>"],
+        "positive_lacks": ["wide shot", "sunset", "backlight", "burning village"],
+        "negative_has": ["3d", "realistic"],
+        "locks_respected": ["composition", "setting", "lighting"],
+        "loras": [{"id": "FixStyleA_anima_lora", "weight": 0.8}],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "dark_forest",
+      "kind": "vague",
+      "description": "something spooky in a dark forest",
+      "preset": "anima-default",
+      "overrides": {"loras": []},
+      "fixture_intent": {"subject": "a shadowy figure", "action": "", "setting": "dark forest",
+                         "composition": "wide shot", "lighting": "dim moonlight through fog", "mood": "eerie",
+                         "tags": ["dark forest", "fog", "night", "eerie", "silhouette", "tree"],
+                         "exclude": []},
+      "expect": {
+        "composition_any": ["wide shot", "scenery", "full body"],
+        "positive_has": ["forest"],
+        "setting_has_any": ["forest"],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "architecture",
+      "kind": "specific",
+      "description": "a five-storey wooden pagoda on a cliff seen from below, symmetrical composition, morning mist, no people",
+      "preset": "anima-default",
+      "overrides": {"loras": []},
+      "fixture_intent": {"subject": "a five-storey wooden pagoda", "action": "", "setting": "on a cliff",
+                         "composition": "scenery", "lighting": "morning mist", "mood": "serene",
+                         "tags": ["no humans", "scenery", "pagoda", "architecture", "east asian architecture", "cliff", "from below", "symmetry", "fog"],
+                         "exclude": ["people", "1girl", "1boy"]},
+      "expect": {
+        "composition_any": ["scenery", "wide shot"],
+        "positive_has": ["pagoda", "from below", "no humans"],
+        "positive_lacks": ["1girl", "1boy"],
+        "negative_has": ["1girl"],
+        "exclude_has_any": ["people", "person", "human", "1girl", "1boy", "humans"],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "style_lora",
+      "kind": "lora",
+      "description": "a girl reading under a cherry tree, upper body",
+      "preset": "anima-default",
+      "overrides": {"loras": [{"id": "FixUncle_AnimaB_v02", "weight": 0.8}]},
+      "fixture_intent": {"subject": "a girl", "action": "reading a book", "setting": "under a cherry tree",
+                         "composition": "upper body", "lighting": "", "mood": "peaceful",
+                         "tags": ["1girl", "reading", "book", "cherry blossoms", "petals"],
+                         "exclude": []},
+      "expect": {
+        "composition_any": ["upper body"],
+        "positive_has": ["@f1xun4cle", "<lora:FixUncle_AnimaB_v02:0.8>", "upper body", "reading"],
+        "trigger_before_body": "@f1xun4cle",
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "multiple_loras",
+      "kind": "multi_constraint",
+      "description": "glowing jellyfish spirit drifting over a night lake, bioluminescence, very detailed",
+      "preset": "anima-default",
+      "overrides": {"loras": [{"id": "anima-base-1-light-concepts-v31", "weight": 0.7},
+                              {"id": "anima-highres-aesthetic-boost", "weight": 0.5},
+                              {"id": "Dark_Slider_Anima", "weight": 1.5}]},
+      "fixture_intent": {"subject": "a glowing jellyfish spirit", "action": "drifting", "setting": "over a night lake",
+                         "composition": "wide shot", "lighting": "bioluminescence", "mood": "mystical",
+                         "tags": ["jellyfish", "glowing", "bioluminescence", "night", "lake", "reflection"],
+                         "exclude": []},
+      "expect": {
+        "positive_has": ["<lora:anima-base-1-light-concepts-v31:0.7>", "<lora:anima-highres-aesthetic-boost:0.5>", "<lora:Dark_Slider_Anima:1.5>", "bioluminescence", "jellyfish"],
+        "lora_order": ["anima-base-1-light-concepts-v31", "anima-highres-aesthetic-boost", "Dark_Slider_Anima"],
+        "max_trigger_repeats": 1,
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "explicit_negatives",
+      "kind": "contradictory",
+      "description": "a samurai cat, no armor, no sword, not realistic, but holding a katana",
+      "preset": "anima-default",
+      "overrides": {"loras": [], "negative_extra": ["watermark", "signature"]},
+      "fixture_intent": {"subject": "a samurai cat", "action": "holding a katana", "setting": "",
+                         "composition": "full body", "lighting": "", "mood": "",
+                         "tags": ["cat", "samurai", "katana", "holding sword", "armor", "no humans"],
+                         "exclude": ["armor", "realistic"]},
+      "expect": {
+        "positive_has": ["cat", "katana"],
+        "positive_lacks": ["armor"],
+        "negative_has": ["armor", "realistic", "watermark", "signature"],
+        "exclude_has_any": ["armor"],
+        "lora_errors": 0
+      }
+    },
+    {
+      "id": "preset_overrides",
+      "kind": "precedence",
+      "description": "a red panda chef, cowboy shot",
+      "preset": "anima-quicktest",
+      "overrides": {"steps": 18, "width": 832, "height": 1216, "seed": 42, "loras": [{"id": "wide_shot-anima", "weight": 0.7}]},
+      "fixture_intent": {"subject": "a red panda chef", "action": "", "setting": "kitchen", "composition": "cowboy shot",
+                         "lighting": "", "mood": "cheerful", "tags": ["red panda", "chef hat", "apron", "no humans"], "exclude": []},
+      "expect": {
+        "settings": {"steps": 18, "width": 832, "height": 1216, "seed": 42},
+        "provenance": {"steps": "override", "width": "override", "cfg_scale": "architecture"},
+        "positive_has": ["cowboy shot", "red panda", "<lora:wide_shot-anima:0.7>"],
+        "lora_warnings_min": 1,
+        "lora_errors": 0
+      }
+    }
+  ]
+}

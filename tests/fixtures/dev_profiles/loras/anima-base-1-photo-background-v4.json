@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "anima-base-1-photo-background-v4",
+  "file": "anima-base-1-photo-background-v4.safetensors",
+  "display_name": "Photo Background - 2d Compositing",
+  "architecture": "anima",
+  "category": "concept",
+  "triggers": [],
+  "weight": {
+    "default": 0.7,
+    "min": 0.2,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 13
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 1252497,
+    "versionId": 2959007,
+    "version": "v4.0 [anima-base-1]"
+  },
+  "hashes": {
+    "sha256": "1cfe54c1df5670cce395249cde0235094693bb84c150f24b7fc5ad0ce6d30f39"
+  },
+  "training_tags_top": [],
+  "example_settings": {
+    "sampler": "sa_solver_pece",
+    "cfg": 4,
+    "steps": 30
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "none_published",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

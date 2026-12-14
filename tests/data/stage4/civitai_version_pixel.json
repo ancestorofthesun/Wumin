@@ -1,0 +1,674 @@
+{
+ "status": 200,
+ "url": "https://civitai.com/api/v1/model-versions/2989544",
+ "headers": {
+  "Date": "Mon, 07 Dec 2026 14:48:35 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "17685",
+  "Connection": "close",
+  "access-control-allow-headers": "Authorization, Content-Type, *",
+  "access-control-allow-methods": "GET",
+  "access-control-allow-origin": "*",
+  "Cache-Control": "public, s-maxage=300, stale-while-revalidate=150",
+  "etag": "\"88iyvfqg6ydn9\"",
+  "vary": "Authorization",
+  "x-frame-options": "DENY",
+  "x-handled-by": "civitai-dp-prod-trpc-6fc5bdf854-h9fw9",
+  "Accept-Ranges": "bytes",
+  "Server-Timing": "cfCacheStatus;desc=\"MISS\"",
+  "cf-cache-status": "MISS",
+  "Server": "cloudflare",
+  "CF-RAY": "a664550338605abe-ARN",
+  "alt-svc": "h3=\":443\"; ma=86400"
+ },
+ "json": {
+  "id": 2989544,
+  "modelId": 1623142,
+  "name": "ANIMA",
+  "nsfwLevel": 3,
+  "createdAt": "2026-05-30T08:52:19.639Z",
+  "updatedAt": "2026-05-30T08:56:01.444Z",
+  "status": "Published",
+  "publishedAt": "2026-05-30T08:56:01.437Z",
+  "trainedWords": [],
+  "trainingStatus": null,
+  "trainingDetails": null,
+  "baseModel": "Anima",
+  "baseModelType": "Standard",
+  "description": null,
+  "uploadType": "Created",
+  "usageControl": "Download",
+  "licensingFee": null,
+  "paidAccess": null,
+  "air": "urn:air:anima:lora:civitai:1623142@2989544",
+  "stats": {
+   "downloadCount": 790,
+   "thumbsUpCount": 61
+  },
+  "model": {
+   "name": "Retro game art (pixel , 8-bit )",
+   "type": "LORA",
+   "nsfw": false,
+   "poi": false
+  },
+  "files": [
+   {
+    "id": 2869079,
+    "sizeKB": 34007.90625,
+    "name": "pixel.safetensors",
+    "overrideName": null,
+    "type": "Model",
+    "pickleScanResult": "Success",
+    "pickleScanMessage": null,
+    "virusScanResult": "Success",
+    "virusScanMessage": null,
+    "scannedAt": "2026-05-30T08:53:02.734",
+    "metadata": {
+     "format": "SafeTensor"
+    },
+    "hashes": {
+     "AutoV1": "E47A50A1",
+     "AutoV2": "026FAB637B",
+     "SHA256": "026FAB637BBDB2938241630CC29B26CD01EAA5E277D233DBD69AB443389486C3",
+     "CRC32": "D9322871",
+     "BLAKE3": "56512DEF07BFBB1F10EB22BDF091616252175AAE56D078ECD6F2B105870DE93E",
+     "AutoV3": "6E2C1A4DC4B5",
+     "SHA256_12": "026FAB637BBD"
+    },
+    "primary": true,
+    "downloadUrl": "https://civitai.com/api/download/models/2989544?fileId=2869079"
+   }
+  ],
+  "images": [
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/d844ae97-7ec6-427c-bed5-eb6d3877432c/original=true/132292656.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "UxOWpWRj~q%M%MWBozt7%MofIUWBtRayt6j[",
+    "type": "image",
+    "metadata": {
+     "hash": "UxOWpWRj~q%M%MWBozt7%MofIUWBtRayt6j[",
+     "size": 790622,
+     "width": 896,
+     "height": 1152
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 2997056551,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels,  (Chemist:1.3)Adorned with vials, pouches, and equipment for carrying and administering potions and concoctions. Usually wears a scholar-like outfit.",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/932c689d-9237-40c4-9399-a7fd001171ed/original=true/132292778.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "U3AmJDxv00DgmiIU9gI^0cV?~EJYIA%g0Lrn",
+    "type": "image",
+    "metadata": {
+     "hash": "U3AmJDxv00DgmiIU9gI^0cV?~EJYIA%g0Lrn",
+     "size": 659168,
+     "width": 896,
+     "height": 1152
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 273460396,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels, 8-bit,   (Mage Wizard:1.3),, Dresses in robes or wizard robes., Typically avoids heavy armor to facilitate spellcasting., Equips magic staffs, spellbooks, or magic orbs.",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/f9ef3a8b-fc8f-4f61-a579-95d9551a8c16/original=true/132292787.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "UMEoJGt6r=oe04WX9aRk}?oJ-.j[0MWCWFay",
+    "type": "image",
+    "metadata": {
+     "hash": "UMEoJGt6r=oe04WX9aRk}?oJ-.j[0MWCWFay",
+     "size": 682198,
+     "width": 896,
+     "height": 1152
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 2084329664,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels, 8-bit,   sepia Sprengeri Fern flowers",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/bd09d0a1-55e6-40db-bb70-f1bdcad6552d/original=true/132292797.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "UbDmBl9GW-t7X:$%M|bI?wNFWCjsI]%LRlRj",
+    "type": "image",
+    "metadata": {
+     "hash": "UbDmBl9GW-t7X:$%M|bI?wNFWCjsI]%LRlRj",
+     "size": 1095757,
+     "width": 896,
+     "height": 1152
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 4113508326,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels, 8-bit,   oldtaipei, tree, outdoors, day, scenery, multiple boys, east asian architecture, architecture, lantern, paper lantern, sky, plant, building, multiple girls, shirt, road, brown hair, food, walking, hat, sitting, long hair, potted plant, chinese clothes, cloud, pants, power lines, holding, street, dress, short hair, pavement, house, standing, 2boys, 3boys, carrying",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5370eef1-8874-4b49-b232-c0b6dbcec9d6/original=true/132292802.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "UmJ[#j%0~n.7_LD+adj;RgtQN1ofWKj;W8t6",
+    "type": "image",
+    "metadata": {
+     "hash": "UmJ[#j%0~n.7_LD+adj;RgtQN1ofWKj;W8t6",
+     "size": 739186,
+     "width": 896,
+     "height": 1152,
+     "nsfwLevelReason": "Knights Vote"
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 2578897038,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels,  Blue Jay It has vibrant blue feathers with a crest on its head.",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e20a9878-52ab-45b7-89d7-f66c48277a5e/original=true/132292808.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "U6IhjUNK%#~W~qxuRPV@yY-:R59G4nITx]xv",
+    "type": "image",
+    "metadata": {
+     "hash": "U6IhjUNK%#~W~qxuRPV@yY-:R59G4nITx]xv",
+     "size": 314818,
+     "width": 896,
+     "height": 1152,
+     "nsfwLevelReason": "Knights Vote"
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 3254496642,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels,  White-throated Sparrow It has a grayish-brown body, a white throat, and a yellow spot between the eye and bill.",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e8635c3c-463b-4fe3-83a8-4baf818466f9/original=true/132292814.jpeg",
+    "nsfwLevel": 2,
+    "width": 896,
+    "height": 1152,
+    "hash": "U8F#Er570h$%~Usm5Soy.Re:D*n%00xs-nsm",
+    "type": "image",
+    "metadata": {
+     "hash": "U8F#Er570h$%~Usm5Soy.Re:D*n%00xs-nsm",
+     "size": 973319,
+     "width": 896,
+     "height": 1152
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 957385112,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels,  oldtaipei, no humans, scenery, door, outdoors, building, window, sign, traditional media, road, street",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/30518e76-65aa-49ab-ad99-6b5f961884d3/original=true/132292939.jpeg",
+    "nsfwLevel": 2,
+    "width": 896,
+    "height": 1152,
+    "hash": "UACiw5adK6X900oz0KD%_2IV~B-o01s.E1NI",
+    "type": "image",
+    "metadata": {
+     "hash": "UACiw5adK6X900oz0KD%_2IV~B-o01s.E1NI",
+     "size": 981179,
+     "width": 896,
+     "height": 1152
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 1942251465,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels, 8-bit,   (Time Mage:1.3)Adorned with robes featuring motifs of clocks or celestial bodies, wielding a staff with a unique design.",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   },
+   {
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/993fa3af-ea7e-4b4c-a538-2967c26b86ef/original=true/132292946.jpeg",
+    "nsfwLevel": 1,
+    "width": 896,
+    "height": 1152,
+    "hash": "UcM$_2-:~qNH%fM{%1oz%0xaixjH~VS2R*sA",
+    "type": "image",
+    "metadata": {
+     "hash": "UcM$_2-:~qNH%fM{%1oz%0xaixjH~VS2R*sA",
+     "size": 731108,
+     "width": 896,
+     "height": 1152,
+     "nsfwLevelReason": "Knights Vote"
+    },
+    "minor": false,
+    "poi": false,
+    "meta": {
+     "RNG": "CPU",
+     "seed": 2130971145,
+     "Model": "UnstableAnimaV1-12step",
+     "Shift": "4",
+     "steps": 12,
+     "width": 896,
+     "hashes": {
+      "model": "b033754e08",
+      "lora:pixel": "6e2c1a4dc4b5"
+     },
+     "height": 1152,
+     "prompt": "newest, score_9, score_8, score_7, masterpiece, best_quality, very_aesthetic, highres, absurdres, ultra_detailed, \n <lora:pixel:2> pixel_art pixelated, pixels, 8-bit,   1girl,  dutch_braid,,short hair,  green  hair,  light beige eyes,  Standard breasts , , Peach color theme, gold clothes, Twisted hair tie Sunburst earrings crown necklace ,",
+     "Version": "neo-2.22",
+     "sampler": "ER SDE",
+     "Module 1": "qwen_image_vae",
+     "Module 2": "qwen_3_06b_base",
+     "cfgScale": 4,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "6e2c1a4dc4b5",
+       "name": "pixel",
+       "type": "lora",
+       "weight": 2
+      },
+      {
+       "hash": "b033754e08",
+       "name": "UnstableAnimaV1-12step",
+       "type": "model"
+      }
+     ],
+     "Model hash": "b033754e08",
+     "Schedule type": "Beta",
+     "negativePrompt": "score_1, score_2, score_3, score_4, score_5, jpeg artifacts, worst_quality, bad_quality, bad_hands, very_displeasing, lowres, extra_digit, fewer_digits, jpeg, watermark, instagram_username, twitter_username, patreon_username, frame, comic_fram",
+     "Beta schedule beta": "0.6",
+     "Beta schedule alpha": "0.6",
+     "Style Selector Enabled": "True",
+     "Style Selector Language": "default",
+     "Style Selector Styles Used": "",
+     "Style Selector At Beginning": "False",
+     "Style Selector Random Category": "ALL",
+     "Style Selector Use Current Prompt": "False"
+    },
+    "availability": "Public",
+    "hasMeta": true,
+    "hasPositivePrompt": true,
+    "onSite": false,
+    "remixOfId": null
+   }
+  ],
+  "downloadUrl": "https://civitai.com/api/download/models/2989544"
+ }
+}

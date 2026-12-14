@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "id": "anima",
+  "display_name": "Anima (2B anime DiT)",
+  "dialect": "hybrid",
+  "dialect_notes": "Danbooru-style tags plus short natural-language sentences. Artist styles use '@name' tags. Quality/era tags (masterpiece, best quality, score_N, newest) are recognised.",
+  "text_encoder": "qwen_3_06b_base",
+  "quality_prefix": [
+    "masterpiece",
+    "best quality",
+    "score_7",
+    "newest"
+  ],
+  "negative_base": [
+    "worst quality",
+    "low quality",
+    "score_1",
+    "score_2",
+    "blurry",
+    "jpeg artifacts",
+    "watermark",
+    "signature",
+    "text"
+  ],
+  "defaults": {
+    "sampler": "ER SDE",
+    "scheduler": "Beta",
+    "steps": 30,
+    "cfg_scale": 4.5,
+    "shift": 3.0,
+    "width": 1024,
+    "height": 1024
+  },
+  "ranges": {
+    "steps": [
+      1,
+      100
+    ],
+    "cfg_scale": [
+      1.0,
+      12.0
+    ],
+    "shift": [
+      0.5,
+      10.0
+    ],
+    "width": [
+      256,
+      2048
+    ],
+    "height": [
+      256,
+      2048
+    ]
+  },
+  "dimension_multiple": 64,
+  "aspect_buckets": {
+    "1:1": [
+      1024,
+      1024
+    ],
+    "2:3": [
+      832,
+      1216
+    ],
+    "3:2": [
+      1216,
+      832
+    ],
+    "3:4": [
+      896,
+      1152
+    ],
+    "4:3": [
+      1152,
+      896
+    ],
+    "9:16": [
+      768,
+      1344
+    ],
+    "16:9": [
+      1344,
+      768
+    ]
+  },
+  "evidence": {
+    "defaults": "Forge Neo 'anima' preset in config.json (ER SDE/Beta) + Civitai example images (CFG 4-5, 30 steps); shift 3.0 is an engine default, user used 3.5",
+    "aspect_buckets": "LoRA training buckets observed in safetensors metadata (832x1216, 896x1152, 1024x1024, ...)"
+  },
+  "content": {
+    "safe_positive": [
+      "safe"
+    ],
+    "safe_negative": [
+      "nsfw",
+      "explicit",
+      "nude",
+      "nipples",
+      "sex"
+    ]
+  }
+}

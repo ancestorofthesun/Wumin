@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "anima-base-1-painterly-v2",
+  "file": "anima-base-1-painterly-v2.safetensors",
+  "architecture": "anima",
+  "display_name": "Impasto, Impressionism, Chiaroscuro - Painterly Styles",
+  "hashes": {
+    "sha256": "4cf69120fe0a6fbeff2c331f3d46ea8a0d6b5aa8144df8fd8b97e5571b6bcdb1",
+    "autov2": "4cf69120fe"
+  },
+  "civitai": {
+    "modelId": 1478417,
+    "versionId": 2955844,
+    "version": "v2.0 [anima-base-1]",
+    "base_model": "Anima"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/47b39897-7430-49d7-aac6-93eadd551e14/width=450/131093777.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "civitai",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [
+    "Civitai lists these as keywords; none is added automatically."
+  ],
+  "category": "style",
+  "triggers": [],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "training_tags_top": [],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null,
+  "concept_keywords": [
+    "painterly",
+    "brushstroke",
+    "impasto",
+    "oil painting \\(medium\\)",
+    "impressionism",
+    "chiaroscuro"
+  ]
+}

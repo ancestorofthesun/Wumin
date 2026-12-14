@@ -1,0 +1,26 @@
+{
+ "status": 404,
+ "url": "https://civitai.com/api/v1/model-versions/by-hash/0000000000000000000000000000000000000000000000000000000000000000",
+ "headers": {
+  "Date": "Mon, 07 Dec 2026 14:48:35 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "27",
+  "Connection": "close",
+  "access-control-allow-headers": "Authorization, Content-Type, *",
+  "access-control-allow-methods": "GET",
+  "access-control-allow-origin": "*",
+  "cache-control": "public, s-maxage=3600, stale-while-revalidate=1800",
+  "etag": "\"rrckphpcqbr\"",
+  "vary": "Authorization",
+  "x-frame-options": "DENY",
+  "x-handled-by": "civitai-dp-prod-api-primary-5f4b648f9d-qc65l",
+  "Server-Timing": "cfCacheStatus;desc=\"HIT\"",
+  "cf-cache-status": "HIT",
+  "Server": "cloudflare",
+  "CF-RAY": "a66455066951b1e1-ARN",
+  "alt-svc": "h3=\":443\"; ma=86400"
+ },
+ "json": {
+  "error": "Model not found"
+ }
+}

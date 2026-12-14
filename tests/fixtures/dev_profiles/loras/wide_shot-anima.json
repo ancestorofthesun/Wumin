@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "wide_shot-anima",
+  "file": "wide_shot-anima.safetensors",
+  "display_name": "Wideshot - Anima",
+  "architecture": "anima",
+  "category": "composition",
+  "triggers": [],
+  "weight": {
+    "default": 0.7,
+    "min": 0.3,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": "wide shot",
+  "civitai": {
+    "modelId": 2479454,
+    "versionId": 2787680,
+    "version": "v1.0"
+  },
+  "hashes": {
+    "sha256": "664135a1c893b5c3b95a5d2b7af50e7598f66f6c8aa817cc7c4dd741d9a7960c"
+  },
+  "training_tags_top": [
+    "long hair",
+    "1girl",
+    "solo",
+    "outdoors",
+    "sky",
+    "scenery",
+    "dress",
+    "skirt",
+    "standing",
+    "long sleeves",
+    "day",
+    "cloud"
+  ],
+  "example_settings": {
+    "sampler": "er_sde",
+    "cfg": 4,
+    "steps": 30
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "none_published",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

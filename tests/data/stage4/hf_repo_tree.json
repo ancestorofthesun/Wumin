@@ -1,0 +1,317 @@
+{
+ "status": 200,
+ "url": "https://huggingface.co/api/models/OnomaAIResearch/Illustrious-xl-early-release-v0/tree/main?recursive=true",
+ "headers": {
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "6385",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:37 GMT",
+  "ETag": "W/\"18f1-4TfvdQWXoGTNExgTBk7HrZRH294\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c745-2c719b79296e31a92c97df09",
+  "RateLimit": "\"api\";r=495;t=51",
+  "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "X-Cache": "Miss from cloudfront",
+  "Via": "1.1 4888a1b692b693505c9036bc998623cc.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "9m9Db8DLNmdlRe5GOYVdarkks97jVADwG6SL6YuEDlSR5qYR2OhuKw==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "json": [
+  {
+   "type": "directory",
+   "oid": "89ef23fd2fd0ce1a96da8cf48b3ed215c2ef1c4c",
+   "size": 0,
+   "path": "scheduler"
+  },
+  {
+   "type": "directory",
+   "oid": "ee4be087e470b40e5ee1a582c210f3117da979e0",
+   "size": 0,
+   "path": "text_encoder"
+  },
+  {
+   "type": "directory",
+   "oid": "96aa6bac089460e14f8e2eb99d65245a498849a6",
+   "size": 0,
+   "path": "text_encoder_2"
+  },
+  {
+   "type": "directory",
+   "oid": "1541da1a03cdb6d2e32a40f3b22ecf2cd43e3691",
+   "size": 0,
+   "path": "tokenizer"
+  },
+  {
+   "type": "directory",
+   "oid": "cb72b15abe0cee7fdac6ca97be8bc040de58dbe0",
+   "size": 0,
+   "path": "tokenizer_2"
+  },
+  {
+   "type": "directory",
+   "oid": "12e19b77a3c2998835ba5adce4a5c3eab9aaae71",
+   "size": 0,
+   "path": "unet"
+  },
+  {
+   "type": "directory",
+   "oid": "16cb59647ed575c8cff8f268ab97f45f4cfedd59",
+   "size": 0,
+   "path": "vae"
+  },
+  {
+   "type": "file",
+   "oid": "fb4481ba0bf71d847e658bc13a7b1da39c827691",
+   "size": 390435,
+   "lfs": {
+    "oid": "4dd591d2fb928281f9c8ad922b4993800204f20745f3cf3561f3fa159ad24912",
+    "size": 390435,
+    "pointerSize": 131
+   },
+   "xetHash": "06f4ef0fd0480a4b03a5ecc09a6555a68c308b09f6e97d7ef6ecc66e8a7eb59f",
+   "path": "(OnomaAI)Official Description_Feb,12,2025.pdf"
+  },
+  {
+   "type": "file",
+   "oid": "4b72226388847fe45fe23011e07407e534eced28",
+   "size": 1700,
+   "path": ".gitattributes"
+  },
+  {
+   "type": "file",
+   "oid": "cd4fffe709690965e6b4103f81afec5953a2387c",
+   "size": 235909350,
+   "lfs": {
+    "oid": "8027d338f6cfe717fda33c08b249bbc4c1184b6dbd5b6a79acada7c437604c48",
+    "size": 235909350,
+    "pointerSize": 134
+   },
+   "xetHash": "92d58e945ab4f6a94e5c823f5cc0894ec3037f35abab61dd792c532e27594045",
+   "path": "Illustrious Technical Report.pdf"
+  },
+  {
+   "type": "file",
+   "oid": "9d5262960faa7cb8c02b23483f1c9f4c158e5511",
+   "size": 6938040286,
+   "lfs": {
+    "oid": "e3d12d0f76d61aa31d2668a2217e5b642592193f2946842c44d7056ea5469cce",
+    "size": 6938040286,
+    "pointerSize": 135
+   },
+   "xetHash": "bb860ee8745a225317e6b9748b33e41a73abeb5bdf9d567af5b91661fbfe40ab",
+   "path": "Illustrious-XL-v0.1-GUIDED.safetensors"
+  },
+  {
+   "type": "file",
+   "oid": "346386c77f1a70034ab791b9685ce090eaa44d10",
+   "size": 6938040760,
+   "lfs": {
+    "oid": "3e15ba00387db678ab4a099f75771c4f5ac67fda9e7100a01d263eaf30145aa9",
+    "size": 6938040760,
+    "pointerSize": 135
+   },
+   "xetHash": "090ee4d8f825ce1cb9ea79762f1d9f11718b03b4953f1d7071c704c7e20925a3",
+   "path": "Illustrious-XL-v0.1.safetensors"
+  },
+  {
+   "type": "file",
+   "oid": "958cf40665e5f9296865a2abe538def8655126c6",
+   "size": 16918,
+   "path": "README.md"
+  },
+  {
+   "type": "file",
+   "oid": "66e2cbd993304895abc8ae82ae1bce678f44ad97",
+   "size": 4337,
+   "path": "TERM_OF_USE"
+  },
+  {
+   "type": "file",
+   "oid": "53c0acc82e76bbc632d7e4f8af183b15e917672b",
+   "size": 671,
+   "path": "model_index.json"
+  },
+  {
+   "type": "file",
+   "oid": "cf217325cac4284b758fc9b734959a87f80da9a5",
+   "size": 613,
+   "path": "scheduler/scheduler_config.json"
+  },
+  {
+   "type": "file",
+   "oid": "e6dc9e41cdf5860bfcda43ba45314c1315b22470",
+   "size": 585,
+   "path": "text_encoder/config.json"
+  },
+  {
+   "type": "file",
+   "oid": "00183e1f12946846f96a672e1d8c584f176ccd1d",
+   "size": 246144152,
+   "lfs": {
+    "oid": "f8480c7d1b3ee29a5a9922d5c088dfbfc6d5b94c8d7312892eacfe7a880052cc",
+    "size": 246144152,
+    "pointerSize": 134
+   },
+   "xetHash": "ff38caf2ab1336105d5d672965312fe30756c3ef3b99412a0a865acffbfa37ff",
+   "path": "text_encoder/model.safetensors"
+  },
+  {
+   "type": "file",
+   "oid": "fefa484a07da3494a8a30a35f8cf3ec77d03b2db",
+   "size": 492306586,
+   "lfs": {
+    "oid": "5d26ce4bc9941bc2906ce139d0729f0b1d0439ef38d89e441e2ddf2db55d2d85",
+    "size": 492306586,
+    "pointerSize": 134
+   },
+   "xetHash": "19d609afef0051ad55eac35d68e697f5c13c53dd165bc373ce17d678015f24b7",
+   "path": "text_encoder/pytorch_model.bin"
+  },
+  {
+   "type": "file",
+   "oid": "d938f259e29c062b21e17a7faaf9aba2fb7e7c34",
+   "size": 595,
+   "path": "text_encoder_2/config.json"
+  },
+  {
+   "type": "file",
+   "oid": "63913cae671f1c0a714f9a0b9ac9bf8180acc949",
+   "size": 1389382176,
+   "lfs": {
+    "oid": "b3869d29e594963c7638f6259e739f11a811b0dd9eb3e354f2c348a5f8fc4c7b",
+    "size": 1389382176,
+    "pointerSize": 135
+   },
+   "xetHash": "41886cc51b7771624c5b5d7b153dbc0fd56f6772495ddc97ec0578aec5b463d6",
+   "path": "text_encoder_2/model.safetensors"
+  },
+  {
+   "type": "file",
+   "oid": "223cc90301901d64fc094e4f50bf3dd82b9e111f",
+   "size": 2778810142,
+   "lfs": {
+    "oid": "9a87779e938ab66363f3e08e098b3cd0fc87dc03dadc8b6203f4861de2a93bcd",
+    "size": 2778810142,
+    "pointerSize": 135
+   },
+   "xetHash": "383b56f51db5713bead5a36a679fa2ed6ffed70320be1b2c7b462e0513480b7d",
+   "path": "text_encoder_2/pytorch_model.bin"
+  },
+  {
+   "type": "file",
+   "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+   "size": 524619,
+   "path": "tokenizer/merges.txt"
+  },
+  {
+   "type": "file",
+   "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+   "size": 472,
+   "path": "tokenizer/special_tokens_map.json"
+  },
+  {
+   "type": "file",
+   "oid": "1bf819b6621086dc92428e2c9c8bbab39211fd55",
+   "size": 704,
+   "path": "tokenizer/tokenizer_config.json"
+  },
+  {
+   "type": "file",
+   "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+   "size": 1059962,
+   "path": "tokenizer/vocab.json"
+  },
+  {
+   "type": "file",
+   "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+   "size": 524619,
+   "path": "tokenizer_2/merges.txt"
+  },
+  {
+   "type": "file",
+   "oid": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+   "size": 460,
+   "path": "tokenizer_2/special_tokens_map.json"
+  },
+  {
+   "type": "file",
+   "oid": "bd2abe19377557ff5771584921f9b65fa041fef0",
+   "size": 855,
+   "path": "tokenizer_2/tokenizer_config.json"
+  },
+  {
+   "type": "file",
+   "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+   "size": 1059962,
+   "path": "tokenizer_2/vocab.json"
+  },
+  {
+   "type": "file",
+   "oid": "0b2ca2d80bc2982eb80c0cce3c7120bc406f4c12",
+   "size": 1773,
+   "path": "unet/config.json"
+  },
+  {
+   "type": "file",
+   "oid": "7caac518c8ac5e689845bbd71f5a914e4fe8a93d",
+   "size": 10270604314,
+   "lfs": {
+    "oid": "bb4545d21e403300f3754bff05e3deb1ff1143e651e8bcba41361b7338751718",
+    "size": 10270604314,
+    "pointerSize": 136
+   },
+   "xetHash": "68c322324dfb4e873fbd9a6906c94f656c1f3336f17bdecb14f5de191ca57322",
+   "path": "unet/diffusion_pytorch_model.bin"
+  },
+  {
+   "type": "file",
+   "oid": "5463754d1c3eb9ef224017f9464bfd0d66ea48a2",
+   "size": 5135149760,
+   "lfs": {
+    "oid": "29c786282e39bc85776ec7581a1722d0ec3e931e8fae65ea55b7c0c52b72005e",
+    "size": 5135149760,
+    "pointerSize": 135
+   },
+   "xetHash": "3818dba092d14fb54edbe82648875d8a6fc6f2eebd6de2f3ae991ae1e2d4e985",
+   "path": "unet/diffusion_pytorch_model.safetensors"
+  },
+  {
+   "type": "file",
+   "oid": "fb9b6b11a836e0495432f714f83ddb295420063e",
+   "size": 764,
+   "path": "vae/config.json"
+  },
+  {
+   "type": "file",
+   "oid": "fc0203e72bb76e4f27890a36c000187fa5e44a74",
+   "size": 334712578,
+   "lfs": {
+    "oid": "8848a782919bded9e5a4cd29f690eeddfac7d37b9ec0ec26dc9583711d68697f",
+    "size": 334712578,
+    "pointerSize": 134
+   },
+   "xetHash": "7c40132bee1d1d35c402008f3d8d2967f92eb643cbbecefd13c8c71448c18b4f",
+   "path": "vae/diffusion_pytorch_model.bin"
+  },
+  {
+   "type": "file",
+   "oid": "c4663db966f401ce4f88d6b895023bf966ed6f92",
+   "size": 167335342,
+   "lfs": {
+    "oid": "6353737672c94b96174cb590f711eac6edf2fcce5b6e91aa9d73c5adc589ee48",
+    "size": 167335342,
+    "pointerSize": 134
+   },
+   "xetHash": "01e7a673a361e9764c0cc8d373e002ac9554e8a4b1f9e9c2e7b58f8af31b1801",
+   "path": "vae/diffusion_pytorch_model.safetensors"
+  }
+ ]
+}

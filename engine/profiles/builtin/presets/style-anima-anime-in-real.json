@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "name": "Anime Through the Lens",
+  "architecture": "anima",
+  "description": "Anime characters placed in a realistic, photographic background with depth of field.",
+  "settings": {
+    "sampler": "DPM++ 2M",
+    "scheduler": "Beta",
+    "steps": 25,
+    "cfg_scale": 5.0,
+    "loras": [
+      {
+        "id": "Anima_in_real_update_v2_epoch_20",
+        "weight": 1.0
+      }
+    ],
+    "positive_extra": [
+      "@Ani3rel",
+      "anime character",
+      "photo background",
+      "depth of field"
+    ]
+  },
+  "style": {
+    "family": "style-anima-anime-in-real",
+    "family_name": "Anime Through the Lens",
+    "summary": "Anime characters placed in a realistic, photographic background with depth of field.",
+    "llm": "An anime-style character in a realistic photographic environment (real-world location, photo background, depth of field, blurry background). Keep the character drawn in anime style and describe the real place behind them in photographic terms.",
+    "requires": [
+      {
+        "lora": "Anima_in_real_update_v2_epoch_20",
+        "civitai_version_id": 3202009,
+        "weight": 1.0,
+        "name": "Anime in real",
+        "bytes": 276824064
+      }
+    ],
+    "source": "https://civitai.red/models/1979448?modelVersionId=3202009",
+    "example": "style-anima-anime-in-real.jpg"
+  }
+}

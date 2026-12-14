@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "fixpixel_ANI",
+  "file": "fixpixel_ANI.safetensors",
+  "display_name": "FixPixel - Style",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [
+    "fx-p1xel4rt"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 60
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9517805,
+    "versionId": 9117233,
+    "version": "ANI03"
+  },
+  "hashes": {
+    "sha256": "656d1d93e7d9995936ad5f48d6ca3a82218f3d5188cd6a4842e714bf7daaaf33"
+  },
+  "training_tags_top": [
+    "fx-p1xel4rt",
+    "masterpiece",
+    "1girl",
+    "simple background",
+    "full body",
+    "open mouth",
+    "long hair",
+    "looking at viewer",
+    "standing",
+    "short hair",
+    "nipples",
+    "navel"
+  ],
+  "example_settings": {
+    "sampler": "Euler a",
+    "cfg": 5,
+    "steps": 28
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

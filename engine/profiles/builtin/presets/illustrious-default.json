@@ -1,0 +1,8 @@
+{
+ "schema_version": 1,
+ "name": "Illustrious default",
+ "description": "Plain Illustrious image with the architecture's recommended settings.",
+ "architecture": "illustrious",
+ "settings": {},
+ "example": "plain-illustrious-default.jpg"
+}

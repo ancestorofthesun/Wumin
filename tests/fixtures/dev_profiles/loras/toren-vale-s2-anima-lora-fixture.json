@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "toren-vale-s2-anima-lora-fixture",
+  "file": "toren-vale-s2-anima-lora-fixture.safetensors",
+  "display_name": "Toren Vale - BlessWorld",
+  "architecture": "anima",
+  "category": "character",
+  "triggers": [
+    "toren vale, vale toren, short hair, brown hair, green eyes, male focus, anime screencap",
+    "shirt, long sleeves, white shirt, belt, pants, capelet, brown belt"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.4,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": null
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9665928,
+    "versionId": 9687003,
+    "version": "anime s2"
+  },
+  "hashes": {
+    "sha256": "9e5c1fbc4f7a3a7e340e11212262066967db10df3759754f910ebfa7f2da311d"
+  },
+  "training_tags_top": [
+    "toren vale",
+    "brown hair",
+    "1boy",
+    "vale toren",
+    "short hair",
+    "male focus",
+    "solo",
+    "green eyes",
+    "open mouth",
+    "capelet",
+    "cape",
+    "parody"
+  ],
+  "example_settings": null,
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

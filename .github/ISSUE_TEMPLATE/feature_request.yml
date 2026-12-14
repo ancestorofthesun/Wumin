@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest something Wumin could do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to make or do?
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Where does Wumin get in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea (optional)
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: This works on Windows (Wumin is Windows only)
+          required: true

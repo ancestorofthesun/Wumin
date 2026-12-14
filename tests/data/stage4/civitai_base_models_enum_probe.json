@@ -1,0 +1,29 @@
+{
+ "status": 200,
+ "url": "https://civitai.com/api/v1/models?types=LORA&baseModels=NotARealBase&limit=1",
+ "headers": {
+  "Date": "Mon, 07 Dec 2026 14:48:36 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "26",
+  "Connection": "close",
+  "access-control-allow-headers": "Authorization, Content-Type, *",
+  "access-control-allow-methods": "GET",
+  "access-control-allow-origin": "*",
+  "Cache-Control": "public, s-maxage=300, stale-while-revalidate=150",
+  "etag": "\"15xnb4t0xydq\"",
+  "vary": "Authorization",
+  "x-feed-go-served": "go",
+  "x-feed-go-version": "0.0.99",
+  "x-frame-options": "DENY",
+  "Accept-Ranges": "bytes",
+  "Server-Timing": "cfCacheStatus;desc=\"MISS\"",
+  "cf-cache-status": "MISS",
+  "Server": "cloudflare",
+  "CF-RAY": "a66455093ad8a68a-ARN",
+  "alt-svc": "h3=\":443\"; ma=86400"
+ },
+ "json": {
+  "items": [],
+  "metadata": {}
+ }
+}

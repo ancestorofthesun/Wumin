@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "Anima_in_real_update_v2_epoch_20",
+  "file": "Anima_in_real_update_v2_epoch_20.safetensors",
+  "display_name": "Anime in real",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [
+    "@Ani3rel"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 1979448,
+    "versionId": 3202009,
+    "version": "v1.5 - Anima"
+  },
+  "hashes": {
+    "sha256": "f517e791fadba65eaa6e90fcb29984c26f11d1ce094c5ed38c14cb2aec043d82"
+  },
+  "training_tags_top": [
+    ""
+  ],
+  "example_settings": null,
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "id": "illustrious",
+  "display_name": "Illustrious (SDXL anime)",
+  "family": "sdxl",
+  "dialect": "booru",
+  "dialect_notes": "Danbooru-style tags (1girl, long hair, ...) with a few natural-language phrases. Quality tags at the front.",
+  "text_encoder": "built-in (inside the checkpoint)",
+  "quality_prefix": [
+    "masterpiece",
+    "best quality",
+    "amazing quality"
+  ],
+  "negative_base": [
+    "worst quality",
+    "low quality",
+    "bad quality",
+    "worst detail",
+    "sketch",
+    "censor",
+    "watermark",
+    "signature",
+    "text"
+  ],
+  "defaults": {
+    "sampler": "Euler a",
+    "scheduler": "Automatic",
+    "steps": 28,
+    "cfg_scale": 6.0,
+    "width": 832,
+    "height": 1216
+  },
+  "ranges": {
+    "steps": [
+      1,
+      100
+    ],
+    "cfg_scale": [
+      1.0,
+      15.0
+    ],
+    "width": [
+      512,
+      2048
+    ],
+    "height": [
+      512,
+      2048
+    ]
+  },
+  "dimension_multiple": 64,
+  "aspect_buckets": {
+    "1:1": [
+      1024,
+      1024
+    ],
+    "2:3": [
+      832,
+      1216
+    ],
+    "3:2": [
+      1216,
+      832
+    ],
+    "3:4": [
+      896,
+      1152
+    ],
+    "4:3": [
+      1152,
+      896
+    ],
+    "9:16": [
+      768,
+      1344
+    ],
+    "16:9": [
+      1344,
+      768
+    ]
+  },
+  "self_contained": true,
+  "evidence": {
+    "defaults": "Common community defaults for this family (Euler a, ~28 steps); engine starting point, not tuned on this PC yet",
+    "aspect_buckets": "SDXL training buckets (about 1 megapixel)",
+    "quality_prefix": "Illustrious / WAI model cards recommend 'masterpiece, best quality, amazing quality'"
+  },
+  "content": {
+    "safe_positive": [
+      "general"
+    ],
+    "safe_negative": [
+      "nsfw",
+      "explicit",
+      "nude",
+      "nipples",
+      "sex"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "schema_version": 1,
+ "name": "Anima quick test",
+ "description": "Low-cost engine test: 768x768, 12 steps. Not for quality judgement.",
+ "architecture": "anima",
+ "settings": {
+  "width": 768,
+  "height": 768,
+  "steps": 12
+ },
+ "example": "plain-anima-quicktest.jpg"
+}

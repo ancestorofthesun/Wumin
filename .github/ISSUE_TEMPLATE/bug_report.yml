@@ -1,0 +1,76 @@
+name: Bug report
+description: Something in Wumin doesn't work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please remove API keys, your Windows user name and private prompts from anything you paste.
+  - type: input
+    id: version
+    attributes:
+      label: Wumin version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Graphics card, video memory and RAM
+      placeholder: "RTX 4060 8 GB, 32 GB RAM"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      options:
+        - Installer
+        - Setup (Forge Neo)
+        - Setup (LM Studio, Civitai key, models)
+        - Create / generating
+        - Gallery, editing or upscaling
+        - Library, Discover or downloads
+        - Settings or language
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: forge
+    attributes:
+      label: Forge Neo
+      options:
+        - Wumin installed it
+        - I pointed Wumin at my own Forge Neo
+        - Not installed yet
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Steps to reproduce, as exactly as you can.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log lines
+      description: From %LOCALAPPDATA%\com.wumin.desktop\logs. Only the relevant part, with private details removed.
+      render: text
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag images here if the problem is visible.

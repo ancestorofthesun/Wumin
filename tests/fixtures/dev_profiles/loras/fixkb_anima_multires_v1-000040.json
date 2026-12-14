@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "fixkb_anima_multires_v1-000040",
+  "file": "fixkb_anima_multires_v1-000040.safetensors",
+  "display_name": "fixartist",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [
+    "@fixkb"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 30
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9824138,
+    "versionId": 9616730,
+    "version": "fixkb_anima_multires_v1-0"
+  },
+  "hashes": {
+    "sha256": "7582a4dfcecddaac67952aba3e28b27a1f579cd4804aa413a1c16159f7b23438"
+  },
+  "training_tags_top": [
+    "@fixkb",
+    "1girl",
+    "breasts",
+    "1boy",
+    "hetero",
+    "long hair",
+    "indoors",
+    "solo focus",
+    "penis",
+    "large breasts",
+    "uncensored",
+    "bare shoulders"
+  ],
+  "example_settings": {
+    "sampler": "er_sde",
+    "cfg": 5,
+    "steps": 30
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

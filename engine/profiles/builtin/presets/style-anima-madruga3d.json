@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "name": "Madruga3D",
+  "architecture": "anima",
+  "description": "Soft, polished 3D-render look, like a modern animated film still.",
+  "settings": {
+    "sampler": "ER SDE",
+    "scheduler": "Simple",
+    "steps": 20,
+    "cfg_scale": 5.0,
+    "loras": [
+      {
+        "id": "madruga3d_style_Anima_v1_animab_resume-000019",
+        "weight": 0.95
+      }
+    ],
+    "positive_extra": [
+      "@mdrthrd",
+      "3d",
+      "realistic"
+    ]
+  },
+  "style": {
+    "family": "style-anima-madruga3d",
+    "family_name": "Madruga3D",
+    "summary": "Soft, polished 3D-render look, like a modern animated film still.",
+    "llm": "Polished 3D render look (stylised CG characters, soft studio lighting, subsurface skin, shallow depth of field). Describe the character, pose and setting as for a 3D render; avoid 2D drawing terms like line art or sketch.",
+    "requires": [
+      {
+        "lora": "madruga3d_style_Anima_v1_animab_resume-000019",
+        "civitai_version_id": 2947300,
+        "weight": 0.95,
+        "name": "Madruga3D style",
+        "bytes": 367001600
+      }
+    ],
+    "source": "https://civitai.com/models/2543210?modelVersionId=2947300",
+    "example": "style-anima-madruga3d.jpg"
+  }
+}

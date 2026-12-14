@@ -1,0 +1,2211 @@
+[
+ {
+  "file": "anima-base-v1.0.safetensors",
+  "bytes": 4182218328,
+  "tensor_count": 685,
+  "first_keys": [
+   "net.blocks.0.adaln_modulation_cross_attn.1.weight",
+   "net.blocks.0.adaln_modulation_cross_attn.2.weight",
+   "net.blocks.0.adaln_modulation_mlp.1.weight",
+   "net.blocks.0.adaln_modulation_mlp.2.weight",
+   "net.blocks.0.adaln_modulation_self_attn.1.weight",
+   "net.blocks.0.adaln_modulation_self_attn.2.weight",
+   "net.blocks.0.cross_attn.k_norm.weight",
+   "net.blocks.0.cross_attn.k_proj.weight",
+   "net.blocks.0.cross_attn.output_proj.weight",
+   "net.blocks.0.cross_attn.q_norm.weight",
+   "net.blocks.0.cross_attn.q_proj.weight",
+   "net.blocks.0.cross_attn.v_proj.weight",
+   "net.blocks.0.mlp.layer1.weight",
+   "net.blocks.0.mlp.layer2.weight",
+   "net.blocks.0.self_attn.k_norm.weight",
+   "net.blocks.0.self_attn.k_proj.weight",
+   "net.blocks.0.self_attn.output_proj.weight",
+   "net.blocks.0.self_attn.q_norm.weight",
+   "net.blocks.0.self_attn.q_proj.weight",
+   "net.blocks.0.self_attn.v_proj.weight",
+   "net.blocks.1.adaln_modulation_cross_attn.1.weight",
+   "net.blocks.1.adaln_modulation_cross_attn.2.weight",
+   "net.blocks.1.adaln_modulation_mlp.1.weight",
+   "net.blocks.1.adaln_modulation_mlp.2.weight",
+   "net.blocks.1.adaln_modulation_self_attn.1.weight",
+   "net.blocks.1.adaln_modulation_self_attn.2.weight",
+   "net.blocks.1.cross_attn.k_norm.weight",
+   "net.blocks.1.cross_attn.k_proj.weight",
+   "net.blocks.1.cross_attn.output_proj.weight",
+   "net.blocks.1.cross_attn.q_norm.weight",
+   "net.blocks.1.cross_attn.q_proj.weight",
+   "net.blocks.1.cross_attn.v_proj.weight",
+   "net.blocks.1.mlp.layer1.weight",
+   "net.blocks.1.mlp.layer2.weight",
+   "net.blocks.1.self_attn.k_norm.weight",
+   "net.blocks.1.self_attn.k_proj.weight",
+   "net.blocks.1.self_attn.output_proj.weight",
+   "net.blocks.1.self_attn.q_norm.weight",
+   "net.blocks.1.self_attn.q_proj.weight",
+   "net.blocks.1.self_attn.v_proj.weight",
+   "net.blocks.10.adaln_modulation_cross_attn.1.weight",
+   "net.blocks.10.adaln_modulation_cross_attn.2.weight",
+   "net.blocks.10.adaln_modulation_mlp.1.weight",
+   "net.blocks.10.adaln_modulation_mlp.2.weight",
+   "net.blocks.10.adaln_modulation_self_attn.1.weight",
+   "net.blocks.10.adaln_modulation_self_attn.2.weight",
+   "net.blocks.10.cross_attn.k_norm.weight",
+   "net.blocks.10.cross_attn.k_proj.weight",
+   "net.blocks.10.cross_attn.output_proj.weight",
+   "net.blocks.10.cross_attn.q_norm.weight",
+   "net.blocks.10.cross_attn.q_proj.weight",
+   "net.blocks.10.cross_attn.v_proj.weight",
+   "net.blocks.10.mlp.layer1.weight",
+   "net.blocks.10.mlp.layer2.weight",
+   "net.blocks.10.self_attn.k_norm.weight",
+   "net.blocks.10.self_attn.k_proj.weight",
+   "net.blocks.10.self_attn.output_proj.weight",
+   "net.blocks.10.self_attn.q_norm.weight",
+   "net.blocks.10.self_attn.q_proj.weight",
+   "net.blocks.10.self_attn.v_proj.weight"
+  ],
+  "last_keys": [
+   "net.llm_adapter.blocks.5.mlp.0.weight",
+   "net.llm_adapter.blocks.5.mlp.2.bias",
+   "net.llm_adapter.blocks.5.mlp.2.weight",
+   "net.llm_adapter.blocks.5.norm_cross_attn.weight",
+   "net.llm_adapter.blocks.5.norm_mlp.weight",
+   "net.llm_adapter.blocks.5.norm_self_attn.weight",
+   "net.llm_adapter.blocks.5.self_attn.k_norm.weight",
+   "net.llm_adapter.blocks.5.self_attn.k_proj.weight",
+   "net.llm_adapter.blocks.5.self_attn.o_proj.weight",
+   "net.llm_adapter.blocks.5.self_attn.q_norm.weight",
+   "net.llm_adapter.blocks.5.self_attn.q_proj.weight",
+   "net.llm_adapter.blocks.5.self_attn.v_proj.weight",
+   "net.llm_adapter.embed.weight",
+   "net.llm_adapter.norm.weight",
+   "net.llm_adapter.out_proj.bias",
+   "net.llm_adapter.out_proj.weight",
+   "net.t_embedder.1.linear_1.weight",
+   "net.t_embedder.1.linear_2.weight",
+   "net.t_embedding_norm.weight",
+   "net.x_embedder.proj.1.weight"
+  ],
+  "prefixes_top": [
+   [
+    "net.llm_adapter.blocks",
+    114
+   ],
+   [
+    "net.blocks.0",
+    20
+   ],
+   [
+    "net.blocks.1",
+    20
+   ],
+   [
+    "net.blocks.10",
+    20
+   ],
+   [
+    "net.blocks.11",
+    20
+   ],
+   [
+    "net.blocks.12",
+    20
+   ],
+   [
+    "net.blocks.13",
+    20
+   ],
+   [
+    "net.blocks.14",
+    20
+   ],
+   [
+    "net.blocks.15",
+    20
+   ],
+   [
+    "net.blocks.16",
+    20
+   ],
+   [
+    "net.blocks.17",
+    20
+   ],
+   [
+    "net.blocks.18",
+    20
+   ],
+   [
+    "net.blocks.19",
+    20
+   ],
+   [
+    "net.blocks.2",
+    20
+   ],
+   [
+    "net.blocks.20",
+    20
+   ],
+   [
+    "net.blocks.21",
+    20
+   ],
+   [
+    "net.blocks.22",
+    20
+   ],
+   [
+    "net.blocks.23",
+    20
+   ],
+   [
+    "net.blocks.24",
+    20
+   ],
+   [
+    "net.blocks.25",
+    20
+   ],
+   [
+    "net.blocks.26",
+    20
+   ],
+   [
+    "net.blocks.27",
+    20
+   ],
+   [
+    "net.blocks.3",
+    20
+   ],
+   [
+    "net.blocks.4",
+    20
+   ],
+   [
+    "net.blocks.5",
+    20
+   ],
+   [
+    "net.blocks.6",
+    20
+   ],
+   [
+    "net.blocks.7",
+    20
+   ],
+   [
+    "net.blocks.8",
+    20
+   ],
+   [
+    "net.blocks.9",
+    20
+   ],
+   [
+    "net.final_layer.adaln_modulation",
+    2
+   ],
+   [
+    "net.llm_adapter.out_proj",
+    2
+   ],
+   [
+    "net.t_embedder.1",
+    2
+   ],
+   [
+    "net.final_layer.linear",
+    1
+   ],
+   [
+    "net.llm_adapter.embed",
+    1
+   ],
+   [
+    "net.llm_adapter.norm",
+    1
+   ],
+   [
+    "net.t_embedding_norm.weight",
+    1
+   ],
+   [
+    "net.x_embedder.proj",
+    1
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {},
+  "sample_shapes": {
+   "net.blocks.0.adaln_modulation_cross_attn.1.weight": [
+    256,
+    2048
+   ],
+   "net.blocks.0.adaln_modulation_cross_attn.2.weight": [
+    6144,
+    256
+   ],
+   "net.blocks.0.adaln_modulation_mlp.1.weight": [
+    256,
+    2048
+   ],
+   "net.blocks.0.adaln_modulation_mlp.2.weight": [
+    6144,
+    256
+   ],
+   "net.blocks.0.adaln_modulation_self_attn.1.weight": [
+    256,
+    2048
+   ],
+   "net.blocks.0.adaln_modulation_self_attn.2.weight": [
+    6144,
+    256
+   ],
+   "net.blocks.0.cross_attn.k_norm.weight": [
+    128
+   ],
+   "net.blocks.0.cross_attn.k_proj.weight": [
+    2048,
+    1024
+   ],
+   "net.blocks.0.cross_attn.output_proj.weight": [
+    2048,
+    2048
+   ],
+   "net.blocks.0.cross_attn.q_norm.weight": [
+    128
+   ],
+   "net.blocks.0.cross_attn.q_proj.weight": [
+    2048,
+    2048
+   ],
+   "net.blocks.0.cross_attn.v_proj.weight": [
+    2048,
+    1024
+   ]
+  }
+ },
+ {
+  "file": "qwen_image_vae.safetensors",
+  "bytes": 253806246,
+  "tensor_count": 194,
+  "first_keys": [
+   "conv1.bias",
+   "conv1.weight",
+   "conv2.bias",
+   "conv2.weight",
+   "decoder.conv1.bias",
+   "decoder.conv1.weight",
+   "decoder.head.0.gamma",
+   "decoder.head.2.bias",
+   "decoder.head.2.weight",
+   "decoder.middle.0.residual.0.gamma",
+   "decoder.middle.0.residual.2.bias",
+   "decoder.middle.0.residual.2.weight",
+   "decoder.middle.0.residual.3.gamma",
+   "decoder.middle.0.residual.6.bias",
+   "decoder.middle.0.residual.6.weight",
+   "decoder.middle.1.norm.gamma",
+   "decoder.middle.1.proj.bias",
+   "decoder.middle.1.proj.weight",
+   "decoder.middle.1.to_qkv.bias",
+   "decoder.middle.1.to_qkv.weight",
+   "decoder.middle.2.residual.0.gamma",
+   "decoder.middle.2.residual.2.bias",
+   "decoder.middle.2.residual.2.weight",
+   "decoder.middle.2.residual.3.gamma",
+   "decoder.middle.2.residual.6.bias",
+   "decoder.middle.2.residual.6.weight",
+   "decoder.upsamples.0.residual.0.gamma",
+   "decoder.upsamples.0.residual.2.bias",
+   "decoder.upsamples.0.residual.2.weight",
+   "decoder.upsamples.0.residual.3.gamma",
+   "decoder.upsamples.0.residual.6.bias",
+   "decoder.upsamples.0.residual.6.weight",
+   "decoder.upsamples.1.residual.0.gamma",
+   "decoder.upsamples.1.residual.2.bias",
+   "decoder.upsamples.1.residual.2.weight",
+   "decoder.upsamples.1.residual.3.gamma",
+   "decoder.upsamples.1.residual.6.bias",
+   "decoder.upsamples.1.residual.6.weight",
+   "decoder.upsamples.10.residual.0.gamma",
+   "decoder.upsamples.10.residual.2.bias",
+   "decoder.upsamples.10.residual.2.weight",
+   "decoder.upsamples.10.residual.3.gamma",
+   "decoder.upsamples.10.residual.6.bias",
+   "decoder.upsamples.10.residual.6.weight",
+   "decoder.upsamples.11.resample.1.bias",
+   "decoder.upsamples.11.resample.1.weight",
+   "decoder.upsamples.12.residual.0.gamma",
+   "decoder.upsamples.12.residual.2.bias",
+   "decoder.upsamples.12.residual.2.weight",
+   "decoder.upsamples.12.residual.3.gamma",
+   "decoder.upsamples.12.residual.6.bias",
+   "decoder.upsamples.12.residual.6.weight",
+   "decoder.upsamples.13.residual.0.gamma",
+   "decoder.upsamples.13.residual.2.bias",
+   "decoder.upsamples.13.residual.2.weight",
+   "decoder.upsamples.13.residual.3.gamma",
+   "decoder.upsamples.13.residual.6.bias",
+   "decoder.upsamples.13.residual.6.weight",
+   "decoder.upsamples.14.residual.0.gamma",
+   "decoder.upsamples.14.residual.2.bias"
+  ],
+  "last_keys": [
+   "encoder.head.0.gamma",
+   "encoder.head.2.bias",
+   "encoder.head.2.weight",
+   "encoder.middle.0.residual.0.gamma",
+   "encoder.middle.0.residual.2.bias",
+   "encoder.middle.0.residual.2.weight",
+   "encoder.middle.0.residual.3.gamma",
+   "encoder.middle.0.residual.6.bias",
+   "encoder.middle.0.residual.6.weight",
+   "encoder.middle.1.norm.gamma",
+   "encoder.middle.1.proj.bias",
+   "encoder.middle.1.proj.weight",
+   "encoder.middle.1.to_qkv.bias",
+   "encoder.middle.1.to_qkv.weight",
+   "encoder.middle.2.residual.0.gamma",
+   "encoder.middle.2.residual.2.bias",
+   "encoder.middle.2.residual.2.weight",
+   "encoder.middle.2.residual.3.gamma",
+   "encoder.middle.2.residual.6.bias",
+   "encoder.middle.2.residual.6.weight"
+  ],
+  "prefixes_top": [
+   [
+    "decoder.upsamples.4",
+    8
+   ],
+   [
+    "encoder.downsamples.3",
+    8
+   ],
+   [
+    "encoder.downsamples.6",
+    8
+   ],
+   [
+    "decoder.middle.0",
+    6
+   ],
+   [
+    "decoder.middle.2",
+    6
+   ],
+   [
+    "decoder.upsamples.0",
+    6
+   ],
+   [
+    "decoder.upsamples.1",
+    6
+   ],
+   [
+    "decoder.upsamples.10",
+    6
+   ],
+   [
+    "decoder.upsamples.12",
+    6
+   ],
+   [
+    "decoder.upsamples.13",
+    6
+   ],
+   [
+    "decoder.upsamples.14",
+    6
+   ],
+   [
+    "decoder.upsamples.2",
+    6
+   ],
+   [
+    "decoder.upsamples.5",
+    6
+   ],
+   [
+    "decoder.upsamples.6",
+    6
+   ],
+   [
+    "decoder.upsamples.8",
+    6
+   ],
+   [
+    "decoder.upsamples.9",
+    6
+   ],
+   [
+    "encoder.downsamples.0",
+    6
+   ],
+   [
+    "encoder.downsamples.1",
+    6
+   ],
+   [
+    "encoder.downsamples.10",
+    6
+   ],
+   [
+    "encoder.downsamples.4",
+    6
+   ],
+   [
+    "encoder.downsamples.7",
+    6
+   ],
+   [
+    "encoder.downsamples.9",
+    6
+   ],
+   [
+    "encoder.middle.0",
+    6
+   ],
+   [
+    "encoder.middle.2",
+    6
+   ],
+   [
+    "decoder.middle.1",
+    5
+   ],
+   [
+    "encoder.middle.1",
+    5
+   ],
+   [
+    "decoder.upsamples.3",
+    4
+   ],
+   [
+    "decoder.upsamples.7",
+    4
+   ],
+   [
+    "encoder.downsamples.5",
+    4
+   ],
+   [
+    "encoder.downsamples.8",
+    4
+   ],
+   [
+    "decoder.head.2",
+    2
+   ],
+   [
+    "decoder.upsamples.11",
+    2
+   ],
+   [
+    "encoder.downsamples.2",
+    2
+   ],
+   [
+    "encoder.head.2",
+    2
+   ],
+   [
+    "conv1.bias",
+    1
+   ],
+   [
+    "conv1.weight",
+    1
+   ],
+   [
+    "conv2.bias",
+    1
+   ],
+   [
+    "conv2.weight",
+    1
+   ],
+   [
+    "decoder.conv1.bias",
+    1
+   ],
+   [
+    "decoder.conv1.weight",
+    1
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {},
+  "sample_shapes": {
+   "conv1.bias": [
+    32
+   ],
+   "conv1.weight": [
+    32,
+    32,
+    1,
+    1,
+    1
+   ],
+   "conv2.bias": [
+    16
+   ],
+   "conv2.weight": [
+    16,
+    16,
+    1,
+    1,
+    1
+   ],
+   "decoder.conv1.bias": [
+    384
+   ],
+   "decoder.conv1.weight": [
+    384,
+    16,
+    3,
+    3,
+    3
+   ],
+   "decoder.head.0.gamma": [
+    96,
+    1,
+    1,
+    1
+   ],
+   "decoder.head.2.bias": [
+    3
+   ],
+   "decoder.head.2.weight": [
+    3,
+    96,
+    3,
+    3,
+    3
+   ],
+   "decoder.middle.0.residual.0.gamma": [
+    384,
+    1,
+    1,
+    1
+   ],
+   "decoder.middle.0.residual.2.bias": [
+    384
+   ],
+   "decoder.middle.0.residual.2.weight": [
+    384,
+    384,
+    3,
+    3,
+    3
+   ]
+  }
+ },
+ {
+  "file": "qwen_3_06b_base.safetensors",
+  "bytes": 1192135096,
+  "tensor_count": 310,
+  "first_keys": [
+   "model.embed_tokens.weight",
+   "model.layers.0.input_layernorm.weight",
+   "model.layers.0.mlp.down_proj.weight",
+   "model.layers.0.mlp.gate_proj.weight",
+   "model.layers.0.mlp.up_proj.weight",
+   "model.layers.0.post_attention_layernorm.weight",
+   "model.layers.0.self_attn.k_norm.weight",
+   "model.layers.0.self_attn.k_proj.weight",
+   "model.layers.0.self_attn.o_proj.weight",
+   "model.layers.0.self_attn.q_norm.weight",
+   "model.layers.0.self_attn.q_proj.weight",
+   "model.layers.0.self_attn.v_proj.weight",
+   "model.layers.1.input_layernorm.weight",
+   "model.layers.1.mlp.down_proj.weight",
+   "model.layers.1.mlp.gate_proj.weight",
+   "model.layers.1.mlp.up_proj.weight",
+   "model.layers.1.post_attention_layernorm.weight",
+   "model.layers.1.self_attn.k_norm.weight",
+   "model.layers.1.self_attn.k_proj.weight",
+   "model.layers.1.self_attn.o_proj.weight",
+   "model.layers.1.self_attn.q_norm.weight",
+   "model.layers.1.self_attn.q_proj.weight",
+   "model.layers.1.self_attn.v_proj.weight",
+   "model.layers.10.input_layernorm.weight",
+   "model.layers.10.mlp.down_proj.weight",
+   "model.layers.10.mlp.gate_proj.weight",
+   "model.layers.10.mlp.up_proj.weight",
+   "model.layers.10.post_attention_layernorm.weight",
+   "model.layers.10.self_attn.k_norm.weight",
+   "model.layers.10.self_attn.k_proj.weight",
+   "model.layers.10.self_attn.o_proj.weight",
+   "model.layers.10.self_attn.q_norm.weight",
+   "model.layers.10.self_attn.q_proj.weight",
+   "model.layers.10.self_attn.v_proj.weight",
+   "model.layers.11.input_layernorm.weight",
+   "model.layers.11.mlp.down_proj.weight",
+   "model.layers.11.mlp.gate_proj.weight",
+   "model.layers.11.mlp.up_proj.weight",
+   "model.layers.11.post_attention_layernorm.weight",
+   "model.layers.11.self_attn.k_norm.weight",
+   "model.layers.11.self_attn.k_proj.weight",
+   "model.layers.11.self_attn.o_proj.weight",
+   "model.layers.11.self_attn.q_norm.weight",
+   "model.layers.11.self_attn.q_proj.weight",
+   "model.layers.11.self_attn.v_proj.weight",
+   "model.layers.12.input_layernorm.weight",
+   "model.layers.12.mlp.down_proj.weight",
+   "model.layers.12.mlp.gate_proj.weight",
+   "model.layers.12.mlp.up_proj.weight",
+   "model.layers.12.post_attention_layernorm.weight",
+   "model.layers.12.self_attn.k_norm.weight",
+   "model.layers.12.self_attn.k_proj.weight",
+   "model.layers.12.self_attn.o_proj.weight",
+   "model.layers.12.self_attn.q_norm.weight",
+   "model.layers.12.self_attn.q_proj.weight",
+   "model.layers.12.self_attn.v_proj.weight",
+   "model.layers.13.input_layernorm.weight",
+   "model.layers.13.mlp.down_proj.weight",
+   "model.layers.13.mlp.gate_proj.weight",
+   "model.layers.13.mlp.up_proj.weight"
+  ],
+  "last_keys": [
+   "model.layers.8.mlp.up_proj.weight",
+   "model.layers.8.post_attention_layernorm.weight",
+   "model.layers.8.self_attn.k_norm.weight",
+   "model.layers.8.self_attn.k_proj.weight",
+   "model.layers.8.self_attn.o_proj.weight",
+   "model.layers.8.self_attn.q_norm.weight",
+   "model.layers.8.self_attn.q_proj.weight",
+   "model.layers.8.self_attn.v_proj.weight",
+   "model.layers.9.input_layernorm.weight",
+   "model.layers.9.mlp.down_proj.weight",
+   "model.layers.9.mlp.gate_proj.weight",
+   "model.layers.9.mlp.up_proj.weight",
+   "model.layers.9.post_attention_layernorm.weight",
+   "model.layers.9.self_attn.k_norm.weight",
+   "model.layers.9.self_attn.k_proj.weight",
+   "model.layers.9.self_attn.o_proj.weight",
+   "model.layers.9.self_attn.q_norm.weight",
+   "model.layers.9.self_attn.q_proj.weight",
+   "model.layers.9.self_attn.v_proj.weight",
+   "model.norm.weight"
+  ],
+  "prefixes_top": [
+   [
+    "model.layers.0",
+    11
+   ],
+   [
+    "model.layers.1",
+    11
+   ],
+   [
+    "model.layers.10",
+    11
+   ],
+   [
+    "model.layers.11",
+    11
+   ],
+   [
+    "model.layers.12",
+    11
+   ],
+   [
+    "model.layers.13",
+    11
+   ],
+   [
+    "model.layers.14",
+    11
+   ],
+   [
+    "model.layers.15",
+    11
+   ],
+   [
+    "model.layers.16",
+    11
+   ],
+   [
+    "model.layers.17",
+    11
+   ],
+   [
+    "model.layers.18",
+    11
+   ],
+   [
+    "model.layers.19",
+    11
+   ],
+   [
+    "model.layers.2",
+    11
+   ],
+   [
+    "model.layers.20",
+    11
+   ],
+   [
+    "model.layers.21",
+    11
+   ],
+   [
+    "model.layers.22",
+    11
+   ],
+   [
+    "model.layers.23",
+    11
+   ],
+   [
+    "model.layers.24",
+    11
+   ],
+   [
+    "model.layers.25",
+    11
+   ],
+   [
+    "model.layers.26",
+    11
+   ],
+   [
+    "model.layers.27",
+    11
+   ],
+   [
+    "model.layers.3",
+    11
+   ],
+   [
+    "model.layers.4",
+    11
+   ],
+   [
+    "model.layers.5",
+    11
+   ],
+   [
+    "model.layers.6",
+    11
+   ],
+   [
+    "model.layers.7",
+    11
+   ],
+   [
+    "model.layers.8",
+    11
+   ],
+   [
+    "model.layers.9",
+    11
+   ],
+   [
+    "model.embed_tokens.weight",
+    1
+   ],
+   [
+    "model.norm.weight",
+    1
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {
+   "format": "pt"
+  },
+  "sample_shapes": {
+   "model.embed_tokens.weight": [
+    151936,
+    1024
+   ],
+   "model.layers.0.input_layernorm.weight": [
+    1024
+   ],
+   "model.layers.0.mlp.down_proj.weight": [
+    1024,
+    3072
+   ],
+   "model.layers.0.mlp.gate_proj.weight": [
+    3072,
+    1024
+   ],
+   "model.layers.0.mlp.up_proj.weight": [
+    3072,
+    1024
+   ],
+   "model.layers.0.post_attention_layernorm.weight": [
+    1024
+   ],
+   "model.layers.0.self_attn.k_norm.weight": [
+    128
+   ],
+   "model.layers.0.self_attn.k_proj.weight": [
+    1024,
+    1024
+   ],
+   "model.layers.0.self_attn.o_proj.weight": [
+    1024,
+    2048
+   ],
+   "model.layers.0.self_attn.q_norm.weight": [
+    128
+   ],
+   "model.layers.0.self_attn.q_proj.weight": [
+    2048,
+    1024
+   ],
+   "model.layers.0.self_attn.v_proj.weight": [
+    1024,
+    1024
+   ]
+  }
+ },
+ {
+  "file": "pixel.safetensors",
+  "bytes": 34824096,
+  "tensor_count": 1344,
+  "first_keys": [
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_1.alpha",
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_1.lora_down.weight",
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_1.lora_up.weight",
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_2.alpha",
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_2.lora_down.weight",
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_2.lora_up.weight",
+   "lora_unet_blocks_0_adaln_modulation_mlp_1.alpha",
+   "lora_unet_blocks_0_adaln_modulation_mlp_1.lora_down.weight",
+   "lora_unet_blocks_0_adaln_modulation_mlp_1.lora_up.weight",
+   "lora_unet_blocks_0_adaln_modulation_mlp_2.alpha",
+   "lora_unet_blocks_0_adaln_modulation_mlp_2.lora_down.weight",
+   "lora_unet_blocks_0_adaln_modulation_mlp_2.lora_up.weight",
+   "lora_unet_blocks_0_adaln_modulation_self_attn_1.alpha",
+   "lora_unet_blocks_0_adaln_modulation_self_attn_1.lora_down.weight",
+   "lora_unet_blocks_0_adaln_modulation_self_attn_1.lora_up.weight",
+   "lora_unet_blocks_0_adaln_modulation_self_attn_2.alpha",
+   "lora_unet_blocks_0_adaln_modulation_self_attn_2.lora_down.weight",
+   "lora_unet_blocks_0_adaln_modulation_self_attn_2.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_0_mlp_layer1.alpha",
+   "lora_unet_blocks_0_mlp_layer1.lora_down.weight",
+   "lora_unet_blocks_0_mlp_layer1.lora_up.weight",
+   "lora_unet_blocks_0_mlp_layer2.alpha",
+   "lora_unet_blocks_0_mlp_layer2.lora_down.weight",
+   "lora_unet_blocks_0_mlp_layer2.lora_up.weight",
+   "lora_unet_blocks_0_self_attn_k_proj.alpha",
+   "lora_unet_blocks_0_self_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_0_self_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_0_self_attn_output_proj.alpha",
+   "lora_unet_blocks_0_self_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_0_self_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_0_self_attn_q_proj.alpha",
+   "lora_unet_blocks_0_self_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_0_self_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_0_self_attn_v_proj.alpha",
+   "lora_unet_blocks_0_self_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_0_self_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_10_adaln_modulation_cross_attn_1.alpha",
+   "lora_unet_blocks_10_adaln_modulation_cross_attn_1.lora_down.weight",
+   "lora_unet_blocks_10_adaln_modulation_cross_attn_1.lora_up.weight",
+   "lora_unet_blocks_10_adaln_modulation_cross_attn_2.alpha",
+   "lora_unet_blocks_10_adaln_modulation_cross_attn_2.lora_down.weight",
+   "lora_unet_blocks_10_adaln_modulation_cross_attn_2.lora_up.weight",
+   "lora_unet_blocks_10_adaln_modulation_mlp_1.alpha",
+   "lora_unet_blocks_10_adaln_modulation_mlp_1.lora_down.weight",
+   "lora_unet_blocks_10_adaln_modulation_mlp_1.lora_up.weight",
+   "lora_unet_blocks_10_adaln_modulation_mlp_2.alpha",
+   "lora_unet_blocks_10_adaln_modulation_mlp_2.lora_down.weight",
+   "lora_unet_blocks_10_adaln_modulation_mlp_2.lora_up.weight"
+  ],
+  "last_keys": [
+   "lora_unet_blocks_9_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_9_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_9_mlp_layer1.alpha",
+   "lora_unet_blocks_9_mlp_layer1.lora_down.weight",
+   "lora_unet_blocks_9_mlp_layer1.lora_up.weight",
+   "lora_unet_blocks_9_mlp_layer2.alpha",
+   "lora_unet_blocks_9_mlp_layer2.lora_down.weight",
+   "lora_unet_blocks_9_mlp_layer2.lora_up.weight",
+   "lora_unet_blocks_9_self_attn_k_proj.alpha",
+   "lora_unet_blocks_9_self_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_9_self_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_9_self_attn_output_proj.alpha",
+   "lora_unet_blocks_9_self_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_9_self_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_9_self_attn_q_proj.alpha",
+   "lora_unet_blocks_9_self_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_9_self_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_9_self_attn_v_proj.alpha",
+   "lora_unet_blocks_9_self_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_9_self_attn_v_proj.lora_up.weight"
+  ],
+  "prefixes_top": [
+   [
+    "lora_unet_blocks_0_adaln_modulation_cross_attn_1.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_cross_attn_1.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_cross_attn_1.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_cross_attn_2.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_cross_attn_2.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_cross_attn_2.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_mlp_1.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_mlp_1.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_mlp_1.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_mlp_2.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_mlp_2.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_mlp_2.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_self_attn_1.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_self_attn_1.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_self_attn_1.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_self_attn_2.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_self_attn_2.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_adaln_modulation_self_attn_2.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_output_proj.alpha",
+    1
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {
+   "sshs_legacy_hash": "f4efdf40",
+   "ss_ip_noise_gamma_random_strength": "False",
+   "ss_lr_warmup_steps": "100",
+   "ss_network_module": "networks.lora_anima",
+   "ss_adaptive_noise_scale": "None",
+   "ss_gradient_checkpointing": "True",
+   "ss_face_crop_aug_range": "None",
+   "ss_fp8_base": "False",
+   "ss_v2": "False",
+   "ss_huber_schedule": "snr",
+   "modelspec.prediction_type": "epsilon",
+   "ss_max_grad_norm": "1",
+   "modelspec.sai_model_spec": "1.0.1",
+   "ss_huber_c": "0.1",
+   "ss_clip_skip": "None",
+   "ss_weighting_scheme": "logit_normal",
+   "ss_max_validation_steps": "None",
+   "ss_validate_every_n_steps": "None",
+   "ss_output_name": "pixel",
+   "ss_base_model_version": "anima",
+   "ss_learning_rate": "0.00015",
+   "ss_noise_offset_random_strength": "False",
+   "ss_text_encoder_lr": "5e-05",
+   "ss_num_train_images": "97",
+   "ss_resize_interpolation": "None",
+   "ss_multires_noise_discount": "0.3",
+   "ss_caption_dropout_rate": "0.05",
+   "ss_sd_scripts_commit_hash": "00fa7be8fbd761e5001d198cdc588817f4051c29",
+   "ss_datasets": "[{\"is_dreambooth\": true, \"batch_size_per_device\": 3, \"num_train_images\": 97, \"num_reg_images\": 0, \"resolution\": [768, 768], \"enable_bucket\": true, \"min_bucket_reso\": 512, \"max_bucket_reso\": 768, \"tag_frequency\": {\"6_pixel\": {\"pixel_art\": 97, \"1girl\": 57, \"solo\": 66, \"yoko_littner\": 1, \"swimsuit\": 1,…",
+   "ss_network_dropout": "None",
+   "ss_training_comment": "None",
+   "ss_num_reg_images": "0",
+   "ss_validation_split": "0.0",
+   "modelspec.implementation_version": "sd-scripts/00fa7be8fbd761e5001d198cdc588817f4051c29",
+   "ss_seed": "42",
+   "ss_num_validation_images": "0",
+   "ss_max_token_length": "None",
+   "ss_cache_latents": "True",
+   "ss_max_train_steps": "1000",
+   "ss_caption_tag_dropout_rate": "0.0",
+   "ss_validate_every_n_epochs": "None",
+   "ss_discrete_flow_shift": "3",
+   "ss_min_snr_gamma": "None",
+   "ss_session_id": "2792559153",
+   "ss_scale_weight_norms": "None",
+   "ss_tag_frequency": "{\"6_pixel\": {\"pixel_art\": 97, \"1girl\": 57, \"solo\": 66, \"yoko_littner\": 1, \"swimsuit\": 1, \"thighhighs\": 3, \"long_hair\": 42, \"red_hair\": 8, \"bikini\": 1, \"no_shirt\": 1, \"shorts\": 4, \"bikini_top_only\": 1, \"ponytail\": 5, \"breasts\": 10, \"scarf\": 1, \"short_shorts\": 1, \"hair_ornament\": 6, \"large_breasts\": 3…",
+   "ss_timestep_sample_method": "logit_normal",
+   "ss_noise_offset": "None",
+   "modelspec.resolution": "512x512",
+   "modelspec.implementation": "https://github.com/Stability-AI/generative-models",
+   "ss_sigmoid_scale": "1.0",
+   "ss_unet_lr": "None",
+   "ss_epoch": "50",
+   "ss_num_epochs": "50",
+   "modelspec.architecture": "stable-diffusion-v1/lora",
+   "ss_lr_scheduler": "cosine_with_restarts",
+   "ss_mixed_precision": "bf16",
+   "ss_validation_seed": "None",
+   "ss_network_dim": "8",
+   "ss_gradient_accumulation_steps": "2",
+   "ss_network_alpha": "4",
+   "ss_num_batches_per_epoch": "40",
+   "ss_ip_noise_gamma": "None",
+   "ss_huber_scale": "1.0",
+   "ss_zero_terminal_snr": "False",
+   "ss_multires_noise_iterations": "None",
+   "ss_training_started_at": "1780122861.4913738",
+   "ss_caption_dropout_every_n_epochs": "0",
+   "ss_training_finished_at": "1780128406.2254844",
+   "modelspec.date": "2026-05-30T16:06:46",
+   "ss_full_fp16": "False",
+   "ss_optimizer": "bitsandbytes.optim.adamw.AdamW8bit(weight_decay=0.01)",
+   "ss_loss_type": "l2",
+   "ss_debiased_estimation": "False",
+   "ss_steps": "1000",
+   "ss_lowram": "False",
+   "sshs_model_hash": "6e2c1a4dc4b5482f2aabfb97cd0c3b76d3432a512ff8ec7dd3d9a70791ec1e78",
+   "ss_dataset_dirs": "{\"6_pixel\": {\"n_repeats\": 1, \"img_count\": 97}}",
+   "ss_fp8_base_unet": "False",
+   "ss_prior_loss_weight": "1.0",
+   "modelspec.title": "pixel"
+  },
+  "sample_shapes": {
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_1.alpha": [],
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_1.lora_down.weight": [
+    8,
+    2048
+   ],
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_1.lora_up.weight": [
+    256,
+    8
+   ],
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_2.alpha": [],
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_2.lora_down.weight": [
+    8,
+    256
+   ],
+   "lora_unet_blocks_0_adaln_modulation_cross_attn_2.lora_up.weight": [
+    6144,
+    8
+   ],
+   "lora_unet_blocks_0_adaln_modulation_mlp_1.alpha": [],
+   "lora_unet_blocks_0_adaln_modulation_mlp_1.lora_down.weight": [
+    8,
+    2048
+   ],
+   "lora_unet_blocks_0_adaln_modulation_mlp_1.lora_up.weight": [
+    256,
+    8
+   ],
+   "lora_unet_blocks_0_adaln_modulation_mlp_2.alpha": [],
+   "lora_unet_blocks_0_adaln_modulation_mlp_2.lora_down.weight": [
+    8,
+    256
+   ],
+   "lora_unet_blocks_0_adaln_modulation_mlp_2.lora_up.weight": [
+    6144,
+    8
+   ]
+  }
+ },
+ {
+  "file": "Dark_Slider_Anima.safetensors",
+  "bytes": 12885616,
+  "tensor_count": 336,
+  "first_keys": [
+   "lora_unet_blocks_0_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_0_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_0_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_10_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_10_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_10_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_10_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_10_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_10_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_10_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_10_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_10_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_10_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_10_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_10_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_11_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_11_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_11_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_11_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_11_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_11_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_11_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_11_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_11_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_11_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_11_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_11_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_12_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_12_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_12_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_12_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_12_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_12_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_12_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_12_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_12_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_12_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_12_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_12_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_13_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_13_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_13_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_13_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_13_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_13_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_13_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_13_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_13_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_13_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_13_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_13_cross_attn_v_proj.lora_up.weight"
+  ],
+  "last_keys": [
+   "lora_unet_blocks_8_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_8_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_8_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_8_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_8_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_8_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_8_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_8_cross_attn_v_proj.lora_up.weight",
+   "lora_unet_blocks_9_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_9_cross_attn_k_proj.lora_down.weight",
+   "lora_unet_blocks_9_cross_attn_k_proj.lora_up.weight",
+   "lora_unet_blocks_9_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_9_cross_attn_output_proj.lora_down.weight",
+   "lora_unet_blocks_9_cross_attn_output_proj.lora_up.weight",
+   "lora_unet_blocks_9_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_9_cross_attn_q_proj.lora_down.weight",
+   "lora_unet_blocks_9_cross_attn_q_proj.lora_up.weight",
+   "lora_unet_blocks_9_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_9_cross_attn_v_proj.lora_down.weight",
+   "lora_unet_blocks_9_cross_attn_v_proj.lora_up.weight"
+  ],
+  "prefixes_top": [
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_k_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_k_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_output_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_output_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_output_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_q_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_q_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_q_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_v_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_v_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_10_cross_attn_v_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_k_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_k_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_output_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_output_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_output_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_q_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_q_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_q_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_v_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_v_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_11_cross_attn_v_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_12_cross_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_12_cross_attn_k_proj.lora_down.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_12_cross_attn_k_proj.lora_up.weight",
+    1
+   ],
+   [
+    "lora_unet_blocks_12_cross_attn_output_proj.alpha",
+    1
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {
+   "ss_network_module": "networks.lora_anima",
+   "ss_base_model_version": "anima",
+   "modelspec.implementation": "https://github.com/kohya-ss/sd-scripts",
+   "modelspec.architecture": "anima"
+  },
+  "sample_shapes": {
+   "lora_unet_blocks_0_cross_attn_k_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_k_proj.lora_down.weight": [
+    16,
+    1024
+   ],
+   "lora_unet_blocks_0_cross_attn_k_proj.lora_up.weight": [
+    2048,
+    16
+   ],
+   "lora_unet_blocks_0_cross_attn_output_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_output_proj.lora_down.weight": [
+    16,
+    2048
+   ],
+   "lora_unet_blocks_0_cross_attn_output_proj.lora_up.weight": [
+    2048,
+    16
+   ],
+   "lora_unet_blocks_0_cross_attn_q_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_q_proj.lora_down.weight": [
+    16,
+    2048
+   ],
+   "lora_unet_blocks_0_cross_attn_q_proj.lora_up.weight": [
+    2048,
+    16
+   ],
+   "lora_unet_blocks_0_cross_attn_v_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_v_proj.lora_down.weight": [
+    16,
+    1024
+   ],
+   "lora_unet_blocks_0_cross_attn_v_proj.lora_up.weight": [
+    2048,
+    16
+   ]
+  }
+ },
+ {
+  "file": "FIXFR_V1.2_Pb.safetensors",
+  "bytes": 277845480,
+  "tensor_count": 900,
+  "first_keys": [
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.1.lora_A.weight",
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.1.lora_B.weight",
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.2.lora_A.weight",
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.2.lora_B.weight",
+   "diffusion_model.blocks.0.adaln_modulation_mlp.1.lora_A.weight",
+   "diffusion_model.blocks.0.adaln_modulation_mlp.1.lora_B.weight",
+   "diffusion_model.blocks.0.adaln_modulation_mlp.2.lora_A.weight",
+   "diffusion_model.blocks.0.adaln_modulation_mlp.2.lora_B.weight",
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.1.lora_A.weight",
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.1.lora_B.weight",
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.2.lora_A.weight",
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.2.lora_B.weight",
+   "diffusion_model.blocks.0.cross_attn.k_proj.lora_A.weight",
+   "diffusion_model.blocks.0.cross_attn.k_proj.lora_B.weight",
+   "diffusion_model.blocks.0.cross_attn.output_proj.lora_A.weight",
+   "diffusion_model.blocks.0.cross_attn.output_proj.lora_B.weight",
+   "diffusion_model.blocks.0.cross_attn.q_proj.lora_A.weight",
+   "diffusion_model.blocks.0.cross_attn.q_proj.lora_B.weight",
+   "diffusion_model.blocks.0.cross_attn.v_proj.lora_A.weight",
+   "diffusion_model.blocks.0.cross_attn.v_proj.lora_B.weight",
+   "diffusion_model.blocks.0.mlp.layer1.lora_A.weight",
+   "diffusion_model.blocks.0.mlp.layer1.lora_B.weight",
+   "diffusion_model.blocks.0.mlp.layer2.lora_A.weight",
+   "diffusion_model.blocks.0.mlp.layer2.lora_B.weight",
+   "diffusion_model.blocks.0.self_attn.k_proj.lora_A.weight",
+   "diffusion_model.blocks.0.self_attn.k_proj.lora_B.weight",
+   "diffusion_model.blocks.0.self_attn.output_proj.lora_A.weight",
+   "diffusion_model.blocks.0.self_attn.output_proj.lora_B.weight",
+   "diffusion_model.blocks.0.self_attn.q_proj.lora_A.weight",
+   "diffusion_model.blocks.0.self_attn.q_proj.lora_B.weight",
+   "diffusion_model.blocks.0.self_attn.v_proj.lora_A.weight",
+   "diffusion_model.blocks.0.self_attn.v_proj.lora_B.weight",
+   "diffusion_model.blocks.1.adaln_modulation_cross_attn.1.lora_A.weight",
+   "diffusion_model.blocks.1.adaln_modulation_cross_attn.1.lora_B.weight",
+   "diffusion_model.blocks.1.adaln_modulation_cross_attn.2.lora_A.weight",
+   "diffusion_model.blocks.1.adaln_modulation_cross_attn.2.lora_B.weight",
+   "diffusion_model.blocks.1.adaln_modulation_mlp.1.lora_A.weight",
+   "diffusion_model.blocks.1.adaln_modulation_mlp.1.lora_B.weight",
+   "diffusion_model.blocks.1.adaln_modulation_mlp.2.lora_A.weight",
+   "diffusion_model.blocks.1.adaln_modulation_mlp.2.lora_B.weight",
+   "diffusion_model.blocks.1.adaln_modulation_self_attn.1.lora_A.weight",
+   "diffusion_model.blocks.1.adaln_modulation_self_attn.1.lora_B.weight",
+   "diffusion_model.blocks.1.adaln_modulation_self_attn.2.lora_A.weight",
+   "diffusion_model.blocks.1.adaln_modulation_self_attn.2.lora_B.weight",
+   "diffusion_model.blocks.1.cross_attn.k_proj.lora_A.weight",
+   "diffusion_model.blocks.1.cross_attn.k_proj.lora_B.weight",
+   "diffusion_model.blocks.1.cross_attn.output_proj.lora_A.weight",
+   "diffusion_model.blocks.1.cross_attn.output_proj.lora_B.weight",
+   "diffusion_model.blocks.1.cross_attn.q_proj.lora_A.weight",
+   "diffusion_model.blocks.1.cross_attn.q_proj.lora_B.weight",
+   "diffusion_model.blocks.1.cross_attn.v_proj.lora_A.weight",
+   "diffusion_model.blocks.1.cross_attn.v_proj.lora_B.weight",
+   "diffusion_model.blocks.1.mlp.layer1.lora_A.weight",
+   "diffusion_model.blocks.1.mlp.layer1.lora_B.weight",
+   "diffusion_model.blocks.1.mlp.layer2.lora_A.weight",
+   "diffusion_model.blocks.1.mlp.layer2.lora_B.weight",
+   "diffusion_model.blocks.1.self_attn.k_proj.lora_A.weight",
+   "diffusion_model.blocks.1.self_attn.k_proj.lora_B.weight",
+   "diffusion_model.blocks.1.self_attn.output_proj.lora_A.weight",
+   "diffusion_model.blocks.1.self_attn.output_proj.lora_B.weight"
+  ],
+  "last_keys": [
+   "diffusion_model.blocks.9.cross_attn.q_proj.lora_A.weight",
+   "diffusion_model.blocks.9.cross_attn.q_proj.lora_B.weight",
+   "diffusion_model.blocks.9.cross_attn.v_proj.lora_A.weight",
+   "diffusion_model.blocks.9.cross_attn.v_proj.lora_B.weight",
+   "diffusion_model.blocks.9.mlp.layer1.lora_A.weight",
+   "diffusion_model.blocks.9.mlp.layer1.lora_B.weight",
+   "diffusion_model.blocks.9.mlp.layer2.lora_A.weight",
+   "diffusion_model.blocks.9.mlp.layer2.lora_B.weight",
+   "diffusion_model.blocks.9.self_attn.k_proj.lora_A.weight",
+   "diffusion_model.blocks.9.self_attn.k_proj.lora_B.weight",
+   "diffusion_model.blocks.9.self_attn.output_proj.lora_A.weight",
+   "diffusion_model.blocks.9.self_attn.output_proj.lora_B.weight",
+   "diffusion_model.blocks.9.self_attn.q_proj.lora_A.weight",
+   "diffusion_model.blocks.9.self_attn.q_proj.lora_B.weight",
+   "diffusion_model.blocks.9.self_attn.v_proj.lora_A.weight",
+   "diffusion_model.blocks.9.self_attn.v_proj.lora_B.weight",
+   "diffusion_model.final_layer.adaln_modulation.1.lora_A.weight",
+   "diffusion_model.final_layer.adaln_modulation.1.lora_B.weight",
+   "diffusion_model.final_layer.adaln_modulation.2.lora_A.weight",
+   "diffusion_model.final_layer.adaln_modulation.2.lora_B.weight"
+  ],
+  "prefixes_top": [
+   [
+    "diffusion_model.blocks.0",
+    32
+   ],
+   [
+    "diffusion_model.blocks.1",
+    32
+   ],
+   [
+    "diffusion_model.blocks.10",
+    32
+   ],
+   [
+    "diffusion_model.blocks.11",
+    32
+   ],
+   [
+    "diffusion_model.blocks.12",
+    32
+   ],
+   [
+    "diffusion_model.blocks.13",
+    32
+   ],
+   [
+    "diffusion_model.blocks.14",
+    32
+   ],
+   [
+    "diffusion_model.blocks.15",
+    32
+   ],
+   [
+    "diffusion_model.blocks.16",
+    32
+   ],
+   [
+    "diffusion_model.blocks.17",
+    32
+   ],
+   [
+    "diffusion_model.blocks.18",
+    32
+   ],
+   [
+    "diffusion_model.blocks.19",
+    32
+   ],
+   [
+    "diffusion_model.blocks.2",
+    32
+   ],
+   [
+    "diffusion_model.blocks.20",
+    32
+   ],
+   [
+    "diffusion_model.blocks.21",
+    32
+   ],
+   [
+    "diffusion_model.blocks.22",
+    32
+   ],
+   [
+    "diffusion_model.blocks.23",
+    32
+   ],
+   [
+    "diffusion_model.blocks.24",
+    32
+   ],
+   [
+    "diffusion_model.blocks.25",
+    32
+   ],
+   [
+    "diffusion_model.blocks.26",
+    32
+   ],
+   [
+    "diffusion_model.blocks.27",
+    32
+   ],
+   [
+    "diffusion_model.blocks.3",
+    32
+   ],
+   [
+    "diffusion_model.blocks.4",
+    32
+   ],
+   [
+    "diffusion_model.blocks.5",
+    32
+   ],
+   [
+    "diffusion_model.blocks.6",
+    32
+   ],
+   [
+    "diffusion_model.blocks.7",
+    32
+   ],
+   [
+    "diffusion_model.blocks.8",
+    32
+   ],
+   [
+    "diffusion_model.blocks.9",
+    32
+   ],
+   [
+    "diffusion_model.final_layer.adaln_modulation",
+    4
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {},
+  "sample_shapes": {
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.1.lora_A.weight": [
+    64,
+    2048
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.1.lora_B.weight": [
+    256,
+    64
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.2.lora_A.weight": [
+    64,
+    256
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_cross_attn.2.lora_B.weight": [
+    6144,
+    64
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_mlp.1.lora_A.weight": [
+    64,
+    2048
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_mlp.1.lora_B.weight": [
+    256,
+    64
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_mlp.2.lora_A.weight": [
+    64,
+    256
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_mlp.2.lora_B.weight": [
+    6144,
+    64
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.1.lora_A.weight": [
+    64,
+    2048
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.1.lora_B.weight": [
+    256,
+    64
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.2.lora_A.weight": [
+    64,
+    256
+   ],
+   "diffusion_model.blocks.0.adaln_modulation_self_attn.2.lora_B.weight": [
+    6144,
+    64
+   ]
+  }
+ },
+ {
+  "file": "wide_shot-anima.safetensors",
+  "bytes": 183682904,
+  "tensor_count": 1400,
+  "first_keys": [
+   "lora_unet_blocks_0_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w1_a",
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w1_b",
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w2_a",
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w2_b",
+   "lora_unet_blocks_0_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w1_a",
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w1_b",
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w2_a",
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w2_b",
+   "lora_unet_blocks_0_cross_attn_q_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_q_proj.hada_w1_a",
+   "lora_unet_blocks_0_cross_attn_q_proj.hada_w1_b",
+   "lora_unet_blocks_0_cross_attn_q_proj.hada_w2_a",
+   "lora_unet_blocks_0_cross_attn_q_proj.hada_w2_b",
+   "lora_unet_blocks_0_cross_attn_v_proj.alpha",
+   "lora_unet_blocks_0_cross_attn_v_proj.hada_w1_a",
+   "lora_unet_blocks_0_cross_attn_v_proj.hada_w1_b",
+   "lora_unet_blocks_0_cross_attn_v_proj.hada_w2_a",
+   "lora_unet_blocks_0_cross_attn_v_proj.hada_w2_b",
+   "lora_unet_blocks_0_mlp_layer1.alpha",
+   "lora_unet_blocks_0_mlp_layer1.hada_w1_a",
+   "lora_unet_blocks_0_mlp_layer1.hada_w1_b",
+   "lora_unet_blocks_0_mlp_layer1.hada_w2_a",
+   "lora_unet_blocks_0_mlp_layer1.hada_w2_b",
+   "lora_unet_blocks_0_mlp_layer2.alpha",
+   "lora_unet_blocks_0_mlp_layer2.hada_w1_a",
+   "lora_unet_blocks_0_mlp_layer2.hada_w1_b",
+   "lora_unet_blocks_0_mlp_layer2.hada_w2_a",
+   "lora_unet_blocks_0_mlp_layer2.hada_w2_b",
+   "lora_unet_blocks_0_self_attn_k_proj.alpha",
+   "lora_unet_blocks_0_self_attn_k_proj.hada_w1_a",
+   "lora_unet_blocks_0_self_attn_k_proj.hada_w1_b",
+   "lora_unet_blocks_0_self_attn_k_proj.hada_w2_a",
+   "lora_unet_blocks_0_self_attn_k_proj.hada_w2_b",
+   "lora_unet_blocks_0_self_attn_output_proj.alpha",
+   "lora_unet_blocks_0_self_attn_output_proj.hada_w1_a",
+   "lora_unet_blocks_0_self_attn_output_proj.hada_w1_b",
+   "lora_unet_blocks_0_self_attn_output_proj.hada_w2_a",
+   "lora_unet_blocks_0_self_attn_output_proj.hada_w2_b",
+   "lora_unet_blocks_0_self_attn_q_proj.alpha",
+   "lora_unet_blocks_0_self_attn_q_proj.hada_w1_a",
+   "lora_unet_blocks_0_self_attn_q_proj.hada_w1_b",
+   "lora_unet_blocks_0_self_attn_q_proj.hada_w2_a",
+   "lora_unet_blocks_0_self_attn_q_proj.hada_w2_b",
+   "lora_unet_blocks_0_self_attn_v_proj.alpha",
+   "lora_unet_blocks_0_self_attn_v_proj.hada_w1_a",
+   "lora_unet_blocks_0_self_attn_v_proj.hada_w1_b",
+   "lora_unet_blocks_0_self_attn_v_proj.hada_w2_a",
+   "lora_unet_blocks_0_self_attn_v_proj.hada_w2_b",
+   "lora_unet_blocks_10_cross_attn_k_proj.alpha",
+   "lora_unet_blocks_10_cross_attn_k_proj.hada_w1_a",
+   "lora_unet_blocks_10_cross_attn_k_proj.hada_w1_b",
+   "lora_unet_blocks_10_cross_attn_k_proj.hada_w2_a",
+   "lora_unet_blocks_10_cross_attn_k_proj.hada_w2_b",
+   "lora_unet_blocks_10_cross_attn_output_proj.alpha",
+   "lora_unet_blocks_10_cross_attn_output_proj.hada_w1_a",
+   "lora_unet_blocks_10_cross_attn_output_proj.hada_w1_b",
+   "lora_unet_blocks_10_cross_attn_output_proj.hada_w2_a",
+   "lora_unet_blocks_10_cross_attn_output_proj.hada_w2_b"
+  ],
+  "last_keys": [
+   "lora_unet_blocks_9_self_attn_k_proj.alpha",
+   "lora_unet_blocks_9_self_attn_k_proj.hada_w1_a",
+   "lora_unet_blocks_9_self_attn_k_proj.hada_w1_b",
+   "lora_unet_blocks_9_self_attn_k_proj.hada_w2_a",
+   "lora_unet_blocks_9_self_attn_k_proj.hada_w2_b",
+   "lora_unet_blocks_9_self_attn_output_proj.alpha",
+   "lora_unet_blocks_9_self_attn_output_proj.hada_w1_a",
+   "lora_unet_blocks_9_self_attn_output_proj.hada_w1_b",
+   "lora_unet_blocks_9_self_attn_output_proj.hada_w2_a",
+   "lora_unet_blocks_9_self_attn_output_proj.hada_w2_b",
+   "lora_unet_blocks_9_self_attn_q_proj.alpha",
+   "lora_unet_blocks_9_self_attn_q_proj.hada_w1_a",
+   "lora_unet_blocks_9_self_attn_q_proj.hada_w1_b",
+   "lora_unet_blocks_9_self_attn_q_proj.hada_w2_a",
+   "lora_unet_blocks_9_self_attn_q_proj.hada_w2_b",
+   "lora_unet_blocks_9_self_attn_v_proj.alpha",
+   "lora_unet_blocks_9_self_attn_v_proj.hada_w1_a",
+   "lora_unet_blocks_9_self_attn_v_proj.hada_w1_b",
+   "lora_unet_blocks_9_self_attn_v_proj.hada_w2_a",
+   "lora_unet_blocks_9_self_attn_v_proj.hada_w2_b"
+  ],
+  "prefixes_top": [
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_k_proj.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_output_proj.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_q_proj.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_cross_attn_v_proj.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer1.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_mlp_layer2.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_k_proj.hada_w2_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_output_proj.alpha",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_output_proj.hada_w1_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_output_proj.hada_w1_b",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_output_proj.hada_w2_a",
+    1
+   ],
+   [
+    "lora_unet_blocks_0_self_attn_output_proj.hada_w2_b",
+    1
+   ]
+  ],
+  "dtypes": [
+   "BF16"
+  ],
+  "metadata": {
+   "modelspec.resolution": "1024x1024",
+   "modelspec.implementation_version": "sd-scripts/2217704ce17c8650838627d46e9e8864762070b9",
+   "ss_training_started_at": "1773331045.5780613",
+   "ss_text_encoder_lr": "None",
+   "ss_num_train_images": "39",
+   "ss_gradient_accumulation_steps": "1",
+   "ss_new_sd_model_hash": "41fa7b78613dfe0d888b3647f70c7fb8cdfda2ff177e78d2e16e06dc810d9dcc",
+   "ss_num_epochs": "43",
+   "ss_lr_warmup_steps": "0",
+   "ss_shuffle_caption": "False",
+   "ss_caption_dropout_every_n_epochs": "0",
+   "ss_num_reg_images": "0",
+   "ss_noise_offset": "0.05",
+   "ss_fp8_base": "False",
+   "ss_sigmoid_scale": "1.0",
+   "ss_min_bucket_reso": "256",
+   "ss_face_crop_aug_range": "None",
+   "ss_max_grad_norm": "1",
+   "ss_min_snr_gamma": "None",
+   "ss_scale_weight_norms": "None",
+   "ss_debiased_estimation": "False",
+   "ss_logit_std": "1.0",
+   "ss_reg_dataset_dirs": "{}",
+   "ss_bucket_info": "{\"buckets\": {\"0\": {\"resolution\": [768, 1280], \"count\": 1}, \"1\": {\"resolution\": [768, 1344], \"count\": 1}, \"2\": {\"resolution\": [832, 1088], \"count\": 1}, \"3\": {\"resolution\": [832, 1152], \"count\": 2}, \"4\": {\"resolution\": [832, 1216], \"count\": 1}, \"5\": {\"resolution\": [1088, 832], \"count\": 1}, \"6\": {\"reso…",
+   "ss_vae_hash": "05dc78c1",
+   "ss_resize_interpolation": "None",
+   "modelspec.architecture": "anima-preview/lora",
+   "modelspec.implementation": "https://huggingface.co/circlestone-labs/Anima",
+   "modelspec.prediction_type": "epsilon",
+   "modelspec.timestep_range": "0,1000",
+   "ss_discrete_flow_shift": "1.0",
+   "ss_fp8_base_unet": "False",
+   "ss_noise_offset_random_strength": "False",
+   "ss_learning_rate": "0.0009",
+   "ss_clip_skip": "1",
+   "ss_bucket_no_upscale": "True",
+   "ss_base_model_version": "anima",
+   "ss_tag_frequency": "{\"1_wide shot\": {\"1girl\": 28, \"solo\": 26, \"long hair\": 32, \"bangs\": 4, \"hair ornament\": 7, \"long sleeves\": 15, \"dress\": 18, \"ribbon\": 5, \"sitting\": 14, \"very long hair\": 11, \"closed mouth\": 7, \"tail\": 3, \"full body\": 9, \"closed eyes\": 3, \"flower\": 10, \"white hair\": 10, \"pantyhose\": 7, \"puffy sleeves…",
+   "ss_vae_name": "qwen_image_vae.safetensors",
+   "ss_epoch": "43",
+   "modelspec.date": "2026-03-13T01:34:02",
+   "ss_random_crop": "False",
+   "ss_sd_model_hash": "00be0696",
+   "ss_new_vae_hash": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+   "ss_output_name": "wide_shot-anima",
+   "ss_lowram": "False",
+   "ss_logit_mean": "0.0",
+   "ss_weighting_scheme": "uniform",
+   "ss_keep_tokens": "0",
+   "ss_prior_loss_weight": "1",
+   "ss_validation_seed": "None",
+   "ss_max_train_steps": "800",
+   "ss_total_batch_size": "6",
+   "ss_network_dropout": "None",
+   "ss_multires_noise_discount": "0.3",
+   "ss_flip_aug": "False",
+   "ss_huber_schedule": "snr",
+   "ss_mixed_precision": "bf16",
+   "ss_enable_bucket": "True",
+   "ss_caption_tag_dropout_rate": "0.0",
+   "ss_caption_dropout_rate": "0.05",
+   "ss_validation_split": "0.0",
+   "modelspec.encoder_layer": "1",
+   "ss_validate_every_n_steps": "None",
+   "ss_adaptive_noise_scale": "None",
+   "ss_network_alpha": "1",
+   "ss_gradient_checkpointing": "True",
+   "ss_resolution": "(1024, 1024)",
+   "ss_max_token_length": "75",
+   "ss_loss_type": "l2",
+   "ss_training_comment": "None",
+   "ss_max_validation_steps": "None",
+   "ss_network_module": "networks.loha",
+   "ss_num_validation_images": "0",
+   "ss_multires_noise_iterations": "None",
+   "ss_batch_size_per_device": "6",
+   "ss_training_finished_at": "1773333242.8329368",
+   "ss_huber_scale": "1",
+   "ss_cache_latents": "True",
+   "ss_unet_lr": "0.0009",
+   "ss_ip_noise_gamma_random_strength": "False",
+   "ss_zero_terminal_snr": "False",
+   "ss_v2": "False",
+   "ss_sd_model_name": "anima-preview.safetensors",
+   "ss_lr_scheduler": "constant",
+   "ss_num_batches_per_epoch": "19",
+   "ss_huber_c": "0.1",
+   "ss_timestep_sampling": "sigmoid",
+   "ss_optimizer": "schedulefree.radam_schedulefree.RAdamScheduleFree",
+   "modelspec.title": "wide_shot-anima",
+   "modelspec.sai_model_spec": "1.0.1",
+   "ss_full_fp16": "False",
+   "ss_ip_noise_gamma": "None",
+   "ss_validate_every_n_epochs": "None",
+   "ss_session_id": "154668363",
+   "ss_max_bucket_reso": "2048",
+   "ss_steps": "800",
+   "sshs_model_hash": "5a9eaae3623d9b1d0ce68f18e43709cd6df170facb3638e0161e2974f7c5bb57",
+   "sshs_legacy_hash": "58fb702a",
+   "ss_color_aug": "False",
+   "ss_mode_scale": "1.29",
+   "ss_dataset_dirs": "{\"1_wide shot\": {\"n_repeats\": 1, \"img_count\": 39}}",
+   "ss_seed": "1840552238",
+   "ss_sd_scripts_commit_hash": "2217704ce17c8650838627d46e9e8864762070b9",
+   "ss_network_dim": "32"
+  },
+  "sample_shapes": {
+   "lora_unet_blocks_0_cross_attn_k_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w1_a": [
+    2048,
+    32
+   ],
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w1_b": [
+    32,
+    1024
+   ],
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w2_a": [
+    2048,
+    32
+   ],
+   "lora_unet_blocks_0_cross_attn_k_proj.hada_w2_b": [
+    32,
+    1024
+   ],
+   "lora_unet_blocks_0_cross_attn_output_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w1_a": [
+    2048,
+    32
+   ],
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w1_b": [
+    32,
+    2048
+   ],
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w2_a": [
+    2048,
+    32
+   ],
+   "lora_unet_blocks_0_cross_attn_output_proj.hada_w2_b": [
+    32,
+    2048
+   ],
+   "lora_unet_blocks_0_cross_attn_q_proj.alpha": [],
+   "lora_unet_blocks_0_cross_attn_q_proj.hada_w1_a": [
+    2048,
+    32
+   ]
+  }
+ }
+]

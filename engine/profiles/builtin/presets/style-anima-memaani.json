@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "name": "MeMaAni",
+  "architecture": "anima",
+  "description": "Magazine-style anime illustration with vivid colours and sharp, slanted eyes.",
+  "settings": {
+    "sampler": "DPM++ 2s a RF",
+    "scheduler": "Simple",
+    "steps": 20,
+    "cfg_scale": 4.0,
+    "loras": [
+      {
+        "id": "MeMaAni V2 C",
+        "weight": 1.0
+      }
+    ],
+    "positive_extra": []
+  },
+  "style": {
+    "family": "style-anima-memaani",
+    "family_name": "MeMaAni",
+    "summary": "Magazine-style anime illustration with vivid colours and sharp, slanted eyes.",
+    "llm": "Anime magazine illustration (Megami Magazine look): vivid colours, clean cel shading, sharp slanted eyes with round pupils; the style focuses on the character, with simple backgrounds. Describe the character, outfit and pose; keep backgrounds simple.",
+    "requires": [
+      {
+        "lora": "MeMaAni V2 C",
+        "civitai_version_id": 3309374,
+        "weight": 1.0,
+        "name": "MeMaAni Flat Anime Style",
+        "bytes": 276824064
+      }
+    ],
+    "source": "https://civitai.com/models/2483826?modelVersionId=3309374",
+    "example": "style-anima-memaani.jpg"
+  }
+}

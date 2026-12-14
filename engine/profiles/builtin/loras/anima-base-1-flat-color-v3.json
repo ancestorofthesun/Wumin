@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "anima-base-1-flat-color-v3",
+  "file": "anima-base-1-flat-color-v3.safetensors",
+  "architecture": "anima",
+  "display_name": "Flat Color - Style",
+  "hashes": {
+    "sha256": "532ae5ec6ae5e2fc51abdcdde92a02562b4e3b63a5bfb5bfa713cf8c9f5dd964",
+    "autov2": "532ae5ec6a"
+  },
+  "civitai": {
+    "modelId": 1132089,
+    "versionId": 2947255,
+    "version": "v3.0 [anima-preview-3]",
+    "base_model": "Anima"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/93efdf2a-2454-4465-b079-991c3f56acb4/width=450/130774994.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "civitai",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [],
+  "category": "style",
+  "triggers": [
+    "flat color",
+    "no lineart"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "training_tags_top": [],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "name": "Xu Er Thick Paint",
+  "architecture": "illustrious",
+  "description": "Rich thick-paint illustration with strong composition, light and texture.",
+  "settings": {
+    "sampler": "DPM++ 2M",
+    "scheduler": "Karras",
+    "steps": 30,
+    "cfg_scale": 4.5,
+    "loras": [
+      {
+        "id": "绪儿 厚涂构图光影质感增强V3",
+        "weight": 0.85
+      }
+    ],
+    "positive_extra": [
+      "XUER guangying"
+    ]
+  },
+  "style": {
+    "family": "style-ill-xu-er",
+    "family_name": "Xu Er Thick Paint",
+    "summary": "Rich thick-paint illustration with strong composition, light and texture.",
+    "llm": "Thick-paint digital illustration with painterly texture, rich light and shadow and carefully composed scenes. Describe the scene, the light source and the mood.",
+    "requires": [
+      {
+        "lora": "绪儿 厚涂构图光影质感增强V3",
+        "civitai_version_id": 1278054,
+        "weight": 0.85,
+        "name": "Xu Er thick paint (style filter)",
+        "bytes": 681574400
+      }
+    ],
+    "source": "https://civitai.com/models/768917?modelVersionId=1278054",
+    "example": "style-ill-xu-er.jpg"
+  }
+}

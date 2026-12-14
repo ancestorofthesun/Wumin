@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "Dark_Slider_Anima",
+  "file": "Dark_Slider_Anima.safetensors",
+  "display_name": "Lighting / darkness slider",
+  "architecture": "anima",
+  "category": "slider",
+  "triggers": [],
+  "weight": {
+    "default": 1.0,
+    "min": -3.0,
+    "max": 3.0
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 1280702,
+    "versionId": 3078972,
+    "version": "Anima"
+  },
+  "hashes": {
+    "sha256": "758456bf2af11088ab94cf49d369817a51854946aa35e9c0ec0e63e0b902301c"
+  },
+  "training_tags_top": [],
+  "example_settings": null,
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "none_published",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

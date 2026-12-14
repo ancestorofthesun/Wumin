@@ -1,0 +1,46 @@
+{
+ "schema_version": 1,
+ "name": "Breath of the Wild",
+ "architecture": "illustrious",
+ "description": "The soft, painterly 3D cel-shaded look of Zelda: Breath of the Wild.",
+ "settings": {
+  "sampler": "Euler a",
+  "scheduler": "Automatic",
+  "steps": 23,
+  "cfg_scale": 7.0,
+  "loras": [
+   {
+    "id": "ZeldaBotWXL_Style-12",
+    "weight": 0.75
+   }
+  ],
+  "positive_extra": [
+   "BotWYei",
+   "3d",
+   "shiny skin"
+  ],
+  "negative_extra": [
+   "furry",
+   "anthro",
+   "animal ears",
+   "animal nose"
+  ]
+ },
+ "style": {
+  "family": "style-ill-botw",
+  "family_name": "Breath of the Wild",
+  "summary": "The soft, painterly 3D cel-shaded look of Zelda: Breath of the Wild.",
+  "llm": "Zelda: Breath of the Wild look: soft cel-shaded 3D, painterly skies, lush fields, gentle shine on skin and materials. Describe the character, outfit and outdoor landscape. Unless the user asks for a creature, the characters are human (Hylian).",
+  "requires": [
+   {
+    "lora": "ZeldaBotWXL_Style-12",
+    "civitai_version_id": 1461900,
+    "weight": 0.75,
+    "name": "Zelda: Breath of the Wild style",
+    "bytes": 114294784
+   }
+  ],
+  "source": "https://civitai.com/models/369362?modelVersionId=1461900",
+  "example": "style-ill-botw.jpg"
+ }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "Golden_Age_StyleIllustV1",
+  "file": "Golden_Age_StyleIllustV1.safetensors",
+  "architecture": "illustrious",
+  "display_name": "Disney Golden Age Style",
+  "hashes": {
+    "sha256": "890fb5e4c93161dd943d6327aacf1972be050d3e730d9b5dbe2453573595b073",
+    "autov2": "890fb5e4c9"
+  },
+  "civitai": {
+    "modelId": 1913233,
+    "versionId": 2165461,
+    "version": "Golden Age Illustrious",
+    "base_model": "Illustrious"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/3651ce66-501a-4e75-8fff-9e90e1a08070/width=450/97425159.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "civitai",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [],
+  "category": "style",
+  "triggers": [
+    "dgastyle"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "training_tags_top": [
+    "dgastyle",
+    "swstyle",
+    "hat",
+    "1boy",
+    "male focus",
+    "1girl",
+    "black hair",
+    "swdwarfs",
+    "dwarf",
+    "open mouth",
+    "disneyfantasia",
+    "blue eyes",
+    "multiple boys",
+    "disneyanimal",
+    "puppetpinocchio",
+    "disneypinocchio"
+  ],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null
+}

@@ -1,0 +1,262 @@
+{
+ "schema_version": 1,
+ "adjustments": [
+  {
+   "id": "light",
+   "label": "Light",
+   "architecture": "anima",
+   "lora": "Dark_Slider_Anima",
+   "low_label": "Darker",
+   "high_label": "Brighter",
+   "weights": {
+    "low_end": -3.0,
+    "high_end": 1.5
+   },
+   "activation": [],
+   "confidence": "tested",
+   "evidence": [
+    "Creator's page (Civitai model 1280702, via CivArchive): a slider LoRA; negative weights make the scene darker, about -0.5 to -1 is typical and it works down to -8. No trigger word.",
+    "Tested in Wumin Stage 4.5 (same prompt, seed 4242): mean brightness 60.7 at -3, 89.7 at -1.5, 107.2 at 0, 118.1 at +1.5, 139.1 at +3.",
+    "Strong weights change more than light (pose and clothing shift; at +3 the outfit changed noticeably), so the bright end stops at the tested +1.5."
+   ],
+   "bytes": 12885616
+  },
+  {
+   "id": "age-anima",
+   "control": "age",
+   "label": "Age",
+   "architecture": "anima",
+   "lora": null,
+   "name": "wording only",
+   "stops": [
+    {
+     "id": "toddler",
+     "label": "Toddler",
+     "weight": 0.0,
+     "tags": [
+      "toddler"
+     ],
+     "llm": "Every person in the picture is a toddler, about 2-3 years old: say so plainly and describe toddler features (small round face, chubby cheeks, short limbs, small body). Keep everything fully clothed and innocent."
+    },
+    {
+     "id": "child",
+     "label": "Child",
+     "weight": 0.0,
+     "tags": [
+      "child"
+     ],
+     "llm": "Every person in the picture is a child, about 7-10 years old: say so plainly and describe child proportions (small, slight build, round face). Keep everything fully clothed and innocent."
+    },
+    {
+     "id": "teen",
+     "label": "Teen",
+     "weight": 0.0,
+     "tags": [
+      "teenager"
+     ],
+     "llm": "The person is a teenager, about 15-17: describe a youthful face and slim, not-yet-adult build. Keep everything fully clothed and innocent."
+    },
+    {
+     "id": "young_adult",
+     "label": "Young adult",
+     "weight": 0.0,
+     "tags": [
+      "young adult"
+     ],
+     "llm": "The person is a young adult in their early twenties: describe them as a young adult."
+    },
+    {
+     "id": "adult",
+     "label": "Adult",
+     "weight": 0.0,
+     "tags": [
+      "adult"
+     ],
+     "llm": "The person is an adult around 30-40: describe a mature adult face, no youthful features. Keep their build ordinary unless the description says otherwise."
+    },
+    {
+     "id": "middle_aged",
+     "label": "Middle-aged",
+     "weight": 0.0,
+     "tags": [
+      "middle-aged",
+      "aged up"
+     ],
+     "llm": "The person is middle-aged, about 45-60: describe visible age in the face plainly (crow's feet, lines around the mouth, some grey at the temples). Keep their build ordinary unless the description says otherwise."
+    },
+    {
+     "id": "elderly",
+     "label": "Elderly",
+     "weight": 0.0,
+     "tags": [
+      "elderly",
+      "old",
+      "wrinkled skin",
+      "grey hair"
+     ],
+     "llm": "The person is elderly, about 70-85: describe old age plainly (deep wrinkles, grey or white hair, thinner face, slightly stooped posture). Keep their build ordinary unless the description says otherwise."
+    }
+   ],
+   "confidence": "tested",
+   "evidence": [
+    "Creator's page (Civitai model 2660486): age slider for Anima; negative younger, positive older.",
+    "Tested in Wumin (same seed and wording, prompt assistant on): even at -0.6 and +0.35 the LoRA switched Anima to a white-bordered card look and exaggerated builds; with the LoRA off, the same wording gave a clear child and a clear middle-aged man in the normal style. So on Anima this control uses wording only: the stop's plain tags and precise age wording from the prompt assistant. The age slider LoRA stays installed but unused."
+   ]
+  },
+  {
+   "id": "age-illustrious",
+   "control": "age",
+   "label": "Age",
+   "architecture": "illustrious",
+   "lora": "StS_Age_Slider_Illustrious_v1",
+   "civitai_version_id": 1150298,
+   "name": "StS Age Slider (Illustrious)",
+   "stops": [
+    {
+     "id": "toddler",
+     "label": "Toddler",
+     "weight": -2.0,
+     "tags": [
+      "toddler"
+     ],
+     "llm": "Every person in the picture is a toddler, about 2-3 years old: say so plainly and describe toddler features (small round face, chubby cheeks, short limbs, small body). Keep everything fully clothed and innocent."
+    },
+    {
+     "id": "child",
+     "label": "Child",
+     "weight": -2.0,
+     "tags": [
+      "child"
+     ],
+     "llm": "Every person in the picture is a child, about 7-10 years old: say so plainly and describe child proportions (small, slight build, round face). Keep everything fully clothed and innocent."
+    },
+    {
+     "id": "teen",
+     "label": "Teen",
+     "weight": -1.0,
+     "tags": [
+      "teenage"
+     ],
+     "llm": "The person is a teenager, about 15-17: describe a youthful face and slim, not-yet-adult build. Keep everything fully clothed and innocent."
+    },
+    {
+     "id": "young_adult",
+     "label": "Young adult",
+     "weight": 0.0,
+     "tags": [
+      "young adult"
+     ],
+     "llm": "The person is a young adult in their early twenties: describe them as a young adult."
+    },
+    {
+     "id": "adult",
+     "label": "Adult",
+     "weight": 0.8,
+     "tags": [
+      "adult"
+     ],
+     "llm": "The person is an adult around 30-40: describe a mature adult face, no youthful features. Keep their build ordinary unless the description says otherwise."
+    },
+    {
+     "id": "middle_aged",
+     "label": "Middle-aged",
+     "weight": 1.5,
+     "tags": [
+      "middle-aged",
+      "aged up"
+     ],
+     "llm": "The person is middle-aged, about 45-60: describe visible age in the face plainly (crow's feet, lines around the mouth, some grey at the temples). Keep their build ordinary unless the description says otherwise."
+    },
+    {
+     "id": "elderly",
+     "label": "Elderly",
+     "weight": 2.0,
+     "tags": [
+      "elderly",
+      "old",
+      "wrinkled skin",
+      "grey hair"
+     ],
+     "llm": "The person is elderly, about 70-85: describe old age plainly (deep wrinkles, grey or white hair, thinner face, slightly stooped posture). Keep their build ordinary unless the description says otherwise."
+    }
+   ],
+   "confidence": "tested",
+   "evidence": [
+    "Creator's page (Civitai model 1025710): slider LoRA; negative younger, positive older.",
+    "Tested in Wumin on WAI-NSFW-Illustrious (seed 2468): the effect is gentle; -3 looks a little younger and +3 a little older. So on this model the age words do most of the work and the slider nudges.",
+    "Weights are kept below the point where the sweep showed the art style or the outfit starting to change. Plain wording in the prompt, from the prompt assistant and the stop's own tags, carries the rest of the range."
+   ],
+   "bytes": 21424536
+  },
+  {
+   "id": "skin-illustrious",
+   "control": "skin_tone",
+   "label": "Skin tone",
+   "architecture": "illustrious",
+   "lora": "Skin color slider - Illustrious_alpha1.0_rank4_noxattn_last",
+   "civitai_version_id": 1961346,
+   "name": "Skin color slider (Illustrious)",
+   "stops": [
+    {
+     "id": "very_dark",
+     "label": "Very dark",
+     "weight": 1.5,
+     "tags": [
+      "very dark skin"
+     ],
+     "llm": "The person has very dark skin: describe it as very dark, deep brown-black skin."
+    },
+    {
+     "id": "dark",
+     "label": "Dark",
+     "weight": 1.2,
+     "tags": [
+      "dark skin"
+     ],
+     "llm": "The person has dark skin: describe it as dark brown skin."
+    },
+    {
+     "id": "brown",
+     "label": "Brown",
+     "weight": 0.8,
+     "tags": [
+      "brown skin"
+     ],
+     "llm": "The person has brown skin: describe it as medium brown skin."
+    },
+    {
+     "id": "tan",
+     "label": "Tan",
+     "weight": 0.5,
+     "tags": [
+      "tan"
+     ],
+     "llm": "The person has tan, light-brown skin: describe it that way."
+    },
+    {
+     "id": "light",
+     "label": "Light",
+     "weight": -0.5,
+     "tags": [],
+     "llm": "The person has light skin: describe it as light, fair skin."
+    },
+    {
+     "id": "very_light",
+     "label": "Very light",
+     "weight": -1.0,
+     "tags": [
+      "pale skin"
+     ],
+     "llm": "The person has very pale skin: describe it as pale, porcelain skin."
+    }
+   ],
+   "confidence": "tested",
+   "evidence": [
+    "Creator's page (Civitai model 466467): positive weights darker skin, negative lighter.",
+    "Tested in Wumin on WAI-NSFW-Illustrious (seed 2468): +2 gives deep brown skin, +1 light brown, -1 and -2 progressively paler; clothing and pose stay the same up to ±1.",
+    "Weights are kept below the point where the sweep showed the art style or the outfit starting to change (at +2 the hair and outfit changed). Plain wording in the prompt, from the prompt assistant and the stop's own tags, carries the rest of the range."
+   ],
+   "bytes": 8789076
+  }
+ ]
+}

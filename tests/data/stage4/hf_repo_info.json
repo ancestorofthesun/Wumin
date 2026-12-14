@@ -1,0 +1,197 @@
+{
+ "status": 200,
+ "url": "https://huggingface.co/api/models/OnomaAIResearch/Illustrious-xl-early-release-v0",
+ "headers": {
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "3433",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:37 GMT",
+  "ETag": "W/\"d69-ulgTThewy75SXODJD8P71Ngy+1M\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c745-4cf80e201d2e7a266acff2eb",
+  "RateLimit": "\"api\";r=496;t=51",
+  "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "X-Cache": "Miss from cloudfront",
+  "Via": "1.1 4c304736e6087956cb00821d710060a4.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "RikmUOed0MyyHwZuregu0z-VBKQZkuQGWPCvp37TyVBw737QFeVNpQ==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "json": {
+  "_id": "66ed8d2656d8756266ec3c14",
+  "id": "OnomaAIResearch/Illustrious-xl-early-release-v0",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+   "diffusers",
+   "safetensors",
+   "text-to-image",
+   "en",
+   "arxiv:2409.19946",
+   "base_model:KBlueLeaf/kohaku-xl-beta5",
+   "base_model:finetune:KBlueLeaf/kohaku-xl-beta5",
+   "license:other",
+   "endpoints_compatible",
+   "diffusers:StableDiffusionXLPipeline",
+   "region:us"
+  ],
+  "downloads": 230936,
+  "likes": 447,
+  "modelId": "OnomaAIResearch/Illustrious-xl-early-release-v0",
+  "author": "OnomaAIResearch",
+  "sha": "dca0dac303e6dc4b0c31d8001bc685b89b5d0204",
+  "lastModified": "2025-02-13T01:56:00.000Z",
+  "gated": false,
+  "disabled": false,
+  "model-index": null,
+  "config": {
+   "diffusers": {
+    "_class_name": "StableDiffusionXLPipeline"
+   }
+  },
+  "cardData": {
+   "license": "other",
+   "license_name": "fair-ai-public-license-1.0-sd",
+   "license_link": "https://freedevproject.org/faipl-1.0-sd/",
+   "language": [
+    "en"
+   ],
+   "base_model": "KBlueLeaf/kohaku-xl-beta5",
+   "pipeline_tag": "text-to-image"
+  },
+  "siblings": [
+   {
+    "rfilename": "(OnomaAI)Official Description_Feb,12,2025.pdf"
+   },
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "Illustrious Technical Report.pdf"
+   },
+   {
+    "rfilename": "Illustrious-XL-v0.1-GUIDED.safetensors"
+   },
+   {
+    "rfilename": "Illustrious-XL-v0.1.safetensors"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "TERM_OF_USE"
+   },
+   {
+    "rfilename": "model_index.json"
+   },
+   {
+    "rfilename": "scheduler/scheduler_config.json"
+   },
+   {
+    "rfilename": "text_encoder/config.json"
+   },
+   {
+    "rfilename": "text_encoder/model.safetensors"
+   },
+   {
+    "rfilename": "text_encoder/pytorch_model.bin"
+   },
+   {
+    "rfilename": "text_encoder_2/config.json"
+   },
+   {
+    "rfilename": "text_encoder_2/model.safetensors"
+   },
+   {
+    "rfilename": "text_encoder_2/pytorch_model.bin"
+   },
+   {
+    "rfilename": "tokenizer/merges.txt"
+   },
+   {
+    "rfilename": "tokenizer/special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenizer/tokenizer_config.json"
+   },
+   {
+    "rfilename": "tokenizer/vocab.json"
+   },
+   {
+    "rfilename": "tokenizer_2/merges.txt"
+   },
+   {
+    "rfilename": "tokenizer_2/special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenizer_2/tokenizer_config.json"
+   },
+   {
+    "rfilename": "tokenizer_2/vocab.json"
+   },
+   {
+    "rfilename": "unet/config.json"
+   },
+   {
+    "rfilename": "unet/diffusion_pytorch_model.bin"
+   },
+   {
+    "rfilename": "unet/diffusion_pytorch_model.safetensors"
+   },
+   {
+    "rfilename": "vae/config.json"
+   },
+   {
+    "rfilename": "vae/diffusion_pytorch_model.bin"
+   },
+   {
+    "rfilename": "vae/diffusion_pytorch_model.safetensors"
+   }
+  ],
+  "spaces": [
+   "openfree/Korean-Leaderboard-backup1",
+   "KBlueLeaf/TIPO-DEMO",
+   "AngelBottomless/Illustrious-XL-v0.1-demo",
+   "p1atdev/danbooru-tags-translator-preview",
+   "milkydevs/Image-api",
+   "HTBris/zerogpu-sdxlTrainer",
+   "adminuhstraydur/OnomaAIResearch-Illustrious-xl-early-release-v0",
+   "vynxev/DiffuseCraftMod",
+   "AguaL/Illustrious-xl-early-release-v0",
+   "BoobyBoobs/DiffuseCraft",
+   "launch-calcium/zerogpu-sdxlTrainer2-py311",
+   "mans31/OnomaAIResearch-Illustrious-xl-early-release-v0",
+   "zixian-wu/OnomaAIResearch-Illustrious-xl-early-release-v0",
+   "jensinjames/OnomaAIResearch-Illustrious-xl-early-release-v0",
+   "Rulo1031/OnomaAIResearch-Illustrious-xl-early-release-v0",
+   "r3gm/DiffuseCraft_no_stream",
+   "Bruhn/DiffuseCraft",
+   "openfree/leaderboard-korea2",
+   "MercuryNex/DiffuseCraftModWORKINGonZERO",
+   "annajosef6162/DiffuseCraft_new",
+   "HamidHB/akiza-illustrious-lora",
+   "Egoistic-Lily/hxdlab-kurisu",
+   "zanion10/ModelV1",
+   "BecomeDeath/Thick-Diaper-ABDL-IllustriousXL-Demo",
+   "launch-calcium/zerogpu-sdxlTrainer2",
+   "Chanolp/Standing-Split-Position-LoRA",
+   "RuffyLuffy/image-bridge"
+  ],
+  "createdAt": "2024-09-20T14:56:38.000Z",
+  "safetensors": {
+   "parameters": {
+    "F16": 2567463684
+   },
+   "total": 2567463684
+  },
+  "usedStorage": 34926825881
+ }
+}

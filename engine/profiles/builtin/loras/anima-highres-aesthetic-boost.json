@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "anima-highres-aesthetic-boost",
+  "file": "anima-highres-aesthetic-boost.safetensors",
+  "display_name": "Anima Highres/Aesthetic Boost",
+  "architecture": "anima",
+  "category": "quality",
+  "triggers": [],
+  "weight": {
+    "default": 0.6,
+    "min": 0.2,
+    "max": 1.0
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 1
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 2540444,
+    "versionId": 2855073,
+    "version": "v1.0"
+  },
+  "hashes": {
+    "sha256": "db5b2dcc4e1afa215058b7a85fb9377124c2e9aabd48c25e595af7199207c299"
+  },
+  "training_tags_top": [],
+  "example_settings": null,
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "none_published",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

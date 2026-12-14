@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "id": "Pixel-Art Style _v4 _illustrious by Skormino_.safetensors",
+  "file": "Pixel-Art Style 🔥v4 (illustrious by Skormino).safetensors.safetensors",
+  "architecture": "illustrious",
+  "display_name": "Pixel Art Style (illustrious by Skormino)",
+  "hashes": {
+    "sha256": "7c9c745b5dc9bdb8efebf6a4f51735161f0c2d3189059f4937790d55fbc1388d",
+    "autov2": "7c9c745b5d"
+  },
+  "civitai": {
+    "modelId": 1631459,
+    "versionId": 1936862,
+    "version": "🔥v4.0",
+    "base_model": "Illustrious"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5fb1b3d7-3115-46b6-842c-8add8d959fcc/width=450/84406784.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "civitai",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [
+    "Civitai lists these as keywords; none is added automatically."
+  ],
+  "category": "style",
+  "triggers": [],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "training_tags_top": [
+    "pixpix"
+  ],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null,
+  "concept_keywords": [
+    "pixpix",
+    "pixel_art",
+    "pixel-art",
+    "8-bit"
+  ]
+}

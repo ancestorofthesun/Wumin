@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "name": "NoobAI default",
+  "description": "Plain NoobAI image with the architecture's recommended settings.",
+  "architecture": "noobai",
+  "settings": {}
+}

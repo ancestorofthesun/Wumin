@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "id": "anima-base-v1.0",
+  "architecture": "anima",
+  "file": "anima-base-v1.0.safetensors",
+  "hashes": {"sha256": "bd43b7cffe1ed1153d9c41e7beb2f18cb1273eafbaa3af3edd6a173dc90a006e", "autov2": "bd43b7cffe"},
+  "required_modules": ["qwen_image_vae.safetensors", "qwen_3_06b_base.safetensors"],
+  "recommended": {},
+  "civitai": {"modelId": 2458426, "versionId": 2945208},
+  "evidence": {"required_modules": "Forge Neo anima preset + live Phase 0 test", "hashes": "Forge /sd-models (live)"}
+}

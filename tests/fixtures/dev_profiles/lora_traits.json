@@ -1,0 +1,23 @@
+{
+  "_about": "Traits for the invented LoRA profiles the tests use as fixtures. Never shipped.",
+  "FixUncle_AnimaB_v02": {"medium": "anime", "purpose": "A glossy, soft-shaded anime illustration style (artist style).", "suggest_when": ["fix uncle style", "uncle fix", "f1xun4cle"]},
+  "FIXFR_V1.2_Pb": {"medium": "anime_screencap", "purpose": "Makes images look like a frame from an anime series.", "suggest_when": ["anime screenshot", "anime screencap", "screencap", "anime still", "anime frame", "tv anime"]},
+  "FixPixelStyle_AnimaBaseV10_byFixture": {"medium": "pixel", "purpose": "Pixel-art style with simple backgrounds.", "suggest_when": ["pixel art", "pixel-art", "pixelated", "pixel style", "sprite", "8-bit", "16-bit", "8 bit", "16 bit"]},
+  "FixViolet_mpt_64": {"medium": "painterly", "purpose": "Painterly look inspired by the Arcane series.", "suggest_when": ["arcane"]},
+  "VelkaTest": {"medium": "anime", "purpose": "The character Velka from Iron Saw Saga.", "suggest_when": ["velka"], "character": true},
+  "Ilo Marsh & Toren Vale - LoopSagaBlessWorld - (Illustrious) [Fixture]": {"medium": "anime", "purpose": "The characters Ilo Marsh (Loop Saga) and Toren Vale (BlessWorld).", "suggest_when": ["ilo marsh", "marsh ilo", "ilo (loop saga)", "loop saga", "loopsaga"], "character": true},
+  "Mira Anima V2": {"medium": "anime", "purpose": "The character Mira Senn from Leaf Saga.", "suggest_when": ["mira senn", "senn mira", "mira from leaf saga", "mira (leaf saga)"], "character": true},
+  "FixStyleA_anima_lora": {"medium": "pixel", "purpose": "Detailed pixel-art style (FixStyleA).", "suggest_when": ["pixel art", "pixel-art", "pixelated", "pixel style", "sprite", "8-bit", "16-bit", "8 bit", "16 bit", "fixstylea"]},
+  "anima-base-1-light-concepts-v31": {"medium": "any", "purpose": "Lighting effects: light rays, rim light, glow.", "suggest_when": ["god rays", "light rays", "sunbeams", "rim light", "rim lighting", "volumetric light", "backlit", "backlighting", "glowing", "lens flare", "light beams"]},
+  "anima-base-1-photo-background-v4": {"medium": "mixed", "purpose": "Places 2D anime characters on a photographic background.", "suggest_when": ["photo background", "photographic background", "real background", "real-world background", "on a photo"]},
+  "anima-preview-3-masterpieces-v5": {"medium": "any", "purpose": "Quality modifiers that push towards 'masterpiece' aesthetics.", "suggest_when": ["masterpiece quality", "best possible quality", "highest quality"]},
+  "fixff_v1_epoch30": {"medium": "anime", "purpose": "FixFF artist style.", "suggest_when": ["fixff", "fx1f"]},
+  "toren-vale-s2-anima-lora-fixture": {"medium": "anime", "purpose": "The character Toren Vale from BlessWorld.", "suggest_when": ["toren vale", "vale toren", "toren val", "blessworld"], "character": true},
+  "fixkb_anima_multires_v1-000040": {"medium": "anime", "purpose": "FixArtist artist style.", "suggest_when": ["fixartist", "fixkb"]},
+  "fixkd_v1": {"medium": "anime", "purpose": "FixKD artist style.", "suggest_when": ["fixkd"]},
+  "fixnai_v2": {"medium": "anime", "purpose": "FixFF artist style, second version.", "suggest_when": ["fern style", "fixff"]},
+  "fixpct_v1_epoch20": {"medium": "anime", "purpose": "fixpct artist style.", "suggest_when": ["fixpct", "fixpct"]},
+  "pixel": {"medium": "pixel", "purpose": "Retro 8-bit game-art pixel style.", "suggest_when": ["pixel art", "pixel-art", "pixelated", "8-bit", "8 bit", "retro game art", "sprite"]},
+  "fixpixel_ANI": {"medium": "pixel", "purpose": "Clean pixel-art style (FixPixel).", "suggest_when": ["pixel art", "pixel-art", "pixelated", "pixel style", "sprite", "16-bit", "16 bit"]},
+  "wide_shot-anima": {"medium": "any", "purpose": "Wide shots: small figures in large scenes.", "suggest_when": ["wide shot", "wide-angle", "wide angle", "far away", "in the distance", "tiny figure", "small figure", "vast", "panoramic", "establishing shot"]}
+}

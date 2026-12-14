@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "id": "StS_Age_Slider_Illustrious_v1",
+  "file": "StS_Age_Slider_Illustrious_v1.safetensors",
+  "architecture": "illustrious",
+  "display_name": "Age Slider LoRA | Illustrious XL",
+  "hashes": {
+    "sha256": "bb11fa34470bcfcbda2e63ebafc822add1cd377d5781da1e1e0e3386b7ccdd95",
+    "autov2": "bb11fa3447"
+  },
+  "civitai": {
+    "modelId": 1025710,
+    "versionId": 1150298,
+    "version": "v1.0 - Initial Release",
+    "base_model": "Illustrious"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/acd3ef4f-4035-44b2-87e6-f3518098c314/width=450/44798026.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "none_published",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [],
+  "category": "slider",
+  "triggers": [],
+  "weight": {
+    "default": 1.0,
+    "min": -3.0,
+    "max": 3.0
+  },
+  "training_tags_top": [],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null
+}

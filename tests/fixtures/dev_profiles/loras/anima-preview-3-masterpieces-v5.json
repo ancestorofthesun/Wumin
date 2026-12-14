@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "anima-preview-3-masterpieces-v5",
+  "file": "anima-preview-3-masterpieces-v5.safetensors",
+  "display_name": "Aesthetic Quality Modifiers - Masterpiece",
+  "architecture": "anima",
+  "category": "quality",
+  "triggers": [
+    "masterpiece",
+    "very aesthetic"
+  ],
+  "weight": {
+    "default": 0.6,
+    "min": 0.2,
+    "max": 1.0
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 6
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 929497,
+    "versionId": 2905490,
+    "version": "v5.0 [anima-preview-3]"
+  },
+  "hashes": {
+    "sha256": "fb7e750983224226205adebfd2a92fd6c202a0966c1596d7ed86cfa13c8521b7"
+  },
+  "training_tags_top": [],
+  "example_settings": {
+    "sampler": "sa_solver_pece",
+    "cfg": 4,
+    "steps": 30
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

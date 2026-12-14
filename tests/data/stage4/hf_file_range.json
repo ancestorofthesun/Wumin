@@ -1,0 +1,23 @@
+{
+ "status": 206,
+ "url": "https://us.aws.cdn.hf.co/xet-bridge-us/66ed8d2656d8756266ec3c14/bb860ee8745a225317e6b9748b33e41a73abeb5bdf9d567af5b91661fbfe40ab",
+ "headers": {
+  "content-type": "application/octet-stream",
+  "accept-ranges": "bytes",
+  "content-disposition": "inline; filename*=UTF-8''Illustrious-XL-v0.1-GUIDED.safetensors; filename=\"Illustrious-XL-v0.1-GUIDED.safetensors\";",
+  "etag": "\"bb860ee8745a225317e6b9748b33e41a73abeb5bdf9d567af5b91661fbfe40ab\"",
+  "content-security-policy": "default-src 'none'; media-src 'self'; sandbox allow-same-origin",
+  "access-control-allow-headers": "Content-Range, Content-Type, Content-Disposition, ETag",
+  "access-control-expose-headers": "*",
+  "content-length": "1024",
+  "content-range": "bytes 0-1023/6938040286",
+  "vary": "origin, access-control-request-method, access-control-request-headers",
+  "access-control-allow-origin": "*",
+  "x-request-id": "01M98FMTTEGF5SDPNAFTHKZ5KG",
+  "x-hf-cdn-pop": "aws-eu-west-3",
+  "date": "Mon, 07 Dec 2026 14:48:38 GMT",
+  "connection": "close"
+ },
+ "got_bytes": 1024,
+ "final_host": "us.aws.cdn.hf.co"
+}

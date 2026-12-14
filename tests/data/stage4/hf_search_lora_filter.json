@@ -1,0 +1,136 @@
+{
+ "status": 200,
+ "url": "https://huggingface.co/api/models?search=illustrious&filter=lora&limit=5&sort=downloads",
+ "headers": {
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "2283",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:37 GMT",
+  "ETag": "W/\"8eb-fnReYDOOwQQIZHSf5372fFhAets\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c745-7b67fcc245c48a813085dee2",
+  "RateLimit": "\"api\";r=498;t=51",
+  "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "Server-Timing": "atlas1-0;dur=6.003945000004023",
+  "Link": "<https://huggingface.co/api/models?search=illustrious&filter=lora&limit=5&sort=downloads&cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6MjQ2OCwiX2lkIjp7IiRndCI6IjZhM2IwNTllYmIyOTJjODM1ZGQyZDYwNSJ9fSx7ImRvd25sb2FkcyI6eyIkbHQiOjI0Njh9fSx7ImRvd25sb2FkcyI6bnVsbH1dLCJzZWFyY2hTZXF1ZW5jZVRva2VuIjoiQ00yUnpBSWFDU0VBQUFBQUFFaWpRQm9PV2d4cU93V2V1eWtzZzEzUzFnVWlEbG9NYWpzRm5yc3BMSU5kMHRZRiJ9>; rel=\"next\"",
+  "X-Cache": "Miss from cloudfront",
+  "Via": "1.1 9a21c1acba3e1e78a8f3c7a89ede6be8.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "haB6I9sasInujfqlfmY9jsloti7jeoLdajrAy2eHCwvXWvjHnZ6Tsw==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "json": [
+  {
+   "_id": "69013eb213af3da0e6db68c0",
+   "id": "AI-Porn/anime-desire-illustrious",
+   "likes": 66,
+   "private": false,
+   "downloads": 32095,
+   "tags": [
+    "diffusers",
+    "text-to-image",
+    "lora",
+    "template:diffusion-lora",
+    "base_model:calcuis/illustrious",
+    "base_model:adapter:calcuis/illustrious",
+    "license:openrail",
+    "region:us",
+    "not-for-all-audiences"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2025-10-28T22:07:46.000Z",
+   "modelId": "AI-Porn/anime-desire-illustrious"
+  },
+  {
+   "_id": "6a561d5ad6e277168fc9777c",
+   "id": "Minoumimi/genshin-illustrious",
+   "likes": 0,
+   "private": false,
+   "downloads": 24497,
+   "tags": [
+    "diffusers",
+    "text-to-image",
+    "lora",
+    "template:diffusion-lora",
+    "base_model:calcuis/illustrious",
+    "base_model:adapter:calcuis/illustrious",
+    "license:apache-2.0",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2026-07-14T11:28:26.000Z",
+   "modelId": "Minoumimi/genshin-illustrious"
+  },
+  {
+   "_id": "677425f3db61c0b1b4db11db",
+   "id": "LyliaEngine/yomama25DIllustrious_illustriousV20",
+   "likes": 1,
+   "private": false,
+   "downloads": 3931,
+   "tags": [
+    "diffusers",
+    "text-to-image",
+    "lora",
+    "template:diffusion-lora",
+    "base_model:LyliaEngine/Pony_Diffusion_V6_XL",
+    "base_model:adapter:LyliaEngine/Pony_Diffusion_V6_XL",
+    "license:cdla-permissive-2.0",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2024-12-31T17:12:19.000Z",
+   "modelId": "LyliaEngine/yomama25DIllustrious_illustriousV20"
+  },
+  {
+   "_id": "6a23c17b9c9c7a503ba4e50e",
+   "id": "Muapi/fine-anime-screencap-xl-anime-screencap-style-lora-illustrious-and-ponyxl",
+   "likes": 0,
+   "private": false,
+   "downloads": 2506,
+   "tags": [
+    "diffusers",
+    "lora",
+    "text-to-image",
+    "stable-diffusion-xl",
+    "pony",
+    "license:openrail++",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2026-06-06T06:43:07.000Z",
+   "modelId": "Muapi/fine-anime-screencap-xl-anime-screencap-style-lora-illustrious-and-ponyxl"
+  },
+  {
+   "_id": "6a3b059ebb292c835dd2d605",
+   "id": "Minoumimi/NIKKE-Illustrious",
+   "likes": 1,
+   "private": false,
+   "downloads": 2468,
+   "tags": [
+    "diffusers",
+    "text-to-image",
+    "lora",
+    "template:diffusion-lora",
+    "base_model:calcuis/illustrious",
+    "base_model:adapter:calcuis/illustrious",
+    "license:apache-2.0",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2026-06-23T22:15:58.000Z",
+   "modelId": "Minoumimi/NIKKE-Illustrious"
+  }
+ ]
+}

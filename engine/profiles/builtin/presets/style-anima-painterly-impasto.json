@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "name": "Painterly: Impasto",
+  "architecture": "anima",
+  "description": "Thick oil paint laid on so heavily you can see every brush and palette-knife stroke.",
+  "settings": {
+    "sampler": "ER SDE",
+    "scheduler": "Beta57 (RES4LYF)",
+    "steps": 30,
+    "cfg_scale": 4.0,
+    "loras": [
+      {
+        "id": "anima-base-1-painterly-v2",
+        "weight": 0.9
+      }
+    ],
+    "positive_extra": [
+      "painterly",
+      "impasto",
+      "oil painting \\(medium\\)",
+      "brushstroke"
+    ]
+  },
+  "style": {
+    "family": "anima-painterly",
+    "family_name": "Painterly",
+    "variant": "Impasto",
+    "summary": "Thick oil paint laid on so heavily you can see every brush and palette-knife stroke.",
+    "llm": "Thick impasto oil painting with heavy, visible brush and palette-knife strokes and textured paint. Describe the subject, the colour palette and the light; avoid photographic or 3D words.",
+    "requires": [
+      {
+        "lora": "anima-base-1-painterly-v2",
+        "civitai_version_id": 2955844,
+        "weight": 0.9,
+        "name": "Impasto, Impressionism, Chiaroscuro (painterly styles)",
+        "bytes": 148897792
+      }
+    ],
+    "source": "https://civitai.com/models/1478417?modelVersionId=2955844",
+    "example": "style-anima-painterly-impasto.jpg"
+  }
+}

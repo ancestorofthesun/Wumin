@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "name": "Marvel Rivals",
+  "architecture": "illustrious",
+  "description": "The bold, semi-realistic hero style of the Marvel Rivals game.",
+  "settings": {
+    "sampler": "Euler a",
+    "scheduler": "Automatic",
+    "steps": 25,
+    "cfg_scale": 7.0,
+    "loras": [
+      {
+        "id": "AMarvelRivals_style-06",
+        "weight": 1.0
+      }
+    ],
+    "positive_extra": [
+      "MarvelRivals",
+      "semi realistic",
+      "cartoon"
+    ]
+  },
+  "style": {
+    "family": "style-ill-marvel-rivals",
+    "family_name": "Marvel Rivals",
+    "summary": "The bold, semi-realistic hero style of the Marvel Rivals game.",
+    "llm": "Marvel Rivals game art: semi-realistic cartoon heroes, bold shapes, dynamic poses and dutch angles, comic-book energy. Describe the hero, costume and action.",
+    "requires": [
+      {
+        "lora": "AMarvelRivals_style-06",
+        "civitai_version_id": 1279391,
+        "weight": 1.0,
+        "name": "Marvel Rivals - Game Style",
+        "bytes": 57671680
+      }
+    ],
+    "source": "https://civitai.com/models/1013509?modelVersionId=1279391",
+    "example": "style-ill-marvel-rivals.jpg"
+  }
+}

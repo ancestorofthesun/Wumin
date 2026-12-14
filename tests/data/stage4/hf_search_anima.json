@@ -1,0 +1,1934 @@
+{
+ "status": 200,
+ "url": "https://huggingface.co/api/models?search=anima&limit=8&sort=downloads&full=true",
+ "headers": {
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "50026",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:37 GMT",
+  "ETag": "W/\"c36a-LtcKDstL8hwkbRDtivCRFFt9wAc\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c745-00f51467675f86fc414280ff",
+  "RateLimit": "\"api\";r=499;t=51",
+  "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "Server-Timing": "atlas1-0;dur=14.262339999899268",
+  "Link": "<https://huggingface.co/api/models?search=anima&limit=8&sort=downloads&full=true&cursor=eyIkb3IiOlt7ImRvd25sb2FkcyI6NjIxNDYsIl9pZCI6eyIkZ3QiOiI2YTljNTBhNWZiYjkxMDM2YzI3N2QxYTgifX0seyJkb3dubG9hZHMiOnsiJGx0Ijo2MjE0Nn19LHsiZG93bmxvYWRzIjpudWxsfV0sInNlYXJjaFNlcXVlbmNlVG9rZW4iOiJDSjJiMWdJYUNTRUFBQUFBUUZqdVFCb09XZ3hxbkZDbCs3a1FOc0ozMGFnaURsb01hcHhRcGZ1NUVEYkNkOUdvIn0%3D>; rel=\"next\"",
+  "X-Cache": "Miss from cloudfront",
+  "Via": "1.1 67f9655de5330e95e25b0cf3ebeeccb2.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "VORKmK7xEh_Uc8ySdQ42sj81-eqLgBt8_l2jKgP7i7ZaBEF2YnnetA==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "json": [
+  {
+   "_id": "697bce851d5f3563e9fe891f",
+   "id": "circlestone-labs/Anima",
+   "author": "circlestone-labs",
+   "gated": false,
+   "lastModified": "2026-12-02T15:24:28.000Z",
+   "likes": 2704,
+   "private": false,
+   "sha": "1bb9a04f43992ebb2ad28bcdb79bf14fc6ddf101",
+   "downloads": 2214715,
+   "tags": [
+    "diffusion-single-file",
+    "comfyui",
+    "base_model:nvidia/Cosmos-Predict2-2B-Text2Image",
+    "base_model:finetune:nvidia/Cosmos-Predict2-2B-Text2Image",
+    "license:other",
+    "region:us"
+   ],
+   "library_name": "diffusion-single-file",
+   "createdAt": "2026-01-29T21:17:57.000Z",
+   "modelId": "circlestone-labs/Anima",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "LICENSE.md"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "anima_comparison.json"
+    },
+    {
+     "rfilename": "example.png"
+    },
+    {
+     "rfilename": "montage.jpg"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-aesthetic-v1.0.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-aesthetic-v1.0b.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-aesthetic-v1.1.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-base-v1.0.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-preview.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-preview2.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-preview3-base.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-turbo-v1.0.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-turbo-v1.1.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-turbo-v1.2.safetensors"
+    },
+    {
+     "rfilename": "split_files/diffusion_models/anima-turbo-v1.2b.safetensors"
+    },
+    {
+     "rfilename": "split_files/text_encoders/qwen_3_06b_base.safetensors"
+    },
+    {
+     "rfilename": "split_files/vae/qwen_image_vae.safetensors"
+    }
+   ]
+  },
+  {
+   "_id": "6a56c8121ee67df35a2f0527",
+   "id": "Comfy-Org/Wan-Animate-2",
+   "author": "Comfy-Org",
+   "gated": false,
+   "lastModified": "2026-09-23T08:04:43.000Z",
+   "likes": 66,
+   "private": false,
+   "sha": "e7181fe1896b7f2ce34120d1a3663413548240d7",
+   "downloads": 1012624,
+   "tags": [
+    "diffusion-single-file",
+    "comfyui",
+    "license:apache-2.0",
+    "region:us"
+   ],
+   "library_name": "diffusion-single-file",
+   "createdAt": "2026-07-14T23:36:50.000Z",
+   "modelId": "Comfy-Org/Wan-Animate-2",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "clip_vision/clip_vision_h.safetensors"
+    },
+    {
+     "rfilename": "diffusion_models/wan_animate_2_bf16.safetensors"
+    },
+    {
+     "rfilename": "diffusion_models/wan_animate_2_distill_bf16.safetensors"
+    },
+    {
+     "rfilename": "diffusion_models/wan_animate_2_distill_int8_convrot.safetensors"
+    },
+    {
+     "rfilename": "diffusion_models/wan_animate_2_int8_convrot.safetensors"
+    },
+    {
+     "rfilename": "loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors"
+    },
+    {
+     "rfilename": "text_encoders/umt5_xxl_fp16.safetensors"
+    },
+    {
+     "rfilename": "text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    },
+    {
+     "rfilename": "vae/Wan2_1_VAE_bf16.safetensors"
+    }
+   ]
+  },
+  {
+   "_id": "67815e116550f5a48bfde7ae",
+   "id": "cagliostrolab/animagine-xl-4.0",
+   "author": "cagliostrolab",
+   "gated": false,
+   "lastModified": "2025-02-13T16:16:46.000Z",
+   "likes": 616,
+   "private": false,
+   "sha": "2b7c1b397761bf5bd3cc42e5b39ec99314a75a96",
+   "downloads": 724392,
+   "tags": [
+    "diffusers",
+    "safetensors",
+    "text-to-image",
+    "stable-diffusion",
+    "stable-diffusion-xl",
+    "en",
+    "base_model:stabilityai/stable-diffusion-xl-base-1.0",
+    "base_model:finetune:stabilityai/stable-diffusion-xl-base-1.0",
+    "license:openrail++",
+    "endpoints_compatible",
+    "diffusers:StableDiffusionXLPipeline",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2025-01-10T17:51:13.000Z",
+   "modelId": "cagliostrolab/animagine-xl-4.0",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "animagine-xl-4.0-opt.safetensors"
+    },
+    {
+     "rfilename": "animagine-xl-4.0.safetensors"
+    },
+    {
+     "rfilename": "model_index.json"
+    },
+    {
+     "rfilename": "scheduler/scheduler_config.json"
+    },
+    {
+     "rfilename": "text_encoder/config.json"
+    },
+    {
+     "rfilename": "text_encoder/model.safetensors"
+    },
+    {
+     "rfilename": "text_encoder_2/config.json"
+    },
+    {
+     "rfilename": "text_encoder_2/model.safetensors"
+    },
+    {
+     "rfilename": "tokenizer/merges.txt"
+    },
+    {
+     "rfilename": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "rfilename": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "rfilename": "tokenizer/vocab.json"
+    },
+    {
+     "rfilename": "tokenizer_2/merges.txt"
+    },
+    {
+     "rfilename": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "rfilename": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "rfilename": "tokenizer_2/vocab.json"
+    },
+    {
+     "rfilename": "unet/config.json"
+    },
+    {
+     "rfilename": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "rfilename": "vae/config.json"
+    },
+    {
+     "rfilename": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  {
+   "_id": "68cd6e544c58fbd031c22b6e",
+   "id": "QuantStack/Wan2.2-Animate-14B-GGUF",
+   "author": "QuantStack",
+   "gated": false,
+   "lastModified": "2025-09-20T17:43:33.000Z",
+   "likes": 241,
+   "private": false,
+   "sha": "33c51bb84d4e70ffc0d088aeb6068d40d9446fa3",
+   "downloads": 421944,
+   "tags": [
+    "gguf",
+    "video-to-video",
+    "en",
+    "zh",
+    "base_model:Wan-AI/Wan2.2-Animate-14B",
+    "base_model:quantized:Wan-AI/Wan2.2-Animate-14B",
+    "license:apache-2.0",
+    "region:us"
+   ],
+   "pipeline_tag": "video-to-video",
+   "library_name": "gguf",
+   "createdAt": "2025-09-19T14:53:08.000Z",
+   "modelId": "QuantStack/Wan2.2-Animate-14B-GGUF",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q2_K.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q3_K_M.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q3_K_S.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q4_0.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q4_K_M.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q4_K_S.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q5_0.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q5_K_M.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q5_K_S.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q6_K.gguf"
+    },
+    {
+     "rfilename": "Wan2.2-Animate-14B-Q8_0.gguf"
+    },
+    {
+     "rfilename": "example_workflow/wan animate native.json"
+    }
+   ]
+  },
+  {
+   "_id": "65f174a073f2e1e2916fb11c",
+   "id": "cagliostrolab/animagine-xl-3.1",
+   "author": "cagliostrolab",
+   "gated": false,
+   "lastModified": "2025-12-22T04:13:55.000Z",
+   "likes": 758,
+   "private": false,
+   "sha": "483f0c322568ed13697ed01dd0be07204746d12b",
+   "downloads": 221037,
+   "tags": [
+    "diffusers",
+    "safetensors",
+    "text-to-image",
+    "stable-diffusion",
+    "stable-diffusion-xl",
+    "en",
+    "base_model:cagliostrolab/animagine-xl-3.0",
+    "base_model:finetune:cagliostrolab/animagine-xl-3.0",
+    "license:openrail++",
+    "endpoints_compatible",
+    "diffusers:StableDiffusionXLPipeline",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-image",
+   "library_name": "diffusers",
+   "createdAt": "2024-03-13T09:40:48.000Z",
+   "modelId": "cagliostrolab/animagine-xl-3.1",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "animagine-xl-3.1.safetensors"
+    },
+    {
+     "rfilename": "model_index.json"
+    },
+    {
+     "rfilename": "scheduler/scheduler_config.json"
+    },
+    {
+     "rfilename": "text_encoder/config.json"
+    },
+    {
+     "rfilename": "text_encoder/model.safetensors"
+    },
+    {
+     "rfilename": "text_encoder_2/config.json"
+    },
+    {
+     "rfilename": "text_encoder_2/model.safetensors"
+    },
+    {
+     "rfilename": "tokenizer/merges.txt"
+    },
+    {
+     "rfilename": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "rfilename": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "rfilename": "tokenizer/vocab.json"
+    },
+    {
+     "rfilename": "tokenizer_2/merges.txt"
+    },
+    {
+     "rfilename": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "rfilename": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "rfilename": "tokenizer_2/vocab.json"
+    },
+    {
+     "rfilename": "unet/config.json"
+    },
+    {
+     "rfilename": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "rfilename": "vae/config.json"
+    },
+    {
+     "rfilename": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  {
+   "_id": "68c2c64b2cab8ec18b7bbe2d",
+   "id": "Wan-AI/Wan2.2-Animate-14B",
+   "author": "Wan-AI",
+   "gated": false,
+   "lastModified": "2025-11-05T10:15:40.000Z",
+   "likes": 1318,
+   "private": false,
+   "sha": "cb93a225fbaf1ca100f54e79da8f994995b689b3",
+   "downloads": 196321,
+   "tags": [
+    "diffusers",
+    "onnx",
+    "safetensors",
+    "video-to-video",
+    "arxiv:2503.20314",
+    "base_model:Wan-AI/Wan2.2-I2V-A14B",
+    "base_model:quantized:Wan-AI/Wan2.2-I2V-A14B",
+    "license:apache-2.0",
+    "region:us"
+   ],
+   "pipeline_tag": "video-to-video",
+   "library_name": "diffusers",
+   "createdAt": "2025-09-11T12:53:31.000Z",
+   "modelId": "Wan-AI/Wan2.2-Animate-14B",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": ".msc"
+    },
+    {
+     "rfilename": ".mv"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "Wan2.1_VAE.pth"
+    },
+    {
+     "rfilename": "assets/comp_effic.png"
+    },
+    {
+     "rfilename": "assets/logo.png"
+    },
+    {
+     "rfilename": "assets/moe_2.png"
+    },
+    {
+     "rfilename": "assets/moe_arch.png"
+    },
+    {
+     "rfilename": "assets/performance.png"
+    },
+    {
+     "rfilename": "assets/vae.png"
+    },
+    {
+     "rfilename": "config.json"
+    },
+    {
+     "rfilename": "configuration.json"
+    },
+    {
+     "rfilename": "diffusion_pytorch_model-00001-of-00004.safetensors"
+    },
+    {
+     "rfilename": "diffusion_pytorch_model-00002-of-00004.safetensors"
+    },
+    {
+     "rfilename": "diffusion_pytorch_model-00003-of-00004.safetensors"
+    },
+    {
+     "rfilename": "diffusion_pytorch_model-00004-of-00004.safetensors"
+    },
+    {
+     "rfilename": "diffusion_pytorch_model.safetensors.index.json"
+    },
+    {
+     "rfilename": "google/umt5-xxl/special_tokens_map.json"
+    },
+    {
+     "rfilename": "google/umt5-xxl/spiece.model"
+    },
+    {
+     "rfilename": "google/umt5-xxl/tokenizer.json"
+    },
+    {
+     "rfilename": "google/umt5-xxl/tokenizer_config.json"
+    },
+    {
+     "rfilename": "models_clip_open-clip-xlm-roberta-large-vit-huge-14.pth"
+    },
+    {
+     "rfilename": "models_t5_umt5-xxl-enc-bf16.pth"
+    },
+    {
+     "rfilename": "process_checkpoint/det/yolov10m.onnx"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.0.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.1.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.10.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.11.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.12.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.13.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.14.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.15.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.16.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.17.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.18.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.19.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.2.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.20.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.21.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.22.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.23.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.24.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.25.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.26.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.27.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.28.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.29.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.3.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.30.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.31.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.4.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.5.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.6.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.7.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.8.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.attn.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.attn.qkv.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.mlp.fc1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.mlp.fc2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.norm1.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.norm1.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.norm2.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.blocks.9.norm2.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.last_norm.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.last_norm.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.patch_embed.proj.bias"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/backbone.patch_embed.proj.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/end2end.onnx"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/keypoint_head.deconv_layers.0.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/keypoint_head.deconv_layers.3.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/keypoint_head.final_layer.weight"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__Add_2802"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__Add_2803"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2804"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2809"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2810"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2811"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2812"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2817"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2818"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2819"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2820"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2825"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2826"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2827"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2828"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2833"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2834"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2835"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2836"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2841"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2842"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2843"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2844"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2849"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2850"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2851"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2852"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2857"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2858"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2859"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2860"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2865"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2866"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2867"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2868"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2873"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2874"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2875"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2876"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2881"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2882"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2883"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2884"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2889"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2890"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2891"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2892"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2897"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2898"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2899"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2900"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2905"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2906"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2907"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2908"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2913"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2914"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2915"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2916"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2921"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2922"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2923"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2924"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2929"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2930"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2931"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2932"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2937"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2938"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2939"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2940"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2945"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2946"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2947"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2948"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2953"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2954"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2955"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2956"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2961"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2962"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2963"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2964"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2969"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2970"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2971"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2972"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2977"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2978"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2979"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2980"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2985"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2986"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2987"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2988"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2993"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2994"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2995"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_2996"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3001"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3002"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3003"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3004"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3009"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3010"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3011"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3012"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3017"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3018"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3019"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3020"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3025"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3026"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3027"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3028"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3033"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3034"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3035"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3036"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3041"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3042"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3043"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3044"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3049"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3050"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3051"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3052"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3057"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3058"
+    },
+    {
+     "rfilename": "process_checkpoint/pose2d/vitpose_h_wholebody.onnx/onnx__MatMul_3059"
+    },
+    {
+     "rfilename": "process_checkpoint/sam2/download_ckpts.sh"
+    },
+    {
+     "rfilename": "process_checkpoint/sam2/sam2_hiera_base_plus.pt"
+    },
+    {
+     "rfilename": "process_checkpoint/sam2/sam2_hiera_large.pt"
+    },
+    {
+     "rfilename": "process_checkpoint/sam2/sam2_hiera_small.pt"
+    },
+    {
+     "rfilename": "process_checkpoint/sam2/sam2_hiera_tiny.pt"
+    },
+    {
+     "rfilename": "relighting_lora.ckpt"
+    },
+    {
+     "rfilename": "relighting_lora/README.md"
+    },
+    {
+     "rfilename": "relighting_lora/adapter_config.json"
+    },
+    {
+     "rfilename": "relighting_lora/adapter_model.safetensors"
+    },
+    {
+     "rfilename": "xlm-roberta-large/README.md"
+    },
+    {
+     "rfilename": "xlm-roberta-large/config.json"
+    },
+    {
+     "rfilename": "xlm-roberta-large/configuration.json"
+    },
+    {
+     "rfilename": "xlm-roberta-large/flax_model.msgpack"
+    },
+    {
+     "rfilename": "xlm-roberta-large/model.safetensors"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/config.json"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/model.onnx"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/model.onnx_data"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/sentencepiece.bpe.model"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/special_tokens_map.json"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/tokenizer.json"
+    },
+    {
+     "rfilename": "xlm-roberta-large/onnx/tokenizer_config.json"
+    },
+    {
+     "rfilename": "xlm-roberta-large/pytorch_model.bin"
+    },
+    {
+     "rfilename": "xlm-roberta-large/sentencepiece.bpe.model"
+    },
+    {
+     "rfilename": "xlm-roberta-large/tf_model.h5"
+    },
+    {
+     "rfilename": "xlm-roberta-large/tokenizer.json"
+    }
+   ]
+  },
+  {
+   "_id": "65f98c0619efe1381b9514a5",
+   "id": "ByteDance/AnimateDiff-Lightning",
+   "author": "ByteDance",
+   "gated": false,
+   "lastModified": "2025-01-06T06:03:11.000Z",
+   "likes": 1012,
+   "private": false,
+   "sha": "027c893eec01df7330f5d4b733bc9485ee02e8b2",
+   "downloads": 91079,
+   "tags": [
+    "diffusers",
+    "text-to-video",
+    "stable-diffusion",
+    "animatediff",
+    "arxiv:2403.12706",
+    "license:creativeml-openrail-m",
+    "region:us"
+   ],
+   "pipeline_tag": "text-to-video",
+   "library_name": "diffusers",
+   "createdAt": "2024-03-19T12:58:46.000Z",
+   "modelId": "ByteDance/AnimateDiff-Lightning",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "LICENSE.md"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "animatediff_lightning_1step_comfyui.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_1step_diffusers.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_2step_comfyui.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_2step_diffusers.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_4step_comfyui.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_4step_diffusers.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_8step_comfyui.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_8step_diffusers.safetensors"
+    },
+    {
+     "rfilename": "animatediff_lightning_report.pdf"
+    },
+    {
+     "rfilename": "animatediff_lightning_samples_t2v.mp4"
+    },
+    {
+     "rfilename": "animatediff_lightning_samples_v2v.mp4"
+    },
+    {
+     "rfilename": "comfyui/animatediff_lightning_v2v_openpose_workflow.jpg"
+    },
+    {
+     "rfilename": "comfyui/animatediff_lightning_v2v_openpose_workflow.json"
+    },
+    {
+     "rfilename": "comfyui/animatediff_lightning_workflow.jpg"
+    },
+    {
+     "rfilename": "comfyui/animatediff_lightning_workflow.json"
+    }
+   ]
+  },
+  {
+   "_id": "6a9c50a5fbb91036c277d1a8",
+   "id": "drbaph/Viggle-Animate-ComfyUI",
+   "author": "drbaph",
+   "gated": false,
+   "lastModified": "2026-09-07T03:01:27.000Z",
+   "likes": 77,
+   "private": false,
+   "sha": "cb3907d33a0ac57314135f86232fdaf4bdb23105",
+   "downloads": 62146,
+   "tags": [
+    "minimax-h3",
+    "video-generation",
+    "character-replacement",
+    "viggle",
+    "comfyui",
+    "int8",
+    "convrot",
+    "dance",
+    "motion-transfer",
+    "video-to-video",
+    "license:other",
+    "region:us"
+   ],
+   "pipeline_tag": "video-to-video",
+   "library_name": "minimax-h3",
+   "createdAt": "2026-09-05T17:25:57.000Z",
+   "modelId": "drbaph/Viggle-Animate-ComfyUI",
+   "siblings": [
+    {
+     "rfilename": ".gitattributes"
+    },
+    {
+     "rfilename": "00000_00006.mp4"
+    },
+    {
+     "rfilename": "00000_00007.mp4"
+    },
+    {
+     "rfilename": "00000_00009.mp4"
+    },
+    {
+     "rfilename": "00000_00013.mp4"
+    },
+    {
+     "rfilename": "README.md"
+    },
+    {
+     "rfilename": "diffusion_models/minimax_h3_ref2va_viggle_bf16.safetensors"
+    },
+    {
+     "rfilename": "diffusion_models/minimax_h3_ref2va_viggle_int8_convrot.safetensors"
+    },
+    {
+     "rfilename": "diffusion_models/minimax_h3_ref2va_viggle_pruned_int8_convrot.safetensors"
+    },
+    {
+     "rfilename": "loras/viggle_animate_dmd_lora.safetensors"
+    },
+    {
+     "rfilename": "loras/viggle_animate_dmd_lora_r64.safetensors"
+    },
+    {
+     "rfilename": "text_cond/fixed_embed_fwd_anyframe.safetensors"
+    }
+   ]
+  }
+ ]
+}

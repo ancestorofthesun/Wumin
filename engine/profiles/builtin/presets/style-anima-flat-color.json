@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "name": "Flat Color",
+  "architecture": "anima",
+  "description": "Clean flat colour fills with no line art and little depth, like modern poster illustration.",
+  "settings": {
+    "sampler": "ER SDE",
+    "scheduler": "Beta",
+    "steps": 30,
+    "cfg_scale": 4.0,
+    "loras": [
+      {
+        "id": "anima-base-1-flat-color-v3",
+        "weight": 1.0
+      }
+    ],
+    "positive_extra": [
+      "flat color",
+      "no lineart",
+      "blending",
+      "negative space"
+    ]
+  },
+  "style": {
+    "family": "style-anima-flat-color",
+    "family_name": "Flat Color",
+    "summary": "Clean flat colour fills with no line art and little depth, like modern poster illustration.",
+    "llm": "Flat colour illustration without line art: solid fills, simple shapes, negative space and a plain or single-colour background. Describe shapes, colours and a simple background; avoid lighting effects, texture and depth words.",
+    "requires": [
+      {
+        "lora": "anima-base-1-flat-color-v3",
+        "civitai_version_id": 2947255,
+        "weight": 1.0,
+        "name": "Flat Color - Style",
+        "bytes": 138412032
+      }
+    ],
+    "source": "https://civitai.com/models/1132089?modelVersionId=2947255",
+    "example": "style-anima-flat-color.jpg"
+  }
+}

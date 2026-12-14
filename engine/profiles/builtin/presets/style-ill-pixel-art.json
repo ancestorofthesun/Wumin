@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "name": "Pixel Art",
+  "architecture": "illustrious",
+  "description": "Crisp pixel-art illustration, combining two pixel-art LoRAs for clean pixels.",
+  "settings": {
+    "sampler": "Euler a",
+    "scheduler": "Align Your Steps",
+    "steps": 30,
+    "cfg_scale": 5.0,
+    "loras": [
+      {
+        "id": "pixel-Illustrius",
+        "weight": 0.8
+      },
+      {
+        "id": "Pixel-Art Style _v4 _illustrious by Skormino_.safetensors",
+        "weight": 0.6
+      }
+    ],
+    "positive_extra": [
+      "pixel",
+      "pixpix",
+      "pixel_art",
+      "8-bit"
+    ],
+    "quality_prefix": false
+  },
+  "style": {
+    "family": "style-ill-pixel-art",
+    "family_name": "Pixel Art",
+    "summary": "Crisp pixel-art illustration, combining two pixel-art LoRAs for clean pixels.",
+    "llm": "Pixel art: large visible pixels, limited palette, crisp edges, no gradients or soft blur. Describe the subject and a simple background; avoid photographic, painterly or high-detail words.",
+    "requires": [
+      {
+        "lora": "pixel-Illustrius",
+        "civitai_version_id": 1352325,
+        "weight": 0.8,
+        "name": "Illustrious Pixel Art XL (creativehotia)",
+        "bytes": 57671680
+      },
+      {
+        "lora": "Pixel-Art Style _v4 _illustrious by Skormino_.safetensors",
+        "civitai_version_id": 1936862,
+        "weight": 0.6,
+        "name": "Pixel Art Style (Skormino)",
+        "bytes": 342884352
+      }
+    ],
+    "source": "https://civitai.com/models/43820?modelVersionId=1352325",
+    "example": "style-ill-pixel-art.jpg"
+  }
+}

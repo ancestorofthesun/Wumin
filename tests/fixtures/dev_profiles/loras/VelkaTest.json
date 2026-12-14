@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "VelkaTest",
+  "file": "VelkaTest.safetensors",
+  "display_name": "Iron Saw Saga | Velka",
+  "architecture": "anima",
+  "category": "character",
+  "triggers": [
+    "Velka"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.4,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9201373,
+    "versionId": 9315682,
+    "version": "Velka(Anima)-Test"
+  },
+  "hashes": {
+    "sha256": "ecffc394079ddf587584ff15161aa1d34fbbe2989346dff539091b6daafea485"
+  },
+  "training_tags_top": [
+    "velka",
+    "long hair",
+    "bangs",
+    "side bangs",
+    "blurry background",
+    "upper body",
+    "braid",
+    "collared shirt",
+    "indoors",
+    "black tie",
+    "subtle smile",
+    "long sleeves"
+  ],
+  "example_settings": {
+    "sampler": "er_sde sgm_uniform",
+    "steps": 12
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

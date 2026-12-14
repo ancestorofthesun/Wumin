@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "FixUncle_AnimaB_v02",
+  "file": "FixUncle_AnimaB_v02.safetensors",
+  "display_name": "Fixture Uncle Illustration Style",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [
+    "@f1xun4cle"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 23
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9601493,
+    "versionId": 9132620,
+    "version": "v1.1 AB1"
+  },
+  "hashes": {
+    "sha256": "f0c1c34fb6ef163eb45d9ba0ddd1ae2b1aca87ad1505f6ad003d2121ca2f3b38"
+  },
+  "training_tags_top": [
+    "@f1xun4cle",
+    "1girl",
+    "blush",
+    "breasts",
+    "sweat",
+    "long hair",
+    "large breasts",
+    "thighs",
+    "looking at viewer",
+    "shiny skin",
+    "1boy",
+    "hetero"
+  ],
+  "example_settings": {
+    "sampler": "dpmpp_2m_sde_gpu",
+    "cfg": 3,
+    "steps": 30
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

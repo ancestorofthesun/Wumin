@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "name": "Wumin's Enhanced",
+  "architecture": "anima",
+  "description": "Plain Anima with Wumin's original detail boost: crisper eyes, richer materials, same style.",
+  "settings": {
+    "sampler": "ER SDE",
+    "scheduler": "Beta",
+    "steps": 30,
+    "cfg_scale": 4.5,
+    "loras": [
+      {
+        "id": "anima-highres-aesthetic-boost",
+        "weight": 0.6
+      }
+    ]
+  },
+  "style": {
+    "family": "style-anima-wumin-enhanced",
+    "family_name": "Wumin's Enhanced",
+    "summary": "Plain Anima with Wumin's original detail boost: crisper eyes, richer materials, same style.",
+    "llm": "Ordinary Anima illustration with extra fine detail. Describe the subject, materials and light as you normally would; no special style words are needed.",
+    "requires": [
+      {
+        "lora": "anima-highres-aesthetic-boost",
+        "civitai_version_id": 2855073,
+        "weight": 0.6,
+        "name": "Anima Highres/Aesthetic Boost",
+        "bytes": 138662176
+      }
+    ],
+    "source": "https://civitai.com/models/2540444?modelVersionId=2855073",
+    "example": "style-anima-wumin-enhanced.jpg"
+  }
+}

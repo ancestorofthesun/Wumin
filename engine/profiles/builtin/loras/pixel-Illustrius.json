@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "pixel-Illustrius",
+  "file": "pixel-Illustrius.safetensors",
+  "architecture": "illustrious",
+  "display_name": "Illustrious  Pixel Art XL & 1.5 By creativehotia",
+  "hashes": {
+    "sha256": "b568a22e427b2073459b27d88706e6ecc6f7cb5295a27f867f4938871860bbcd",
+    "autov2": "b568a22e42"
+  },
+  "civitai": {
+    "modelId": 43820,
+    "versionId": 1352325,
+    "version": "V1 noobai/ illustrorius",
+    "base_model": "Illustrious"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/e89b8e2a-64d5-4e3e-befb-f1d3e67eac47/width=450/54860749.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "civitai",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [],
+  "category": "style",
+  "triggers": [
+    "pixel"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "training_tags_top": [
+    "pixel",
+    "solo",
+    "1girl",
+    "looking at viewer",
+    "bangs",
+    "long hair",
+    "simple background",
+    "sky",
+    "outdoors",
+    "upper body",
+    "no humans",
+    "closed mouth",
+    "smile",
+    "short hair",
+    "shirt",
+    "scenery"
+  ],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null
+}

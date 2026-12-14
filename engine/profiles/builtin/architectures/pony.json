@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "pony",
+  "display_name": "Pony (SDXL)",
+  "family": "sdxl",
+  "dialect": "booru",
+  "dialect_notes": "Danbooru-style tags preceded by Pony's score tags.",
+  "text_encoder": "built-in (inside the checkpoint)",
+  "quality_prefix": [
+    "score_9",
+    "score_8_up",
+    "score_7_up"
+  ],
+  "negative_base": [
+    "score_4",
+    "score_5",
+    "score_6",
+    "worst quality",
+    "low quality",
+    "watermark",
+    "signature",
+    "text"
+  ],
+  "defaults": {
+    "sampler": "Euler a",
+    "scheduler": "Automatic",
+    "steps": 25,
+    "cfg_scale": 7.0,
+    "width": 832,
+    "height": 1216
+  },
+  "ranges": {
+    "steps": [
+      1,
+      100
+    ],
+    "cfg_scale": [
+      1.0,
+      15.0
+    ],
+    "width": [
+      512,
+      2048
+    ],
+    "height": [
+      512,
+      2048
+    ]
+  },
+  "dimension_multiple": 64,
+  "aspect_buckets": {
+    "1:1": [
+      1024,
+      1024
+    ],
+    "2:3": [
+      832,
+      1216
+    ],
+    "3:2": [
+      1216,
+      832
+    ],
+    "3:4": [
+      896,
+      1152
+    ],
+    "4:3": [
+      1152,
+      896
+    ],
+    "9:16": [
+      768,
+      1344
+    ],
+    "16:9": [
+      1344,
+      768
+    ]
+  },
+  "self_contained": true,
+  "evidence": {
+    "defaults": "Common community defaults for this family (Euler a, ~28 steps); engine starting point, not tuned on this PC yet",
+    "aspect_buckets": "SDXL training buckets (about 1 megapixel)",
+    "quality_prefix": "Pony Diffusion V6 model card: score_9, score_8_up, score_7_up"
+  },
+  "content": {
+    "safe_positive": [
+      "rating_safe"
+    ],
+    "safe_negative": [
+      "rating_explicit",
+      "rating_questionable",
+      "nsfw",
+      "nude"
+    ]
+  }
+}

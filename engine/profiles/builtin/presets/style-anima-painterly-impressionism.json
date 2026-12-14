@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "name": "Painterly: Impressionism",
+  "architecture": "anima",
+  "description": "Loose, quick brushstrokes and bright broken colour, like Monet or Renoir.",
+  "settings": {
+    "sampler": "ER SDE",
+    "scheduler": "Beta57 (RES4LYF)",
+    "steps": 30,
+    "cfg_scale": 4.0,
+    "loras": [
+      {
+        "id": "anima-base-1-painterly-v2",
+        "weight": 0.9
+      }
+    ],
+    "positive_extra": [
+      "painterly",
+      "impressionism",
+      "brushstroke"
+    ]
+  },
+  "style": {
+    "family": "anima-painterly",
+    "family_name": "Painterly",
+    "variant": "Impressionism",
+    "summary": "Loose, quick brushstrokes and bright broken colour, like Monet or Renoir.",
+    "llm": "Impressionist painting: broad quick brushstrokes, broken bright colour, outdoor light and atmosphere over fine detail. Describe light, time of day and colour; avoid sharp detail words.",
+    "requires": [
+      {
+        "lora": "anima-base-1-painterly-v2",
+        "civitai_version_id": 2955844,
+        "weight": 0.9,
+        "name": "Impasto, Impressionism, Chiaroscuro (painterly styles)",
+        "bytes": 148897792
+      }
+    ],
+    "source": "https://civitai.com/models/1478417?modelVersionId=2955844",
+    "example": "style-anima-painterly-impressionism.jpg"
+  }
+}

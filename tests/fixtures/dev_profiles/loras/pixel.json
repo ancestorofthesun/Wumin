@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "pixel",
+  "file": "pixel.safetensors",
+  "display_name": "Retro game art (pixel, 8-bit)",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [],
+  "weight": {
+    "default": 2.0,
+    "min": 0.3,
+    "max": 2.0
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 1623142,
+    "versionId": 2989544,
+    "version": "ANIMA"
+  },
+  "hashes": {
+    "sha256": "026fab637bbdb2938241630cc29b26cd01eaa5e277d233dbd69ab443389486c3"
+  },
+  "training_tags_top": [
+    "pixel_art",
+    "solo",
+    "1girl",
+    "simple_background",
+    "looking_at_viewer",
+    "long_hair",
+    "smile",
+    "portrait",
+    "shirt",
+    "outdoors",
+    "no_humans",
+    "open_mouth"
+  ],
+  "example_settings": {
+    "sampler": "ER SDE",
+    "cfg": 4,
+    "steps": 12,
+    "note": "example uses <lora:pixel:2>"
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "none_published",
+    "category": "civitai_name_heuristic",
+    "weight": "civitai_example"
+  },
+  "notes": [
+    "Embedded metadata wrongly claims SD1; tensors and Civitai say Anima."
+  ]
+}

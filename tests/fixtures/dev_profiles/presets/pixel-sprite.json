@@ -1,0 +1,34 @@
+{
+ "schema_version": 1,
+ "name": "Pixel-art sprite",
+ "description": "Single character sprite on a plain background using the FixStyleA pixel style.",
+ "architecture": "anima",
+ "settings": {
+  "width": 1024,
+  "height": 1024,
+  "loras": [
+   {
+    "id": "FixStyleA_anima_lora",
+    "weight": 0.8
+   }
+  ],
+  "positive_extra": [
+   "simple background",
+   "white background",
+   "full body"
+  ],
+  "negative_extra": [
+   "3d",
+   "realistic",
+   "photo",
+   "gradient background",
+   "blurry"
+  ],
+  "intent_locks": [
+   "composition",
+   "setting",
+   "lighting"
+  ]
+ },
+ "example": "plain-pixel-sprite.jpg"
+}

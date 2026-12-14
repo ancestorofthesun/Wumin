@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "Ilo Marsh & Toren Vale - LoopSagaBlessWorld - (Illustrious) [Fixture]",
+  "file": "Ilo Marsh & Toren Vale - LoopSagaBlessWorld - (Illustrious) [Fixture].safetensors",
+  "display_name": "Ilo Marsh & Toren Vale (Anima / Illustrious)",
+  "architecture": "anima",
+  "category": "character",
+  "triggers": [
+    "toren val, brown hair, green eyes",
+    "ilo marsh, black hair, orange eyes"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.4,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9189632,
+    "versionId": 9524374,
+    "version": "Anima"
+  },
+  "hashes": {
+    "sha256": "5bb477ef12c551774a50926fd6798e670a78160a6707cd0aab5e2018dea64f0a"
+  },
+  "training_tags_top": [
+    "male focus",
+    "1boy",
+    "solo",
+    "toren val",
+    "brown hair",
+    "ilo marsh",
+    "black hair",
+    "open mouth",
+    "orange eyes",
+    "green eyes",
+    "@parody",
+    "upper body"
+  ],
+  "example_settings": {
+    "sampler": "er_sde",
+    "cfg": 2,
+    "steps": 10
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [
+    "Filename says Illustrious but tensors and Civitai say Anima."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "madruga3d_style_Anima_v1_animab_resume-000019",
+  "file": "madruga3d_style_Anima_v1_animab_resume-000019.safetensors",
+  "architecture": "anima",
+  "display_name": "Madruga3D style | AnimaP (Update2_AnimaBase)",
+  "hashes": {
+    "sha256": "4c34be643ddc83ff8cec62f6d0fbbab77c04d92c68724d6e92f344ab6fc00056",
+    "autov2": "4c34be643d"
+  },
+  "civitai": {
+    "modelId": 2543210,
+    "versionId": 2947300,
+    "version": "v1_animabase",
+    "base_model": "Anima"
+  },
+  "preview": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/41cd3acc-5f05-483f-9723-ef4cfac8283d/width=450/130776100.jpeg",
+  "source": "builtin",
+  "evidence": {
+    "architecture": "civitai+tensors",
+    "identified_by": "wumin",
+    "triggers": "civitai",
+    "category": "civitai_tags",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [],
+  "category": "style",
+  "triggers": [
+    "@mdrthrd, 3d, realistic"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "training_tags_top": [
+    "@mdrthrd",
+    "3d",
+    "realistic",
+    "depth of field",
+    "hetero",
+    "penis",
+    "nude",
+    "uncensored",
+    "erection",
+    "1girl",
+    "large penis",
+    "breasts",
+    "1boy",
+    "lips",
+    "solo focus",
+    "testicles"
+  ],
+  "content_rating": {},
+  "composition_hint": null,
+  "example_settings": null
+}

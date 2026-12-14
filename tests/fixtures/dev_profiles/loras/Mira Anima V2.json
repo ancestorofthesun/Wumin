@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "Mira Anima V2",
+  "file": "Mira Anima V2.safetensors",
+  "display_name": "Mira Senn IL (Leaf Saga)",
+  "architecture": "anima",
+  "category": "character",
+  "triggers": [
+    "senn mira, pink hair, green eyes"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.4,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": null
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9873442,
+    "versionId": 9042333,
+    "version": "v2.0 Anima"
+  },
+  "hashes": {
+    "sha256": "f62b1c98997cee8b402b50eed09d34558e24364d39776b4051f9f7497614cafd"
+  },
+  "training_tags_top": [
+    "senn mira",
+    "1girl",
+    "short hair",
+    "solo",
+    "looking at viewer",
+    "red forehead protector",
+    "red shirt",
+    "front zipper",
+    "sleeveless shirt",
+    "full body",
+    "high collar",
+    "simple background"
+  ],
+  "example_settings": null,
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [
+    "Embedded metadata wrongly claims SD1; tensors and Civitai say Anima."
+  ]
+}

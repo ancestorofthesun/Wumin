@@ -1,0 +1,147 @@
+{
+ "source": "civitai /api/v1/images?modelVersionId=2883731&withMeta=true (feed objects) + showcase meta from /model-versions/2883731; probed 2026-12-07",
+ "json": {
+  "items": [
+   {
+    "id": 141228839,
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/5e1bac5c-fdaf-4fe4-948e-1d848e51c023/original=true/5e1bac5c-fdaf-4fe4-948e-1d848e51c023.jpeg",
+    "hash": "U7C5hq,?0iR,G[AY9a$iAvw_+aS3}?xFNtJ,",
+    "width": 2048,
+    "height": 3072,
+    "nsfwLevel": "None",
+    "type": "image",
+    "nsfw": false,
+    "browsingLevel": 1,
+    "createdAt": "2026-08-29T23:36:00.000Z",
+    "postId": 30704050,
+    "thumbnail": null,
+    "stats": {
+     "cryCount": 151,
+     "laughCount": 225,
+     "likeCount": 6932,
+     "dislikeCount": 0,
+     "heartCount": 472,
+     "commentCount": 2
+    },
+    "meta": {
+     "RNG": "CPU",
+     "seed": 424011486,
+     "Model": "WAI-Nsfw-Illustrious-17",
+     "steps": 30,
+     "width": 1024,
+     "hashes": {
+      "model": "f116b0c78f"
+     },
+     "height": 1344,
+     "prompt": "1girl, hatsune miku, dress, long hair, jewelry, white dress, blue eyes, necklace, bubble, solo, underwater, hair between eyes, looking at viewer, bangs, blue hair, bow, reaching towards viewer, blue theme, air bubble, hair bow, collarbone, floating hair, frills, twintails, blurry foreground, frilled dress, off-shoulder dress, bare shoulders, blurry, very long hair\n,masterpiece,best quality,amazing quality,",
+     "Version": "neo",
+     "sampler": "Euler a",
+     "cfgScale": 7,
+     "clipSkip": 2,
+     "resources": [
+      {
+       "hash": "f116b0c78f",
+       "name": "WAI-Nsfw-Illustrious-17",
+       "type": "model"
+      }
+     ],
+     "Model hash": "f116b0c78f",
+     "Hires steps": "20",
+     "Hires upscale": "2",
+     "Original Size": "1024x1344",
+     "Schedule type": "Automatic",
+     "Hires Module 1": "Use same choices",
+     "Hires upscaler": "RealESRGAN_x4plus_anime_6B",
+     "negativePrompt": "bad quality,worst quality,worst detail,sketch,censor,",
+     "Hires CFG Scale": "4.5",
+     "Denoising strength": "0.5"
+    },
+    "username": "SinityWAI",
+    "baseModel": "Illustrious",
+    "modelVersionIds": []
+   },
+   {
+    "id": 141230656,
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/359ef562-753e-438f-a250-072b494f18b2/original=true/359ef562-753e-438f-a250-072b494f18b2.jpeg",
+    "hash": "U6B_=BK80=^1^nEg54=Z0~R##3Rk6,$L[-Ac",
+    "width": 2048,
+    "height": 3072,
+    "nsfwLevel": "None",
+    "type": "image",
+    "nsfw": false,
+    "browsingLevel": 1,
+    "createdAt": "2026-08-30T00:40:00.000Z",
+    "postId": 30704433,
+    "thumbnail": null,
+    "stats": {
+     "cryCount": 159,
+     "laughCount": 252,
+     "likeCount": 6807,
+     "dislikeCount": 0,
+     "heartCount": 467,
+     "commentCount": 6
+    },
+    "meta": null,
+    "username": "SinityWAI",
+    "baseModel": "Illustrious",
+    "modelVersionIds": []
+   },
+   {
+    "id": 999000001,
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/468af714-f5e0-465e-a0ff-d4cf991be847/original=true/468af714-f5e0-465e-a0ff-d4cf991be847.jpeg",
+    "hash": "UQL4+?tR~9%1~qj[IUfQngjsxuWXxtfRxujs",
+    "width": 2048,
+    "height": 3072,
+    "nsfwLevel": "X",
+    "type": "image",
+    "nsfw": false,
+    "browsingLevel": 1,
+    "createdAt": "2026-08-30T01:10:00.000Z",
+    "postId": 30705918,
+    "thumbnail": null,
+    "stats": {
+     "cryCount": 239,
+     "laughCount": 229,
+     "likeCount": 6654,
+     "dislikeCount": 0,
+     "heartCount": 467,
+     "commentCount": 0
+    },
+    "meta": null,
+    "username": "SinityWAI",
+    "baseModel": "Illustrious",
+    "modelVersionIds": []
+   },
+   {
+    "id": 141337489,
+    "url": "https://image.civitai.com/xG1nkqKTMzGDvpLrqFT7WA/8a023161-71b3-42bf-a271-f5c38bffa4e6/original=true/8a023161-71b3-42bf-a271-f5c38bffa4e6.jpeg",
+    "hash": "UAD9Fo0M-mt700xZflIps+~AIpjZ~U58M}-o",
+    "width": 2048,
+    "height": 3072,
+    "nsfwLevel": "None",
+    "type": "video",
+    "nsfw": false,
+    "browsingLevel": 1,
+    "createdAt": "2026-08-30T23:37:00.000Z",
+    "postId": 30727029,
+    "thumbnail": null,
+    "stats": {
+     "cryCount": 83,
+     "laughCount": 158,
+     "likeCount": 6653,
+     "dislikeCount": 0,
+     "heartCount": 379,
+     "commentCount": 0
+    },
+    "meta": null,
+    "username": "SinityWAI",
+    "baseModel": "Illustrious",
+    "modelVersionIds": []
+   }
+  ],
+  "metadata": {
+   "nextCursor": "feed:7068:141227030",
+   "nextPage": "https://civitai.com/api/v1/images?modelVersionId=2883731&limit=5&sort=Most%20Reactions&nsfw=None&cursor=feed%3A7068%3A141227030"
+  }
+ }
+}

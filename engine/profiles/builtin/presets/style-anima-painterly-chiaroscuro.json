@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "name": "Painterly: Chiaroscuro",
+  "architecture": "anima",
+  "description": "Dramatic light and deep shadow, like Caravaggio or Rembrandt.",
+  "settings": {
+    "sampler": "ER SDE",
+    "scheduler": "Beta57 (RES4LYF)",
+    "steps": 30,
+    "cfg_scale": 4.0,
+    "loras": [
+      {
+        "id": "anima-base-1-painterly-v2",
+        "weight": 0.9
+      }
+    ],
+    "positive_extra": [
+      "painterly",
+      "chiaroscuro",
+      "oil painting \\(medium\\)"
+    ]
+  },
+  "style": {
+    "family": "anima-painterly",
+    "family_name": "Painterly",
+    "variant": "Chiaroscuro",
+    "summary": "Dramatic light and deep shadow, like Caravaggio or Rembrandt.",
+    "llm": "Chiaroscuro oil painting: strong contrast between a single warm light source and deep shadow, old-master mood. Describe where the light comes from and what stays in shadow.",
+    "requires": [
+      {
+        "lora": "anima-base-1-painterly-v2",
+        "civitai_version_id": 2955844,
+        "weight": 0.9,
+        "name": "Impasto, Impressionism, Chiaroscuro (painterly styles)",
+        "bytes": 148897792
+      }
+    ],
+    "source": "https://civitai.com/models/1478417?modelVersionId=2955844",
+    "example": "style-anima-painterly-chiaroscuro.jpg"
+  }
+}

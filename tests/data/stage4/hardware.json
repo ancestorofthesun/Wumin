@@ -1,0 +1,33 @@
+{
+ "gpu": {
+  "available": true,
+  "gpus": [
+   {
+    "index": 0,
+    "name": "NVIDIA GeForce RTX 4060",
+    "uuid": "GPU-9a47346b-0a96-0f2f-a2a6-323dd9d2141b",
+    "driver_version": "621.14",
+    "memory_total_mib": 8188,
+    "memory_used_mib": 5248,
+    "memory_free_mib": 2709,
+    "utilization_percent": 0,
+    "temperature_c": 33.64,
+    "pstate": "P2",
+    "compute_capability": 8.9
+   }
+  ],
+  "cuda_version": "13.5",
+  "error": null
+ },
+ "memory": {
+  "total_bytes": 33397133312,
+  "available_bytes": 12513730560,
+  "load_percent": 62
+ },
+ "cpu": {
+  "name": "AMD Ryzen 5 7600 6-Core Processor",
+  "logical_processors": 6,
+  "cores": 6,
+  "max_clock_mhz": 3801
+ }
+}

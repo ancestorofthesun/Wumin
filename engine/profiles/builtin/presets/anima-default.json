@@ -1,0 +1,8 @@
+{
+ "schema_version": 1,
+ "name": "Anima default",
+ "description": "Plain Anima illustration with the architecture's recommended settings.",
+ "architecture": "anima",
+ "settings": {},
+ "example": "plain-anima-default.jpg"
+}

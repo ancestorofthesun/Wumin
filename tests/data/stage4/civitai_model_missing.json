@@ -1,0 +1,26 @@
+{
+ "status": 404,
+ "url": "https://civitai.com/api/v1/models/999999999",
+ "headers": {
+  "Date": "Mon, 07 Dec 2026 14:48:35 GMT",
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "38",
+  "Connection": "close",
+  "access-control-allow-headers": "Authorization, Content-Type, *",
+  "access-control-allow-methods": "GET",
+  "access-control-allow-origin": "*",
+  "cache-control": "private, no-store",
+  "etag": "\"xprrx4aepp12\"",
+  "vary": "Authorization",
+  "x-frame-options": "DENY",
+  "x-handled-by": "civitai-dp-prod-api-primary-74b5d55fff-k8cn6",
+  "Server-Timing": "cfCacheStatus;desc=\"BYPASS\"",
+  "cf-cache-status": "BYPASS",
+  "Server": "cloudflare",
+  "CF-RAY": "a6645507ba5b49bd-ARN",
+  "alt-svc": "h3=\":443\"; ma=86400"
+ },
+ "json": {
+  "error": "No model with id 999999999"
+ }
+}

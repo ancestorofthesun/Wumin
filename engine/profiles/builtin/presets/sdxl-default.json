@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "name": "SDXL default",
+  "description": "Plain SDXL image with the architecture's recommended settings.",
+  "architecture": "sdxl",
+  "settings": {}
+}

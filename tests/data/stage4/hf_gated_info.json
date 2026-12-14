@@ -1,0 +1,275 @@
+{
+ "status": 200,
+ "url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-dev",
+ "headers": {
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "5815",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:37 GMT",
+  "ETag": "W/\"16b7-fPCbFJTo/pP/S3I/9bkSn1WXtcI\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c745-1d270db654ff19537f02e185",
+  "RateLimit": "\"api\";r=494;t=51",
+  "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "X-Cache": "Miss from cloudfront",
+  "Via": "1.1 4118da051b044af6aef02765a0bd4fe4.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "-dYjlVxJGfTJvsn_9SUdw8RmRZPC99AxWKzihH2k1sLx57syJKsMmA==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "json": {
+  "_id": "66aaa908fc35e079a941470d",
+  "id": "black-forest-labs/FLUX.1-dev",
+  "private": false,
+  "pipeline_tag": "text-to-image",
+  "library_name": "diffusers",
+  "tags": [
+   "diffusers",
+   "safetensors",
+   "text-to-image",
+   "image-generation",
+   "flux",
+   "en",
+   "license:other",
+   "endpoints_compatible",
+   "diffusers:FluxPipeline",
+   "region:us"
+  ],
+  "downloads": 314993,
+  "likes": 16153,
+  "modelId": "black-forest-labs/FLUX.1-dev",
+  "author": "black-forest-labs",
+  "sha": "45d95c497444bbaebe766e1528792fc9158c0c3a",
+  "lastModified": "2026-11-19T14:41:01.000Z",
+  "gated": "auto",
+  "disabled": false,
+  "model-index": null,
+  "config": {
+   "diffusers": {
+    "_class_name": "FluxPipeline"
+   }
+  },
+  "cardData": {
+   "language": [
+    "en"
+   ],
+   "license": "other",
+   "license_name": "flux-1-dev-non-commercial-license",
+   "license_link": "LICENSE.md",
+   "extra_gated_prompt": "By clicking \"Agree\", you agree to the [FluxDev Non-Commercial License Agreement](https://huggingface.co/black-forest-labs/FLUX.1-dev/blob/main/LICENSE.md) and acknowledge the [Acceptable Use Policy](https://huggingface.co/black-forest-labs/FLUX.1-dev/blob/main/POLICY.md).",
+   "extra_gated_description": "We'd like to know who is building with FLUX. If you are affiliated with a company, we may email you about our models, products and commercial licensing. You can unsubscribe at any time. See our <a href=\"https://bfl.ai/legal/privacy-policy\">Privacy Policy</a>.",
+   "tags": [
+    "text-to-image",
+    "image-generation",
+    "flux"
+   ]
+  },
+  "siblings": [
+   {
+    "rfilename": ".gitattributes"
+   },
+   {
+    "rfilename": "LICENSE.md"
+   },
+   {
+    "rfilename": "README.md"
+   },
+   {
+    "rfilename": "ae.safetensors"
+   },
+   {
+    "rfilename": "dev_grid.jpg"
+   },
+   {
+    "rfilename": "flux1-dev.safetensors"
+   },
+   {
+    "rfilename": "model_index.json"
+   },
+   {
+    "rfilename": "scheduler/scheduler_config.json"
+   },
+   {
+    "rfilename": "text_encoder/config.json"
+   },
+   {
+    "rfilename": "text_encoder/model.safetensors"
+   },
+   {
+    "rfilename": "text_encoder_2/config.json"
+   },
+   {
+    "rfilename": "text_encoder_2/model-00001-of-00002.safetensors"
+   },
+   {
+    "rfilename": "text_encoder_2/model-00002-of-00002.safetensors"
+   },
+   {
+    "rfilename": "text_encoder_2/model.safetensors.index.json"
+   },
+   {
+    "rfilename": "tokenizer/merges.txt"
+   },
+   {
+    "rfilename": "tokenizer/special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenizer/tokenizer_config.json"
+   },
+   {
+    "rfilename": "tokenizer/vocab.json"
+   },
+   {
+    "rfilename": "tokenizer_2/special_tokens_map.json"
+   },
+   {
+    "rfilename": "tokenizer_2/spiece.model"
+   },
+   {
+    "rfilename": "tokenizer_2/tokenizer.json"
+   },
+   {
+    "rfilename": "tokenizer_2/tokenizer_config.json"
+   },
+   {
+    "rfilename": "transformer/config.json"
+   },
+   {
+    "rfilename": "transformer/diffusion_pytorch_model-00001-of-00003.safetensors"
+   },
+   {
+    "rfilename": "transformer/diffusion_pytorch_model-00002-of-00003.safetensors"
+   },
+   {
+    "rfilename": "transformer/diffusion_pytorch_model-00003-of-00003.safetensors"
+   },
+   {
+    "rfilename": "transformer/diffusion_pytorch_model.safetensors.index.json"
+   },
+   {
+    "rfilename": "vae/config.json"
+   },
+   {
+    "rfilename": "vae/diffusion_pytorch_model.safetensors"
+   }
+  ],
+  "spaces": [
+   "Lakonik/pi-H3",
+   "RioShiina/ImageGen",
+   "TencentARC/Pixal3D",
+   "black-forest-labs/FLUX.1-dev",
+   "yanze/PuLID-FLUX",
+   "hugging-apps/qwen-video-edit",
+   "Dekonstruktio/Fluxus",
+   "jasperai/Flux.1-dev-Controlnet-Upscaler",
+   "multimodalart/flux-lora-the-explorer",
+   "Nymbo/Serverless-ImgGen-Hub",
+   "bytedance-research/USO",
+   "black-forest-labs/FLUX.1-Depth-dev",
+   "mcp-tools/FLUX.1-Krea-dev",
+   "wavespeed/hidream-arena",
+   "multimodalart/low-step-flux-comparison",
+   "Raumkommander/train-flux-lora-ease",
+   "UniLat3D/Supra-Tex",
+   "ItNero/ImageGen-32",
+   "Dhshshd/Ninqggoai",
+   "baka999/pi-H3",
+   "dedpulju/flux-uncensored-v2-demo",
+   "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
+   "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
+   "jamesliu1217/EasyControl_Ghibli",
+   "DamarJati/FLUX.1-RealismLora",
+   "prithivMLmods/FLUX-LoRA-DLC",
+   "ByteDance/InfiniteYou-FLUX",
+   "multimodalart/flux-style-shaping",
+   "multimodalart/flux-fill-outpaint",
+   "bytedance-research/UNO-FLUX",
+   "ByteDance/Hyper-FLUX-8Steps-LoRA",
+   "radames/Real-Time-Latent-Consistency-Model",
+   "ByteDance/DreamO",
+   "prithivMLmods/FLUX-LoRA-DLC2",
+   "multimodalart/FLUX.1-merged",
+   "multimodalart/flux-lora-lab",
+   "InstantX/InstantCharacter",
+   "multimodalart/logo-in-context",
+   "black-forest-labs/FLUX.1-Krea-dev",
+   "fantaxy/flx-upscale",
+   "Yuanshi/OminiControl_Art",
+   "black-forest-labs/FLUX.1-Fill-dev",
+   "Yntec/ToyWorld",
+   "ameerazam08/FLUX.1-dev-Inpainting-Model-Beta-GPU",
+   "r3gm/DiffuseCraft",
+   "prithivMLmods/FLUX-REALISM",
+   "DamarJati/FLUX.1-DEV-Canny",
+   "John6666/DiffuseCraftMod",
+   "aiqtech/FLUX-Ghibli-Studio-LoRA",
+   "autotrain-projects/train-flux-lora-ease",
+   "yiren98/OmniConsistency",
+   "multimodalart/flux-outpainting",
+   "Agents-MCP-Hackathon/AI-Marketing-Content-Creator",
+   "fantaxy/flx-pulid",
+   "dn6/FLUX-GIFs",
+   "Manjushri/Manju-Dream-Booth-GPU",
+   "ginigen/Book-Cover",
+   "primecai/diffusion-self-distillation",
+   "black-forest-labs/FLUX.1-Redux-dev",
+   "ginigen/FLUXllama-Multilingual",
+   "openfree/pepe",
+   "InstantX/flux-IP-adapter",
+   "aiqtech/flux-claude-monet-lora",
+   "ginigen/cartoon",
+   "fantaxy/FLUX-Animations",
+   "NeurixYUFI/imggen",
+   "Alpha-VLLM/Lumina-Image-2.0",
+   "openfree/korea-president-yoon",
+   "John6666/votepurchase-multiple-model",
+   "multimodalart/flux-cfg",
+   "Heartsync/FLUX-Vision",
+   "openfree/GiniGEN",
+   "seawolf2357/flux-korea-hanbok-lora",
+   "ginipick/FitGen",
+   "gokaygokay/FLUX.1-dev-with-Captioner",
+   "VIDraft/Polaroid-Style",
+   "aiqtech/FLUX-military",
+   "Shakker-Labs/FLUX.1-dev-ControlNet-Union-Pro",
+   "aiqtech/flxgif",
+   "seawolf2357/flux-korea-palace-lora",
+   "VIDraft/korea-president-PARK",
+   "VIDraft/korea-president-DJ",
+   "ginigen/FLUX-Eternity",
+   "fantaxy/Rolls-Royce",
+   "Yntec/PrintingPress",
+   "radames/Real-Time-SD-Turbo",
+   "ginigen/Multi-LoRAgen",
+   "Nymbo/Compare-6",
+   "ginigen/Celebrity",
+   "nvidia/addit",
+   "fantos/flxcontrol",
+   "openfree/DreamO-video",
+   "ameerazam08/PhotoDoodle-Image-Edit-GPU",
+   "radames/real-time-pix2pix-turbo",
+   "fantaxy/flxloraexp",
+   "fotographerai/Zen-Style-Shape",
+   "gokaygokay/Flux-TRELLIS",
+   "fantos/x-mas",
+   "FINAL-Bench/all-bench-leaderboard",
+   "fantos/flux-lora-cezanne"
+  ],
+  "createdAt": "2024-07-31T21:13:44.000Z",
+  "safetensors": {
+   "parameters": {
+    "BF16": 11901408320
+   },
+   "total": 11901408320
+  },
+  "inference": "warm",
+  "usedStorage": 69492027725
+ }
+}

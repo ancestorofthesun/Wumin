@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "id": "anima-base-1-light-concepts-v31",
+  "file": "anima-base-1-light-concepts-v31.safetensors",
+  "display_name": "Light Concepts",
+  "architecture": "anima",
+  "category": "concept",
+  "triggers": [],
+  "weight": {
+    "default": 0.7,
+    "min": 0.2,
+    "max": 1.2
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 15
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 2459979,
+    "versionId": 2952873,
+    "version": "v3.1 [anima-base-1]"
+  },
+  "hashes": {
+    "sha256": "98afa7627640814006b5b1cc1c2ee024deba411e2810bbb9620f076d6282db41"
+  },
+  "training_tags_top": [],
+  "example_settings": {
+    "sampler": "sa_solver_pece",
+    "cfg": 4,
+    "steps": 30
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai_keywords_not_auto_added",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": [
+    "Civitai lists these as concept keywords; none is added automatically."
+  ],
+  "concept_keywords": [
+    "dispersion",
+    "hue shifting",
+    "refraction",
+    "subsurface scattering",
+    "translucent",
+    "bioluminescence",
+    "caustics",
+    "ultraviolet light"
+  ]
+}

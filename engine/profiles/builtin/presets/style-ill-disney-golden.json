@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "name": "Disney Golden Age",
+  "architecture": "illustrious",
+  "description": "Hand-drawn look of classic 1937–1942 Disney features like Snow White and Bambi.",
+  "settings": {
+    "sampler": "Euler a",
+    "scheduler": "Automatic",
+    "steps": 30,
+    "cfg_scale": 6.0,
+    "loras": [
+      {
+        "id": "Golden_Age_StyleIllustV1",
+        "weight": 1.0
+      }
+    ],
+    "positive_extra": [
+      "dgastyle"
+    ]
+  },
+  "style": {
+    "family": "style-ill-disney-golden",
+    "family_name": "Disney Golden Age",
+    "summary": "Hand-drawn look of classic 1937–1942 Disney features like Snow White and Bambi.",
+    "llm": "Golden-age Disney animation (1937–1942): hand-drawn cel animation, soft painted backgrounds, gentle storybook colours. Describe characters and settings as in a classic animated fairy tale.",
+    "requires": [
+      {
+        "lora": "Golden_Age_StyleIllustV1",
+        "civitai_version_id": 2165461,
+        "weight": 1.0,
+        "name": "Disney Golden Age Style",
+        "bytes": 228589568
+      }
+    ],
+    "source": "https://civitai.com/models/1913233?modelVersionId=2165461",
+    "example": "style-ill-disney-golden.jpg"
+  }
+}

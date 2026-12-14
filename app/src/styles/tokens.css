@@ -1,0 +1,183 @@
+/*
+ * Wumin design tokens.
+ *
+ * Wumin is an ink-and-paper studio. Two themes share one design language:
+ *   Ink (dark, the default): warm ink surfaces for long sessions, never pure black. Text is paper-coloured, primary
+ *     actions are paper on ink.
+ *   Paper (light): soft paper surfaces, never pure white. Text and primary actions are ink.
+ * The only colour in the interface itself is the seal (an oxide red), used for the logo and for the moment a picture
+ * is finished. Everything else that has colour is the user's own pictures.
+ */
+@import "@fontsource/figtree/400.css";
+@import "@fontsource/figtree/500.css";
+@import "@fontsource/figtree/600.css";
+@import "@fontsource/instrument-serif/400.css";
+@import "@fontsource/geist-mono/400.css";
+
+/* ---------------------------------------------------------------------------------------------- Ink (default) */
+:root {
+  color-scheme: dark;
+
+  /* surfaces, from the page outward. Steps are small so long sessions stay calm; depth comes from them and hairlines */
+  --bg: #171513;            /* the page */
+  --bg-sunk: #12110f;       /* wells: the stage behind a picture */
+  --bg-raised: #1e1c19;     /* panels and cards on the page */
+  --bg-input: #191714;      /* fields at rest */
+  --bg-hover: #282521;      /* a row or control under the pointer */
+  --bg-active: #2e2a25;     /* the current nav item, a pressed segment */
+  --bg-float: #24211d;      /* menus, popovers, the floating bars */
+  --line: rgba(236, 230, 219, 0.08);
+  --line-strong: rgba(236, 230, 219, 0.15);
+  --line-hover: rgba(236, 230, 219, 0.26);
+  --track: rgba(236, 230, 219, 0.12);  /* slider and progress tracks */
+  --switch-off: #3a3630;
+  --knob: #ece6db;
+  --shadow-s: 0 1px 0 rgba(255, 255, 255, 0.03) inset;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+  --shadow-float: 0 20px 50px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(236, 230, 219, 0.06);
+  --focus-glow: rgba(236, 230, 219, 0.10);
+  --scrim: rgba(10, 9, 8, 0.55);
+  --veil: rgba(23, 21, 19, 0.88);       /* over the workspace while the engine reconnects, or files are dropped */
+  --on-image: rgba(23, 21, 19, 0.82);   /* small labels sitting on a picture */
+  --on-image-text: #ece6db;
+  --scroll: rgba(236, 230, 219, 0.14);
+  --scroll-hover: rgba(236, 230, 219, 0.26);
+
+  /* three text roles */
+  --text: #ece6db;
+  --text-dim: #aaa293;
+  --text-faint: #8a8274;
+
+  /* the action colour: paper on ink */
+  --ink: #e6dfd2;
+  --ink-hover: #f3ede2;
+  --on-ink: #1a1815;
+  --select-soft: rgba(236, 230, 219, 0.07);
+
+  /* the seal: brand and "finished" only */
+  --seal: #a65e4e;
+  --seal-faint: rgba(236, 230, 219, 0.14);
+  --text-select: rgba(166, 94, 78, 0.38);
+
+  /* status, toned for ink */
+  --ok: #7fb796;
+  --ok-soft: rgba(127, 183, 150, 0.12);
+  --warn: #d2a464;
+  --warn-soft: rgba(210, 164, 100, 0.12);
+  --bad: #e08a7f;
+  --bad-soft: rgba(224, 138, 127, 0.10);
+  --bad-strong: #b8473c;
+  --toast-ok: #7fb796;
+  --toast-bad: #e08a7f;
+
+  /* older names some components use */
+  --accent: var(--ink);
+  --accent-strong: var(--ink-hover);
+  --accent-ink: var(--on-ink);
+  --accent-soft: var(--select-soft);
+  --glass: var(--bg-raised);
+  --glass-strong: var(--bg-float);
+
+  --r-xs: 6px;
+  --r-s: 8px;
+  --r-m: 10px;
+  --r-l: 14px;
+  --r-xl: 18px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  --font: "Figtree", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Instrument Serif", Georgia, serif;   /* large headlines only */
+  --font-mono: "Geist Mono", "Cascadia Mono", Consolas, monospace;
+  --text-xs: 12px;
+  --text-s: 13px;
+  --text-m: 14px;
+  --text-l: 16px;
+  --text-xl: 20px;
+  --text-title: 32px;
+  --text-hero: 88px;
+
+  /* one easing curve; short for feedback, longer for things that enter */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms;
+  --t-med: 220ms;
+  --t-enter: 360ms;
+
+  --z-panel: 1;
+  --z-overlay: 1000;
+  --z-coach: 1050;
+  --z-toast: 1100;
+}
+
+/* ---------------------------------------------------------------------------------------------- Paper */
+:root.theme-light {
+  color-scheme: light;
+
+  --bg: #f1ece3;
+  --bg-sunk: #e8e2d6;
+  --bg-raised: #f7f3eb;
+  --bg-input: #faf7f1;
+  --bg-hover: #e9e3d8;
+  --bg-active: #e4ddd0;
+  --bg-float: #f9f5ee;
+  --line: rgba(31, 27, 22, 0.10);
+  --line-strong: rgba(31, 27, 22, 0.18);
+  --line-hover: rgba(31, 27, 22, 0.32);
+  --track: #ddd5c7;
+  --switch-off: #d3cabb;
+  --knob: #faf7f1;
+  --shadow-s: 0 1px 2px rgba(31, 27, 22, 0.05);
+  --shadow: 0 8px 24px rgba(31, 27, 22, 0.08);
+  --shadow-float: 0 18px 48px rgba(31, 27, 22, 0.14), 0 2px 6px rgba(31, 27, 22, 0.06);
+  --focus-glow: rgba(31, 27, 22, 0.08);
+  --scrim: rgba(31, 27, 22, 0.28);
+  --veil: rgba(241, 236, 227, 0.88);
+  --on-image: rgba(247, 243, 235, 0.9);
+  --on-image-text: #1f1b16;
+  --scroll: rgba(31, 27, 22, 0.16);
+  --scroll-hover: rgba(31, 27, 22, 0.30);
+
+  --text: #1f1b16;
+  --text-dim: #5c5348;
+  --text-faint: #776e62;
+
+  --ink: #1f1b16;
+  --ink-hover: #3a332b;
+  --on-ink: #f7f3eb;
+  --select-soft: rgba(31, 27, 22, 0.06);
+
+  --seal: #8e4636;
+  --seal-faint: rgba(31, 27, 22, 0.18);
+  --text-select: rgba(142, 70, 54, 0.22);
+
+  --ok: #2f7a4d;
+  --ok-soft: rgba(47, 122, 77, 0.10);
+  --warn: #92590f;
+  --warn-soft: rgba(146, 89, 15, 0.10);
+  --bad: #a8291f;
+  --bad-soft: rgba(168, 41, 31, 0.08);
+  --bad-strong: #a8291f;
+  --toast-ok: #7fc59b;
+  --toast-bad: #f08a80;
+}
+
+:root.reduce-motion {
+  --t-fast: 0ms;
+  --t-med: 0ms;
+  --t-enter: 0ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t-med: 0ms;
+    --t-enter: 0ms;
+  }
+}

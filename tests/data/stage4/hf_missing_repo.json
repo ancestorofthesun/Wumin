@@ -1,0 +1,32 @@
+{
+ "status": 401,
+ "url": "https://huggingface.co/api/models/nobody-here/does-not-exist-xyz",
+ "headers": {
+  "Content-Type": "application/json; charset=utf-8",
+  "Content-Length": "41",
+  "Connection": "close",
+  "Date": "Mon, 07 Dec 2026 14:48:38 GMT",
+  "ETag": "W/\"29-dEMcHWfJi78ZR1aqzb1ELAhp3Us\"",
+  "X-Powered-By": "huggingface-moon",
+  "X-Request-Id": "Root=1-6b16c746-2a9f5e5d201c8d677c59d92b",
+  "RateLimit": "\"api\";r=493;t=50",
+  "RateLimit-Policy": "\"fixed window\";\"api\";q=500;w=300",
+  "cross-origin-opener-policy": "same-origin",
+  "Referrer-Policy": "strict-origin-when-cross-origin",
+  "Access-Control-Max-Age": "86400",
+  "Access-Control-Allow-Origin": "https://huggingface.co",
+  "Vary": "Origin",
+  "Access-Control-Expose-Headers": "X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy",
+  "X-Error-Message": "Invalid username or password.",
+  "WWW-Authenticate": "Bearer realm=\"Authentication required\", charset=\"UTF-8\"",
+  "X-Cache": "Error from cloudfront",
+  "Via": "1.1 b5e67a446db8f96ec8069e6d223720ea.cloudfront.net (CloudFront)",
+  "X-Amz-Cf-Pop": "ARN53-P4",
+  "Alt-Svc": "h3=\":443\"; ma=86400",
+  "X-Amz-Cf-Id": "O8sdm6QA-KK_b2SFjVFiAKzBoIFI-cD4k5mZ5aK73BdZE_vMIleZgw==",
+  "Strict-Transport-Security": "max-age=31536000"
+ },
+ "json": {
+  "error": "Invalid username or password."
+ }
+}

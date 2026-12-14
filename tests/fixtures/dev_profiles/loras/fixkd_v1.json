@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "id": "fixkd_v1",
+  "file": "fixkd_v1.safetensors",
+  "display_name": "fixkd style",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "content_rating": {
+    "civitai_nsfw_level": 3
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9068989,
+    "versionId": 9870411,
+    "version": "v1.0"
+  },
+  "hashes": {
+    "sha256": "7baf1caef5a1794ea41e0c737638f762b8cc3bc5c2bd018faadd352cbd91e16f"
+  },
+  "training_tags_top": [
+    "looking at viewer",
+    "1girl",
+    "solo",
+    "shirt",
+    "skirt",
+    "twitter username",
+    "hair between eyes",
+    "black skirt",
+    "long sleeves",
+    "closed mouth",
+    "long hair",
+    "pleated skirt"
+  ],
+  "example_settings": {
+    "sampler": "Euler a",
+    "cfg": 4,
+    "steps": 28
+  },
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "none_published",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}

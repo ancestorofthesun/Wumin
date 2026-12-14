@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "id": "sd15",
+  "display_name": "SD 1.5",
+  "family": "sd15",
+  "dialect": "booru",
+  "dialect_notes": "Comma-separated tags or short phrases. Works best at 512-768 pixels.",
+  "text_encoder": "built-in (inside the checkpoint)",
+  "quality_prefix": [
+    "masterpiece",
+    "best quality"
+  ],
+  "negative_base": [
+    "worst quality",
+    "low quality",
+    "blurry",
+    "watermark",
+    "text",
+    "signature"
+  ],
+  "defaults": {
+    "sampler": "DPM++ 2M",
+    "scheduler": "Karras",
+    "steps": 25,
+    "cfg_scale": 7.0,
+    "width": 512,
+    "height": 768
+  },
+  "ranges": {
+    "steps": [
+      1,
+      100
+    ],
+    "cfg_scale": [
+      1.0,
+      15.0
+    ],
+    "width": [
+      256,
+      1024
+    ],
+    "height": [
+      256,
+      1024
+    ]
+  },
+  "dimension_multiple": 64,
+  "aspect_buckets": {
+    "1:1": [
+      512,
+      512
+    ],
+    "2:3": [
+      512,
+      768
+    ],
+    "3:2": [
+      768,
+      512
+    ],
+    "3:4": [
+      576,
+      768
+    ],
+    "4:3": [
+      768,
+      576
+    ],
+    "9:16": [
+      448,
+      768
+    ],
+    "16:9": [
+      768,
+      448
+    ]
+  },
+  "self_contained": true,
+  "evidence": {
+    "defaults": "Common SD 1.5 defaults; engine starting point",
+    "aspect_buckets": "SD 1.5 trains around 512 x 512"
+  },
+  "content": {
+    "safe_positive": [],
+    "safe_negative": [
+      "nsfw",
+      "nude",
+      "explicit"
+    ]
+  }
+}

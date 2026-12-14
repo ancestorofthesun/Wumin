@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "name": "SD 1.5 default",
+  "description": "Plain SD 1.5 image with the architecture's recommended settings.",
+  "architecture": "sd15",
+  "settings": {}
+}

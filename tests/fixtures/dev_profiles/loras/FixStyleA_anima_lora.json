@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "id": "FixStyleA_anima_lora",
+  "file": "FixStyleA_anima_lora.safetensors",
+  "display_name": "FixStyleA Style | IL & Anima",
+  "architecture": "anima",
+  "category": "style",
+  "triggers": [
+    "f1xst4, pixel art"
+  ],
+  "weight": {
+    "default": 0.8,
+    "min": 0.3,
+    "max": 1.3
+  },
+  "content_rating": {
+    "civitai_nsfw_level": null
+  },
+  "composition_hint": null,
+  "civitai": {
+    "modelId": 9196955,
+    "versionId": 9309379,
+    "version": "Anima"
+  },
+  "hashes": {
+    "sha256": "d89131c6153a890484a3aab0e30f0203ba61d883d23fd30386b28a2db522e180"
+  },
+  "training_tags_top": [
+    "f1xst4",
+    "pixel art",
+    "1girl",
+    "solo",
+    "upper body",
+    "checkered background",
+    "short hair",
+    "red eyes",
+    "looking at viewer",
+    "grey background",
+    "smile",
+    "hat"
+  ],
+  "example_settings": null,
+  "evidence": {
+    "architecture": "safetensors_tensors+civitai",
+    "triggers": "civitai",
+    "category": "civitai_name_heuristic",
+    "weight": "engine_default_unverified"
+  },
+  "notes": []
+}
